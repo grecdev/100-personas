@@ -1,22 +1,17 @@
 import { Component, computed, effect, signal } from '@angular/core';
-import { Faith, Persona, Post, Sub } from './persona';
+import { FAITHS, Persona, Post, Sub, faithClass } from './persona';
+import { Overview } from './overview/overview';
 
 type SortKey = 'id' | 'name' | 'age' | 'location' | 'faith' | 'problem';
-
-const FAITHS: Faith[] = [
-  'Committed believer',
-  'Struggling believer',
-  'Lapsed / deconstructing',
-  'Spiritual seeker',
-  'Skeptic',
-];
 
 @Component({
   selector: 'app-root',
   templateUrl: './app.html',
+  imports: [Overview],
 })
 export class App {
   readonly faiths = FAITHS;
+  readonly faithClass = faithClass;
   readonly personas = signal<Persona[]>([]);
   readonly loading = signal(true);
   readonly error = signal('');
@@ -72,22 +67,6 @@ export class App {
   });
 
   readonly open = computed(() => this.personas().find((p) => p.id === this.openId()) ?? null);
-
-  readonly faithCounts = computed(() =>
-    FAITHS.map((f) => ({ f, n: this.personas().filter((p) => p.faith === f).length })),
-  );
-
-  readonly problemCounts = computed(() => {
-    const all = this.personas();
-    return this.problems()
-      .map((pr) => ({ pr, n: all.filter((p) => p.problem === pr).length }))
-      .sort((a, b) => b.n - a.n);
-  });
-
-  readonly sourceCount = computed(() => this.personas().reduce((n, p) => n + p.sources.length, 0));
-  readonly subCount = computed(
-    () => new Set(this.personas().flatMap((p) => p.sources.map((s) => s.subreddit))).size,
-  );
 
   constructor() {
     try {
@@ -169,21 +148,13 @@ export class App {
     this.ageBand.set('');
   }
 
-  pct(n: number) {
-    const t = this.personas().length;
-    return t ? Math.round((n / t) * 100) : 0;
-  }
-
-  faithClass(f: string) {
-    return 'f' + FAITHS.indexOf(f as Faith);
-  }
 
   val(e: Event) {
     return (e.target as HTMLInputElement).value;
   }
 
   /** From the overview, open the persona table filtered to one group. */
-  showGroup(kind: 'faith' | 'problem', value: string): void {
+  showGroup({ kind, value }: { kind: 'faith' | 'problem'; value: string }): void {
     this.reset();
     (kind === 'faith' ? this.faith : this.problem).set(value);
     this.view.set('personas');

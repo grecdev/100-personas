@@ -3,20 +3,7 @@
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
 .wrap{max-width:1240px;margin:0 auto;padding:0 20px}
-.top{background:var(--ink);color:var(--bg);padding:40px 0 32px}
-h1{font-size:clamp(30px,4.4vw,50px);line-height:1.05;margin:0 0 14px;max-width:900px;letter-spacing:-.02em}
-.lead{max-width:68ch;margin:0;opacity:.85}
-.stats{display:flex;flex-wrap:wrap;gap:12px 40px;margin:28px 0}
-.stats b{display:block;font-size:40px;line-height:1;color:var(--acc)}
-.stats span{font-size:14px;opacity:.8}
-.mix{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:24px 48px}
-.mix h2{font-size:15px;margin:0 0 8px;font-weight:500;opacity:.8}
-.bar{all:unset;box-sizing:border-box;display:grid;grid-template-columns:11em minmax(0,1fr) 2.2em;gap:10px;align-items:center;width:100%;min-height:32px;padding:2px 6px;border-radius:6px;cursor:pointer;font-size:14px}
-.bar:hover,.bar.on{background:rgb(255 255 255/.08)}.bar.on .lbl{color:var(--acc);font-weight:700}
-.bar:focus-visible{outline:2px solid var(--acc)}
-.track{height:10px;background:rgb(127 127 127/.25);border-radius:5px;overflow:hidden}
-.track i{display:block;height:100%}.n{text-align:end;font-variant-numeric:tabular-nums}
-.f0{background:#c8371e}.f1{background:#e0823d}.f2{background:#8a6f5c}.f3{background:#5f8fa6}.f4{background:#6b6b78}.pr{background:var(--bg)}
+.f0{background:#c8371e}.f1{background:#e0823d}.f2{background:#8a6f5c}.f3{background:#5f8fa6}.f4{background:#6b6b78}
 .filters{display:flex;flex-wrap:wrap;gap:12px;align-items:end;padding:24px 0 8px}
 .filters label{display:grid;gap:4px;font-size:13px;color:var(--soft);flex:1 1 150px}.filters .grow{flex:3 1 260px}
 input,select{font:inherit;font-size:16px;min-height:44px;padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink)}
@@ -55,6 +42,10 @@ blockquote p{margin:0 0 6px}blockquote a{color:var(--acc2);font-size:14px}
 .pmeta{margin:0;color:var(--soft);font-size:13px}.pbody{margin:0;white-space:pre-line;color:var(--soft);font-size:15px}
 blockquote small{display:block;color:var(--soft);font-size:13px;margin-top:2px}
 
+/* App shell: header on top, the current page fills the rest of the window */
+app-root{display:flex;flex-direction:column;min-height:100vh;min-height:100svh}
+app-root > main{width:100%}
+
 /* Site header, styled after thebiblechat.com: white sticky bar, Inter, amber pill CTA */
 .site{position:sticky;top:0;z-index:20;background:light-dark(#fff,#141210);color:light-dark(#000,#f2efe9);font-family:Inter,system-ui,sans-serif;padding:16px 8px 8px;border-bottom:1px solid light-dark(#f0eee4,#2b2723)}
 .site-row{display:flex;align-items:center;justify-content:space-between;gap:12px;max-width:1240px;margin:0 auto;padding:0 12px}
@@ -67,5 +58,3 @@ blockquote small{display:block;color:var(--soft);font-size:13px;margin-top:2px}
 .site-nav button:hover{background:light-dark(#f5f5f4,#221f1c)}
 .site-nav button.on{font-weight:700;box-shadow:inset 0 -2px #fbbf24}
 .site a:focus-visible,.site button:focus-visible{outline:2px solid #f59e0b;outline-offset:2px}
-.top{min-height:calc(100vh - 120px)}.hint{font-size:14px;opacity:.7;margin:0 0 12px}.state{margin-top:24px}
-.cta.big{margin-top:32px;font-family:Inter,system-ui,sans-serif;font-size:17px;min-height:48px;padding:12px 24px}

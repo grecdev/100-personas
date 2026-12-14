@@ -1,5 +1,18 @@
 export type Faith = 'Committed believer' | 'Struggling believer' | 'Lapsed / deconstructing' | 'Spiritual seeker' | 'Skeptic';
 
+export const FAITHS: Faith[] = [
+  'Committed believer',
+  'Struggling believer',
+  'Lapsed / deconstructing',
+  'Spiritual seeker',
+  'Skeptic',
+];
+
+/** CSS class (f0–f4) that gives each faith stance its color. */
+export function faithClass(f: string): string {
+  return 'f' + FAITHS.indexOf(f as Faith);
+}
+
 export interface Source {
   postId: string;       // Reddit post id; the backend refreshes it from the API
   url: string;          // link to the Reddit post (no usernames)
