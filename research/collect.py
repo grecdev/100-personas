@@ -4,9 +4,13 @@ Bible Chat audience talks about life problems.
 Only post id, subreddit, created date, title, body and permalink are kept.
 Usernames are never stored.
 
+Uses Reddit's official API (application-only OAuth). Needs the environment
+variables REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET from a "script" app at
+https://www.reddit.com/prefs/apps.
+
 Usage: python3 -I research/collect.py research/raw
 """
-import json, os, sys, time, urllib.request, urllib.parse
+import base64, json, os, sys, time, urllib.request, urllib.parse
 
 SUBS = {
     # grief
@@ -32,8 +36,27 @@ UA = "persona-research/0.1 (research script)"
 CUTOFF = time.time() - 365 * 86400
 
 
+_token = None
+
+
+def token():
+    global _token
+    if _token is None:
+        cid, sec = os.environ["REDDIT_CLIENT_ID"], os.environ["REDDIT_CLIENT_SECRET"]
+        req = urllib.request.Request(
+            "https://www.reddit.com/api/v1/access_token",
+            data=b"grant_type=client_credentials",
+            headers={"User-Agent": UA,
+                     "Authorization": "Basic " + base64.b64encode(f"{cid}:{sec}".encode()).decode()},
+        )
+        with urllib.request.urlopen(req, timeout=30) as r:
+            _token = json.load(r)["access_token"]
+    return _token
+
+
 def get(url):
-    req = urllib.request.Request(url, headers={"User-Agent": UA})
+    url = url.replace("https://www.reddit.com/", "https://oauth.reddit.com/").replace(".json?", "?")
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Authorization": "Bearer " + token()})
     with urllib.request.urlopen(req, timeout=30) as r:
         return json.load(r)
 
