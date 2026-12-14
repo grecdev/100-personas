@@ -1,0 +1,13 @@
+<header class="site">
+  <div class="site-row">
+    <a class="brand" routerLink="/" aria-label="Bible Chat personas, home">
+      <svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8"/><path d="M14 7h4v6h6v4h-6v8h-4v-8H8v-4h6z"/></svg>
+      <span>Bible Chat personas</span>
+    </a>
+  </div>
+  <nav class="site-nav" aria-label="Sections">
+    <a routerLink="/" routerLinkActive="on" ariaCurrentWhenActive="page" [routerLinkActiveOptions]="{ exact: true }"><span aria-hidden="true">🏠</span>Overview</a>
+    <a routerLink="/personas" routerLinkActive="on" ariaCurrentWhenActive="page"><span aria-hidden="true">👥</span>Personas</a>
+    <a routerLink="/posts" routerLinkActive="on" ariaCurrentWhenActive="page"><span aria-hidden="true">💬</span>Live Reddit posts</a>
+  </nav>
+</header>

@@ -5,9 +5,9 @@
       Composite US personas built from recent Reddit posts about grief, marriage, anxiety, loneliness and
       addiction. Each one links to the posts it came from. Names and details are fictional; no usernames are kept.
     </p>
-    @if (personas().length) {
+    @if (store.personas().length) {
       <div class="stats">
-        <div><b>{{ personas().length }}</b><span>personas</span></div>
+        <div><b>{{ store.personas().length }}</b><span>personas</span></div>
         <div><b>{{ sourceCount() }}</b><span>source posts</span></div>
         <div><b>{{ subCount() }}</b><span>subreddits</span></div>
       </div>
@@ -16,7 +16,7 @@
         <div class="mixcol">
           <h2>Faith stance</h2>
           @for (c of faithCounts(); track c.f) {
-            <button class="bar" [class.on]="activeFaith() === c.f" (click)="pick.emit({ kind: 'faith', value: c.f })">
+            <button class="bar" [class.on]="store.faith() === c.f" (click)="pick('faith', c.f)">
               <span class="lbl">{{ c.f }}</span>
               <span class="track"><i [class]="faithClass(c.f)" [style.width.%]="pct(c.n)"></i></span>
               <span class="n">{{ c.n }}</span>
@@ -26,7 +26,7 @@
         <div class="mixcol">
           <h2>Problem that brings them</h2>
           @for (c of problemCounts(); track c.pr) {
-            <button class="bar" [class.on]="activeProblem() === c.pr" (click)="pick.emit({ kind: 'problem', value: c.pr })">
+            <button class="bar" [class.on]="store.problem() === c.pr" (click)="pick('problem', c.pr)">
               <span class="lbl">{{ c.pr }}</span>
               <span class="track"><i class="pr" [style.width.%]="pct(c.n)"></i></span>
               <span class="n">{{ c.n }}</span>
@@ -35,8 +35,8 @@
         </div>
       </div>
     } @else {
-      <p class="lead state">@if (loading()) { Loading personas… } @else { {{ error() || 'No personas yet.' }} }</p>
+      <p class="lead state">@if (store.loading()) { Loading personas… } @else { {{ store.error() || 'No personas yet.' }} }</p>
     }
-    <button type="button" class="cta big" (click)="browse.emit()">Browse all personas →</button>
+    <a class="cta big" routerLink="/personas">Browse all personas →</a>
   </div>
 </header>
