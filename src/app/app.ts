@@ -1,5 +1,5 @@
 import { Component, computed, effect, signal } from '@angular/core';
-import { Faith, Persona } from './persona';
+import { Faith, Persona, Post, Sub } from './persona';
 
 type SortKey = 'id' | 'name' | 'age' | 'location' | 'faith' | 'problem';
 
@@ -20,6 +20,15 @@ export class App {
   readonly personas = signal<Persona[]>([]);
   readonly loading = signal(true);
   readonly error = signal('');
+  readonly liveError = signal<string | null>(null);
+  readonly view = signal<'personas' | 'posts'>('personas');
+
+  readonly subs = signal<Sub[]>([]);
+  readonly sub = signal('');
+  readonly posts = signal<Post[]>([]);
+  readonly postSort = signal<'top' | 'new'>('top');
+  readonly postsLoading = signal(false);
+  readonly postsError = signal('');
 
   readonly query = signal('');
   readonly faith = signal('');
@@ -95,10 +104,15 @@ export class App {
         );
       } catch {}
     });
-    fetch('personas.json')
+    fetch('api/subreddits')
+      .then((r) => (r.ok ? r.json() : []))
+      .then((d: Sub[]) => this.subs.set(d))
+      .catch(() => {});
+    fetch('api/personas')
       .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
-      .then((d: Persona[]) => {
-        this.personas.set(d);
+      .then((d: { personas: Persona[]; liveError: string | null }) => {
+        this.personas.set(d.personas);
+        this.liveError.set(d.liveError);
         const m = /^#persona-(\d+)$/.exec(location.hash);
         if (m) this.openId.set(+m[1]);
       })
@@ -107,6 +121,23 @@ export class App {
     addEventListener('keydown', (e) => {
       if (e.key === 'Escape') this.close();
     });
+  }
+
+  loadPosts() {
+    const sub = this.sub();
+    if (!sub) return;
+    this.postsLoading.set(true);
+    this.postsError.set('');
+    fetch(`api/posts?sub=${encodeURIComponent(sub.replace(/^r\//, ''))}&sort=${this.postSort()}`)
+      .then(async (r) => {
+        const d = await r.json();
+        if (!r.ok) throw new Error(d.error === 'reddit_not_configured'
+          ? 'The server has no Reddit API keys yet, so it cannot fetch posts.'
+          : 'Reddit did not answer. Try again in a minute.');
+        this.posts.set(d);
+      })
+      .catch((e: Error) => { this.posts.set([]); this.postsError.set(e.message); })
+      .finally(() => this.postsLoading.set(false));
   }
 
   sort(k: SortKey) {

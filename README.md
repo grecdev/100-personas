@@ -1,59 +1,38 @@
-# PersonaTable
+# 100 personas for Bible Chat
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.3.1.
+100 specific, realistic US personas of the Bible Chat audience, built from recent Reddit posts.
+Each persona links to the posts it came from. Names and details are fictional composites;
+no Reddit usernames are stored anywhere.
 
-## Development server
+- `src/` – Angular 22 app: sortable, filterable persona table, persona detail panel, and a
+  "Live Reddit posts" view.
+- `server/` – Node + Express backend. Fetches posts from Reddit's official API (app-only OAuth),
+  drops usernames, caches listings, and serves `/api/personas` with every source checked live.
+- `server/data/personas.json` – the 100 personas.
+- `research/ASSUMPTIONS.md` – decisions and assumptions.
 
-To start a local development server, run:
-
-```bash
-ng serve
-```
-
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
-
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+## Run it
 
 ```bash
-ng generate component component-name
+npm install && (cd server && npm install)
+cp server/.env.example server/.env   # add your Reddit script-app keys
+npx ng build                          # builds the app into dist/
+cd server && npm start                # http://localhost:3000 serves app + API
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+For development: `cd server && npm run dev` and, in another terminal, `npx ng serve`
+(proxies `/api` to port 3000).
 
-```bash
-ng generate --help
-```
+## Reddit API access
 
-## Building
+Since November 2025 Reddit requires approval for new API apps
+(Responsible Builder Policy). Request it via Reddit's "Data Access Request" form, then create a
+**script** app at https://www.reddit.com/prefs/apps and put its ID and secret in `server/.env`.
 
-To build the project run:
+## API
 
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+| Endpoint | What it returns |
+| --- | --- |
+| `GET /api/subreddits` | The subreddits studied and their topic |
+| `GET /api/posts?sub=Anxiety&sort=top\|new` | Recent text posts (last 12 months), no usernames |
+| `GET /api/personas` | All personas, each source refreshed from Reddit |

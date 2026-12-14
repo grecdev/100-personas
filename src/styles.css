@@ -45,3 +45,12 @@ blockquote{margin:10px 0;padding:10px 14px;border-left:4px solid var(--acc);back
 blockquote p{margin:0 0 6px}blockquote a{color:var(--acc2);font-size:14px}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--soft)}.stack td:empty{display:none}.bar{grid-template-columns:9em minmax(0,1fr) 2em}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.tabs{display:flex;gap:4px;border-bottom:2px solid var(--ink);margin-top:24px}
+.tabs button{font:inherit;font-weight:700;min-height:44px;padding:8px 18px;border:0;border-radius:8px 8px 0 0;background:transparent;color:var(--soft);cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--ink);color:var(--bg)}
+.warn{background:light-dark(#fbe3dc,#3a1d16);border-left:4px solid var(--acc);padding:10px 14px;margin:16px 0 0;border-radius:0 8px 8px 0;font-size:15px}
+.posts{display:grid;gap:12px;margin-bottom:64px}
+.posts article{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.posts h3{margin:4px 0 8px;font-size:18px;line-height:1.3}.posts h3 a{color:var(--ink)}
+.pmeta{margin:0;color:var(--soft);font-size:13px}.pbody{margin:0;white-space:pre-line;color:var(--soft);font-size:15px}
+blockquote small{display:block;color:var(--soft);font-size:13px;margin-top:2px}

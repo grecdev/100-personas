@@ -38,6 +38,49 @@
 </header>
 
 <main class="wrap">
+  <nav class="tabs" role="tablist">
+    <button role="tab" [attr.aria-selected]="view() === 'personas'" (click)="view.set('personas')">Personas</button>
+    <button role="tab" [attr.aria-selected]="view() === 'posts'" (click)="view.set('posts')">Live Reddit posts</button>
+  </nav>
+  @if (liveError() === 'reddit_not_configured') {
+    <p class="warn">The backend has no Reddit API keys yet. Personas show their saved quotes and links, but sources aren't being checked live.</p>
+  } @else if (liveError()) {
+    <p class="warn">Reddit didn't answer just now, so sources aren't being checked live.</p>
+  }
+
+  @if (view() === 'posts') {
+    <form class="filters" (submit)="$event.preventDefault(); loadPosts()">
+      <label class="grow">
+        <span>Subreddit</span>
+        <select id="sub" [value]="sub()" (change)="sub.set(val($event)); loadPosts()">
+          <option value="">Choose a subreddit…</option>
+          @for (s of subs(); track s.name) { <option [value]="s.name">{{ s.name }} · {{ s.topic }}</option> }
+        </select>
+      </label>
+      <label>
+        <span>Sort</span>
+        <select id="psort" [value]="postSort()" (change)="postSort.set($any(val($event))); loadPosts()">
+          <option value="top">Top this year</option>
+          <option value="new">Newest</option>
+        </select>
+      </label>
+    </form>
+    <p class="count" aria-live="polite">
+      @if (postsLoading()) { Fetching from Reddit… }
+      @else if (postsError()) { {{ postsError() }} }
+      @else if (sub()) { {{ posts().length }} text posts from the last 12 months. Usernames are never shown or stored. }
+      @else { Pick a subreddit to see what people there are posting about right now. }
+    </p>
+    <div class="posts">
+      @for (p of posts(); track p.id) {
+        <article>
+          <p class="pmeta">{{ p.subreddit }} · {{ p.date }} · {{ p.score }} points · {{ p.comments }} comments</p>
+          <h3><a [href]="p.url" target="_blank" rel="noopener">{{ p.title }}</a></h3>
+          <p class="pbody">{{ p.body.length > 600 ? p.body.slice(0, 600) + '…' : p.body }}</p>
+        </article>
+      }
+    </div>
+  } @else {
   <form class="filters" (submit)="$event.preventDefault()">
     <label class="grow">
       <span>Search</span>
@@ -70,7 +113,7 @@
   <p class="count" aria-live="polite">
     @if (loading()) { Loading… }
     @else if (error()) { {{ error() }} }
-    @else if (!personas().length) { No personas yet. They'll appear here once the Reddit research is done. }
+    @else if (!personas().length) { No personas yet. They'll appear here once posts have been collected from Reddit and the personas are written. }
     @else { Showing {{ rows().length }} of {{ personas().length }}. Click a row for the full persona. }
   </p>
 
@@ -106,6 +149,7 @@
       </tbody>
     </table>
   }
+  }
 </main>
 
 @if (open(); as p) {
@@ -128,7 +172,11 @@
     @for (s of p.sources; track s.url) {
       <blockquote>
         <p>“{{ s.quote }}”</p>
-        <a [href]="s.url" target="_blank" rel="noopener">{{ s.subreddit }} · {{ s.date }}</a>
+        <a [href]="s.url" target="_blank" rel="noopener">{{ s.title || s.subreddit }}</a>
+        <small>{{ s.subreddit }} · {{ s.date }}
+          @if (s.live === true) { · still live, {{ s.score }} points }
+          @else if (s.live === false) { · removed from Reddit }
+        </small>
       </blockquote>
     }
   </aside>
