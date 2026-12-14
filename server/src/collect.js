@@ -1,3 +1,4 @@
+import './env.js';
 // One-off: pull recent posts from every subreddit into research/raw/ so personas
 // can be written from them. Run: npm run collect (needs Reddit API keys in .env).
 import { mkdir, writeFile } from 'node:fs/promises';

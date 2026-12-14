@@ -1,3 +1,4 @@
+import './env.js';
 import { fileURLToPath } from 'node:url';
 import { existsSync } from 'node:fs';
 import { createApp } from './app.js';
