@@ -1,5 +1,5 @@
-:root{color-scheme:light dark;--bg:light-dark(#e7e4df,#171513);--panel:light-dark(#fff,#211e1b);--ink:light-dark(#141210,#eeeae4);--soft:light-dark(#5b5650,#a9a29a);--line:light-dark(#cfcac2,#38332e);--acc:#c8371e;--acc2:light-dark(#9e2a15,#ff7a5c)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+/* The app is always light, also on devices set to dark mode. --bg is the page background on every route. */
+:root{color-scheme:light;--bg:#fbf7ee;--panel:#fff;--ink:#141210;--soft:#5b5650;--line:#cfcac2;--acc:#c8371e;--acc2:#9e2a15}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
 .wrap{max-width:1240px;margin:0 auto;padding:0 20px}
@@ -17,7 +17,7 @@ th[aria-sort=ascending] button::after{content:" ↑";color:var(--acc)}th[aria-so
 th:not(:has(button)){padding:12px 10px;font-size:14px}
 td{padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:top;font-size:15px}
 td small{display:block;color:var(--soft);font-size:13px}.num{font-variant-numeric:tabular-nums}.sum{color:var(--soft);max-width:38ch}
-tbody tr{cursor:pointer}tbody tr:hover{background:light-dark(#f6f3ee,#2a2622)}
+tbody tr{cursor:pointer}tbody tr:hover{background:#f6f3ee}
 .none{text-align:center;padding:40px;cursor:default}
 .chip{display:inline-block;color:#fff;font-size:13px;padding:2px 9px;border-radius:999px;white-space:nowrap}
 .scrim{position:fixed;inset:0;background:rgb(0 0 0/.4)}
@@ -32,7 +32,7 @@ blockquote{margin:10px 0;padding:10px 14px;border-left:4px solid var(--acc);back
 blockquote p{margin:0 0 6px}blockquote a{color:var(--acc2);font-size:14px}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--soft)}.stack td:empty{display:none}.bar{grid-template-columns:9em minmax(0,1fr) 2em}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
-.warn{background:light-dark(#fbe3dc,#3a1d16);border-left:4px solid var(--acc);padding:10px 14px;margin:16px 0 0;border-radius:0 8px 8px 0;font-size:15px}
+.warn{background:#fbe3dc;border-left:4px solid var(--acc);padding:10px 14px;margin:16px 0 0;border-radius:0 8px 8px 0;font-size:15px}
 .posts{display:grid;gap:12px;margin-bottom:64px}
 .posts article{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
 .posts h3{margin:4px 0 8px;font-size:18px;line-height:1.3}.posts h3 a{color:var(--ink)}

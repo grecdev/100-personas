@@ -1,6 +1,6 @@
-/* Overview (home page). Uses the page variables from styles.css. */
+/* Overview (home page). Uses the page variables from app/styles/global.css. */
 :host{flex:1;display:flex;flex-direction:column}
-.top{flex:1;background:var(--ink);color:var(--bg);padding:40px 0 32px}
+.top{flex:1;padding:40px 0 32px}
 h1{font-size:clamp(30px,4.4vw,50px);line-height:1.05;margin:0 0 14px;max-width:900px;letter-spacing:-.02em}
 .lead{max-width:68ch;margin:0;opacity:.85}
 .stats{display:flex;flex-wrap:wrap;gap:12px 40px;margin:28px 0}
@@ -9,10 +9,10 @@ h1{font-size:clamp(30px,4.4vw,50px);line-height:1.05;margin:0 0 14px;max-width:9
 .mix{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:24px 48px}
 .mix h2{font-size:15px;margin:0 0 8px;font-weight:500;opacity:.8}
 .bar{all:unset;box-sizing:border-box;display:grid;grid-template-columns:11em minmax(0,1fr) 2.2em;gap:10px;align-items:center;width:100%;min-height:32px;padding:2px 6px;border-radius:6px;cursor:pointer;font-size:14px}
-.bar:hover,.bar.on{background:rgb(255 255 255/.08)}.bar.on .lbl{color:var(--acc);font-weight:700}
+.bar:hover,.bar.on{background:rgb(0 0 0/.05)}.bar.on .lbl{color:var(--acc);font-weight:700}
 .bar:focus-visible{outline:2px solid var(--acc)}
 .track{height:10px;background:rgb(127 127 127/.25);border-radius:5px;overflow:hidden}
 .track i{display:block;height:100%}.n{text-align:end;font-variant-numeric:tabular-nums}
 .hint{font-size:14px;opacity:.7;margin:0 0 12px}.state{margin-top:24px}
-.pr{background:var(--bg)}
+.pr{background:var(--soft)}
 .cta.big{margin-top:32px;font-family:Inter,system-ui,sans-serif;font-size:17px;min-height:48px;padding:12px 24px}

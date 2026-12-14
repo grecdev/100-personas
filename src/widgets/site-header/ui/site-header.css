@@ -1,12 +1,12 @@
 /* Site header, styled after thebiblechat.com: white bar that sticks to the top, Inter font. */
 /* Sticky sits on the host: the <header> inside is exactly as tall as the host, so it could not stick on its own. */
 :host{display:block;position:sticky;top:0;z-index:20}
-.site{background:light-dark(#fff,#141210);color:light-dark(#000,#f2efe9);font-family:Inter,system-ui,sans-serif;padding:16px 8px 8px;border-bottom:1px solid light-dark(#f0eee4,#2b2723)}
+.site{background:#fff;color:#000;font-family:Inter,system-ui,sans-serif;padding:16px 8px 8px;border-bottom:1px solid #f0eee4}
 .site-row{display:flex;align-items:center;justify-content:space-between;gap:12px;max-width:1240px;margin:0 auto;padding:0 12px}
 .brand{display:flex;align-items:center;gap:8px;color:inherit;text-decoration:none;font-weight:700;font-size:16px}
 .mark{width:26px;height:26px;flex:none}.mark rect{fill:#fbbf24}.mark path{fill:#030712}
 .site-nav{display:flex;justify-content:center;flex-wrap:wrap;gap:4px 16px;max-width:1240px;margin:8px auto 0}
 .site-nav a{display:flex;align-items:center;gap:6px;min-height:40px;padding:4px 10px;border-radius:8px;color:inherit;text-decoration:none;font-size:15px}
-.site-nav a:hover{background:light-dark(#f5f5f4,#221f1c)}
+.site-nav a:hover{background:#f5f5f4}
 .site-nav a.on{font-weight:700;box-shadow:inset 0 -2px #fbbf24}
 .site a:focus-visible{outline:2px solid #f59e0b;outline-offset:2px}
