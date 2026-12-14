@@ -1,5 +1,13 @@
 export type Faith = 'Committed believer' | 'Struggling believer' | 'Lapsed / deconstructing' | 'Spiritual seeker' | 'Skeptic';
 
+export const FAITHS: Faith[] = [
+  'Committed believer',
+  'Struggling believer',
+  'Lapsed / deconstructing',
+  'Spiritual seeker',
+  'Skeptic',
+];
+
 export interface Source {
   postId: string;       // Reddit post id; the backend refreshes it from the API
   url: string;          // link to the Reddit post (no usernames)
@@ -29,21 +37,4 @@ export interface Persona {
   funnelReaction: string; // how they'd react to onboarding / paywall / ads
   adHook: string;         // a message that would make them tap
   sources: Source[];
-}
-
-export interface Post {
-  id: string;
-  subreddit: string;
-  topic: string;
-  date: string;
-  title: string;
-  body: string;
-  url: string;
-  score: number;
-  comments: number;
-}
-
-export interface Sub {
-  name: string;
-  topic: string;
 }

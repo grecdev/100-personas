@@ -1,0 +1,42 @@
+<div class="top">
+  <div class="wrap">
+    <h1>100 people who might open Bible Chat, and what they'd do next</h1>
+    <p class="lead">
+      Composite US personas built from recent Reddit posts about grief, marriage, anxiety, loneliness and
+      addiction. Each one links to the posts it came from. Names and details are fictional; no usernames are kept.
+    </p>
+    @if (store.personas().length) {
+      <div class="stats">
+        <div><b>{{ store.personas().length }}</b><span>personas</span></div>
+        <div><b>{{ sourceCount() }}</b><span>source posts</span></div>
+        <div><b>{{ subCount() }}</b><span>subreddits</span></div>
+      </div>
+      <p class="hint">Click a bar to see those personas.</p>
+      <div class="mix">
+        <div class="mixcol">
+          <h2>Faith stance</h2>
+          @for (c of faithCounts(); track c.f) {
+            <button class="bar" [class.on]="filters.faith() === c.f" (click)="pick('faith', c.f)">
+              <span class="lbl">{{ c.f }}</span>
+              <span class="track"><i [class]="faithClass(c.f)" [style.width.%]="pct(c.n)"></i></span>
+              <span class="n">{{ c.n }}</span>
+            </button>
+          }
+        </div>
+        <div class="mixcol">
+          <h2>Problem that brings them</h2>
+          @for (c of problemCounts(); track c.pr) {
+            <button class="bar" [class.on]="filters.problem() === c.pr" (click)="pick('problem', c.pr)">
+              <span class="lbl">{{ c.pr }}</span>
+              <span class="track"><i class="pr" [style.width.%]="pct(c.n)"></i></span>
+              <span class="n">{{ c.n }}</span>
+            </button>
+          }
+        </div>
+      </div>
+    } @else {
+      <p class="lead state">@if (store.loading()) { Loading personas… } @else { {{ store.error() || 'No personas yet.' }} }</p>
+    }
+    <a class="cta big" routerLink="/personas">Browse all personas →</a>
+  </div>
+</div>
