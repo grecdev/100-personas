@@ -4,10 +4,29 @@
       <svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8"/><path d="M14 7h4v6h6v4h-6v8h-4v-8H8v-4h6z"/></svg>
       <span>Bible Chat personas</span>
     </a>
-    <nav class="site-nav" aria-label="Sections">
-      <a routerLink="/" routerLinkActive="on" ariaCurrentWhenActive="page" [routerLinkActiveOptions]="{ exact: true }">Overview</a>
-      <a routerLink="/personas" routerLinkActive="on" ariaCurrentWhenActive="page">Personas</a>
-      <a routerLink="/posts" routerLinkActive="on" ariaCurrentWhenActive="page">Live Reddit posts</a>
+
+    <!-- Desktop: the links in the bar -->
+    <nav class="site-nav desktop-only" aria-label="Sections">
+      @for (l of links; track l.path) {
+        <a [routerLink]="l.path" routerLinkActive="on" ariaCurrentWhenActive="page" [routerLinkActiveOptions]="{ exact: l.exact }">{{ l.label }}</a>
+      }
     </nav>
+
+    <!-- Phones: a hamburger button that opens the sidebar -->
+    <button #menuButton type="button" class="menu-button mobile-only" aria-controls="site-sidebar" [attr.aria-expanded]="open()" (click)="toggle()">
+      <span class="burger" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span class="visually-hidden">Menu</span>
+    </button>
   </div>
+
+  <div class="sidebar-scrim mobile-only" [class.open]="open()" (click)="close()" aria-hidden="true"></div>
+  <nav id="site-sidebar" class="sidebar mobile-only" [class.open]="open()" [inert]="!open()" aria-label="Sections">
+    <div class="sidebar-top">
+      <span class="sidebar-title">Menu</span>
+      <button #closeButton type="button" class="sidebar-close" aria-label="Close menu" (click)="close()">×</button>
+    </div>
+    @for (l of links; track l.path) {
+      <a [routerLink]="l.path" routerLinkActive="on" ariaCurrentWhenActive="page" [routerLinkActiveOptions]="{ exact: l.exact }">{{ l.label }}</a>
+    }
+  </nav>
 </header>
