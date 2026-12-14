@@ -1,3 +1,18 @@
+<header class="site">
+  <div class="site-row">
+    <a class="brand" href="./" aria-label="Bible Chat personas, home" (click)="$event.preventDefault(); go('overview')">
+      <svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8"/><path d="M14 7h4v6h6v4h-6v8h-4v-8H8v-4h6z"/></svg>
+      <span>Bible Chat personas</span>
+    </a>
+  </div>
+  <nav class="site-nav" aria-label="Sections">
+    <button type="button" [class.on]="view() === 'overview'" [attr.aria-current]="view() === 'overview' ? 'page' : null" (click)="go('overview')"><span aria-hidden="true">🏠</span>Overview</button>
+    <button type="button" [class.on]="view() === 'personas'" [attr.aria-current]="view() === 'personas' ? 'page' : null" (click)="go('personas')"><span aria-hidden="true">👥</span>Personas</button>
+    <button type="button" [class.on]="view() === 'posts'" [attr.aria-current]="view() === 'posts' ? 'page' : null" (click)="go('posts')"><span aria-hidden="true">💬</span>Live Reddit posts</button>
+  </nav>
+</header>
+
+@if (view() === 'overview') {
 <header class="top">
   <div class="wrap">
     <h1>100 people who might open Bible Chat, and what they'd do next</h1>
@@ -11,11 +26,12 @@
         <div><b>{{ sourceCount() }}</b><span>source posts</span></div>
         <div><b>{{ subCount() }}</b><span>subreddits</span></div>
       </div>
+      <p class="hint">Click a bar to see those personas.</p>
       <div class="mix">
         <div class="mixcol">
           <h2>Faith stance</h2>
           @for (c of faithCounts(); track c.f) {
-            <button class="bar" [class.on]="faith() === c.f" (click)="faith.set(faith() === c.f ? '' : c.f)">
+            <button class="bar" [class.on]="faith() === c.f" (click)="showGroup('faith', c.f)">
               <span class="lbl">{{ c.f }}</span>
               <span class="track"><i [class]="faithClass(c.f)" [style.width.%]="pct(c.n)"></i></span>
               <span class="n">{{ c.n }}</span>
@@ -25,7 +41,7 @@
         <div class="mixcol">
           <h2>Problem that brings them</h2>
           @for (c of problemCounts(); track c.pr) {
-            <button class="bar" [class.on]="problem() === c.pr" (click)="problem.set(problem() === c.pr ? '' : c.pr)">
+            <button class="bar" [class.on]="problem() === c.pr" (click)="showGroup('problem', c.pr)">
               <span class="lbl">{{ c.pr }}</span>
               <span class="track"><i class="pr" [style.width.%]="pct(c.n)"></i></span>
               <span class="n">{{ c.n }}</span>
@@ -33,15 +49,14 @@
           }
         </div>
       </div>
+    } @else {
+      <p class="lead state">@if (loading()) { Loading personas… } @else { {{ error() || 'No personas yet.' }} }</p>
     }
+    <button type="button" class="cta big" (click)="go('personas')">Browse all personas →</button>
   </div>
 </header>
-
+} @else {
 <main class="wrap">
-  <nav class="tabs" role="tablist">
-    <button role="tab" [attr.aria-selected]="view() === 'personas'" (click)="view.set('personas')">Personas</button>
-    <button role="tab" [attr.aria-selected]="view() === 'posts'" (click)="view.set('posts')">Live Reddit posts</button>
-  </nav>
   @if (liveError() === 'reddit_not_configured') {
     <p class="warn">The backend has no Reddit API keys yet. Personas show their saved quotes and links, but sources aren't being checked live.</p>
   } @else if (liveError()) {
@@ -151,6 +166,7 @@
   }
   }
 </main>
+}
 
 @if (open(); as p) {
   <div class="scrim" (click)="close()"></div>

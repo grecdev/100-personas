@@ -21,7 +21,7 @@ export class App {
   readonly loading = signal(true);
   readonly error = signal('');
   readonly liveError = signal<string | null>(null);
-  readonly view = signal<'personas' | 'posts'>('personas');
+  readonly view = signal<'overview' | 'personas' | 'posts'>('overview');
 
   readonly subs = signal<Sub[]>([]);
   readonly sub = signal('');
@@ -180,6 +180,19 @@ export class App {
 
   val(e: Event) {
     return (e.target as HTMLInputElement).value;
+  }
+
+  /** From the overview, open the persona table filtered to one group. */
+  showGroup(kind: 'faith' | 'problem', value: string): void {
+    this.reset();
+    (kind === 'faith' ? this.faith : this.problem).set(value);
+    this.view.set('personas');
+    scrollTo({ top: 0 });
+  }
+
+  go(v: 'overview' | 'personas' | 'posts'): void {
+    this.view.set(v);
+    scrollTo({ top: 0 });
   }
 }
 
