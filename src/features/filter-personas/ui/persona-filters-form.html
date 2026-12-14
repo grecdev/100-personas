@@ -1,0 +1,28 @@
+<form class="filters" (submit)="$event.preventDefault()">
+  <label class="grow">
+    <span>Search</span>
+    <input id="q" type="search" placeholder="Name, situation, quote, subreddit…" [value]="filters.query()" (input)="filters.query.set(val($event))" />
+  </label>
+  <label>
+    <span>Faith</span>
+    <select id="faith" [value]="filters.faith()" (change)="filters.faith.set(val($event))">
+      <option value="">All</option>
+      @for (f of faiths; track f) { <option [value]="f" [selected]="filters.faith() === f">{{ f }}</option> }
+    </select>
+  </label>
+  <label>
+    <span>Problem</span>
+    <select id="problem" [value]="filters.problem()" (change)="filters.problem.set(val($event))">
+      <option value="">All</option>
+      @for (p of store.problems(); track p) { <option [value]="p" [selected]="filters.problem() === p">{{ p }}</option> }
+    </select>
+  </label>
+  <label>
+    <span>Age</span>
+    <select id="age" [value]="filters.ageBand()" (change)="filters.ageBand.set(val($event))">
+      <option value="">All</option>
+      @for (b of bands; track b) { <option [value]="b" [selected]="filters.ageBand() === b">{{ b }}</option> }
+    </select>
+  </label>
+  <button type="button" class="ghost" (click)="filters.reset()">Clear</button>
+</form>

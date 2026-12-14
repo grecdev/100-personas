@@ -1,0 +1,33 @@
+<main class="wrap">
+  <form class="filters" (submit)="$event.preventDefault(); loadPosts()">
+    <label class="grow">
+      <span>Subreddit</span>
+      <select id="sub" [value]="sub()" (change)="sub.set(val($event)); loadPosts()">
+        <option value="">Choose a subreddit…</option>
+        @for (s of subs(); track s.name) { <option [value]="s.name">{{ s.name }} · {{ s.topic }}</option> }
+      </select>
+    </label>
+    <label>
+      <span>Sort</span>
+      <select id="psort" [value]="postSort()" (change)="postSort.set($any(val($event))); loadPosts()">
+        <option value="top">Top this year</option>
+        <option value="new">Newest</option>
+      </select>
+    </label>
+  </form>
+  <p class="count" aria-live="polite">
+    @if (postsLoading()) { Fetching from Reddit… }
+    @else if (postsError()) { {{ postsError() }} }
+    @else if (sub()) { {{ posts().length }} text posts from the last 12 months. Usernames are never shown or stored. }
+    @else { Pick a subreddit to see what people there are posting about right now. }
+  </p>
+  <div class="posts">
+    @for (p of posts(); track p.id) {
+      <article>
+        <p class="pmeta">{{ p.subreddit }} · {{ p.date }} · {{ p.score }} points · {{ p.comments }} comments</p>
+        <h3><a [href]="p.url" target="_blank" rel="noopener">{{ p.title }}</a></h3>
+        <p class="pbody">{{ p.body.length > 600 ? p.body.slice(0, 600) + '…' : p.body }}</p>
+      </article>
+    }
+  </div>
+</main>
