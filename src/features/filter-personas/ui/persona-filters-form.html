@@ -18,13 +18,6 @@
     </select>
   </label>
   <label>
-    <span>Age</span>
-    <select id="age" [value]="filters.ageBand()" (change)="filters.ageBand.set(val($event))">
-      <option value="">All</option>
-      @for (b of bands; track b) { <option [value]="b" [selected]="filters.ageBand() === b">{{ b }}</option> }
-    </select>
-  </label>
-  <label>
     <span>US</span>
     <select id="us" [value]="filters.us()" (change)="filters.us.set(val($event))">
       <option value="">All</option>

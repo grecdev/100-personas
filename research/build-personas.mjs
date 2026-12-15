@@ -20,7 +20,7 @@ export function loadPosts(dir = rawDir) {
 
 export function build(posts) {
   return PERSONAS.map((p, i) => {
-    const { faith, problem, name, age, gender, location, occupation, household, fromPost,
+    const { faith, problem, name, location, fromPost,
       summary, story, wants, objections, funnelReaction, adHook, sources, crisis } = p;
     const src = sources.map(([postId, quote]) => {
       const post = posts.get(postId);
@@ -29,7 +29,7 @@ export function build(posts) {
     });
     const confirmed = sources.some(([postId]) => usSignal(posts.get(postId)));
     return {
-      id: i + 1, name, age, gender, location, occupation, household, faith, problem,
+      id: i + 1, name, location, faith, problem,
       fromPost, summary, story, wants, objections,
       funnelReaction: crisis ? funnelReaction + CRISIS : funnelReaction,
       adHook,

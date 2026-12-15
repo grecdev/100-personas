@@ -4,7 +4,7 @@ import { PersonaFilters } from './persona-filters';
 
 const persona = (over: Partial<Persona>): Persona =>
   ({
-    id: 1, name: 'Ana', age: 34, gender: '', location: 'Ohio', occupation: 'Nurse', household: '',
+    id: 1, name: 'Ana', location: 'Ohio',
     faith: 'Skeptic', problem: 'Grief', summary: '', story: '', wants: '', objections: '',
     funnelReaction: '', adHook: '', sources: [], ...over,
   }) as Persona;
@@ -12,33 +12,21 @@ const persona = (over: Partial<Persona>): Persona =>
 describe('PersonaFilters', () => {
   beforeEach(() => localStorage.removeItem('pt-filters'));
 
-  it('matches on faith, problem, age band and search text', () => {
+  it('matches on faith, problem and search text', () => {
     const filters = TestBed.inject(PersonaFilters);
     const ana = persona({});
-    const ben = persona({ id: 2, name: 'Ben', age: 61, faith: 'Spiritual seeker', problem: 'Anxiety' });
+    const ben = persona({ id: 2, name: 'Ben', faith: 'Spiritual seeker', problem: 'Anxiety' });
 
     expect([ana, ben].filter(filters.matches())).toEqual([ana, ben]);
     filters.faith.set('Skeptic');
     expect([ana, ben].filter(filters.matches())).toEqual([ana]);
     filters.reset();
-    filters.ageBand.set('60+');
-    expect([ana, ben].filter(filters.matches())).toEqual([ben]);
-    filters.reset();
-    filters.query.set('nurse');
+    filters.query.set('ohio');
     expect([ana, ben].filter(filters.matches()).length).toBe(2);
     filters.query.set('ben');
     expect([ana, ben].filter(filters.matches())).toEqual([ben]);
   });
 
-  it('has a "Not mentioned" age band for personas whose posts give no age', () => {
-    const filters = TestBed.inject(PersonaFilters);
-    const ana = persona({});
-    const kim = persona({ id: 2, age: null });
-    filters.ageBand.set('Not mentioned');
-    expect([ana, kim].filter(filters.matches())).toEqual([kim]);
-    filters.ageBand.set('30–44');
-    expect([ana, kim].filter(filters.matches())).toEqual([ana]);
-  });
 
   it('filters on US evidence', () => {
     const filters = TestBed.inject(PersonaFilters);

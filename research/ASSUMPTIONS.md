@@ -17,12 +17,11 @@
   show no sign of another country (no £/€, NHS, "mum", Canadian or other foreign places). Posts with a
   foreign sign and no US sign are not used. Every persona has `usEvidence`: `confirmed` (a source has
   a US sign) or `likely` (none says where it is from). The app shows it as a label and a filter.
-- **Only real details** (decided 2026-12-15): age, gender, location, occupation and household are
-  filled in only when a source post states them (or makes them plain, like "my husband" or
-  "28M Texas"). Otherwise they are `null` and the app shows "Not mentioned". The validator traces
-  every stated age, gender, state and job back to the post text and fails if it can't. Each persona
-  also has `fromPost`: short facts that are in the posts. Summary and story only paraphrase the
-  posts. Pronouns are "they" when the post doesn't say the poster's gender.
+- **Only real details** (decided 2026-12-15): age, gender, work and home life are not kept at all.
+  Location is filled in only when a source post names the state; otherwise it is `null` and the
+  app shows "Not mentioned". The validator checks each stated location against the post text.
+  Each persona has `fromPost`: short facts that are in the posts. Summary and story only paraphrase
+  the posts. Pronouns are "they" when the post doesn't say the poster's gender.
 - **Predicted, not reported**: wants, objections, funnel reaction and ad line are our predictions
   from the posts; the app shows them under "Predicted". The faith stance is a segment we assign
   from the subreddit and the post's tone, to hit the 20/25/20/20/15 mix.

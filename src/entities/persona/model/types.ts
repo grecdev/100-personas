@@ -38,12 +38,8 @@ export const NOT_MENTIONED = 'Not mentioned';
 export interface Persona {
   id: number;
   name: string;           // pseudonym: never the poster's name
-  // Each detail is set only when a source post states it; null means the posts don't say.
-  age: number | null;
-  gender: string | null;
+  // Set only when a source post states it; null means the posts don't say.
   location: string | null;   // US state at most, never a town small enough to identify anyone
-  occupation: string | null;
-  household: string | null;
   fromPost?: string[];    // short facts that are in the source posts
   faith: Faith;
   problem: string;        // problem category, e.g. Grief, Marriage, Anxiety

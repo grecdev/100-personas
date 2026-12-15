@@ -2,11 +2,7 @@
   {
     "id": 1,
     "name": "Brianna",
-    "age": null,
-    "gender": null,
     "location": null,
-    "occupation": null,
-    "household": null,
     "faith": "Committed believer",
     "problem": "Faith",
     "fromPost": [
@@ -34,11 +30,7 @@
   {
     "id": 2,
     "name": "Caleb",
-    "age": null,
-    "gender": null,
     "location": null,
-    "occupation": null,
-    "household": null,
     "faith": "Committed believer",
     "problem": "Faith",
     "fromPost": [
@@ -66,11 +58,7 @@
   {
     "id": 3,
     "name": "Marisol",
-    "age": null,
-    "gender": "Woman",
     "location": null,
-    "occupation": null,
-    "household": "A mother; her baby has had health problems since infancy",
     "faith": "Committed believer",
     "problem": "Anxiety",
     "fromPost": [
@@ -98,11 +86,7 @@
   {
     "id": 4,
     "name": "Daniel",
-    "age": 32,
-    "gender": "Man",
     "location": null,
-    "occupation": null,
-    "household": "Single after leaving his ex-husband",
     "faith": "Committed believer",
     "problem": "Faith",
     "fromPost": [
@@ -133,11 +117,7 @@
   {
     "id": 5,
     "name": "Travis",
-    "age": null,
-    "gender": null,
     "location": null,
-    "occupation": null,
-    "household": null,
     "faith": "Committed believer",
     "problem": "Faith",
     "fromPost": [
@@ -165,11 +145,7 @@
   {
     "id": 6,
     "name": "Ronald",
-    "age": null,
-    "gender": "Man",
     "location": null,
-    "occupation": null,
-    "household": null,
     "faith": "Committed believer",
     "problem": "Faith",
     "fromPost": [
@@ -198,11 +174,7 @@
   {
     "id": 7,
     "name": "Hannah",
-    "age": null,
-    "gender": "Woman",
     "location": null,
-    "occupation": null,
-    "household": null,
     "faith": "Committed believer",
     "problem": "Faith",
     "fromPost": [
@@ -231,11 +203,7 @@
   {
     "id": 8,
     "name": "Melissa",
-    "age": null,
-    "gender": "Woman",
     "location": null,
-    "occupation": null,
-    "household": "Married",
     "faith": "Committed believer",
     "problem": "Faith",
     "fromPost": [
@@ -265,11 +233,7 @@
   {
     "id": 9,
     "name": "Jordan",
-    "age": null,
-    "gender": null,
     "location": null,
-    "occupation": null,
-    "household": null,
     "faith": "Committed believer",
     "problem": "Faith",
     "fromPost": [
@@ -297,11 +261,7 @@
   {
     "id": 10,
     "name": "Marcus",
-    "age": null,
-    "gender": null,
     "location": null,
-    "occupation": null,
-    "household": null,
     "faith": "Committed believer",
     "problem": "Faith",
     "fromPost": [
@@ -331,11 +291,7 @@
   {
     "id": 11,
     "name": "Kevin",
-    "age": null,
-    "gender": null,
     "location": null,
-    "occupation": "Works an overnight warehouse shift alone",
-    "household": "Lived with their parents at 40 after an injury",
     "faith": "Committed believer",
     "problem": "Faith",
     "fromPost": [
@@ -365,11 +321,7 @@
   {
     "id": 12,
     "name": "Grace",
-    "age": 24,
-    "gender": null,
     "location": null,
-    "occupation": null,
-    "household": null,
     "faith": "Committed believer",
     "problem": "Anxiety",
     "fromPost": [
@@ -397,11 +349,7 @@
   {
     "id": 13,
     "name": "Rebecca",
-    "age": null,
-    "gender": null,
     "location": null,
-    "occupation": null,
-    "household": "Family are Jehovah's Witnesses",
     "faith": "Committed believer",
     "problem": "Faith",
     "fromPost": [
@@ -430,11 +378,7 @@
   {
     "id": 14,
     "name": "Aaron",
-    "age": null,
-    "gender": null,
     "location": null,
-    "occupation": null,
-    "household": "Family with four kids",
     "faith": "Committed believer",
     "problem": "Loneliness",
     "fromPost": [
@@ -463,11 +407,7 @@
   {
     "id": 15,
     "name": "Darnell",
-    "age": null,
-    "gender": null,
     "location": null,
-    "occupation": null,
-    "household": "Has been living in their car for about a year",
     "faith": "Committed believer",
     "problem": "Faith",
     "fromPost": [
@@ -495,11 +435,7 @@
   {
     "id": 16,
     "name": "Tyler",
-    "age": null,
-    "gender": null,
     "location": null,
-    "occupation": null,
-    "household": null,
     "faith": "Committed believer",
     "problem": "Anxiety",
     "fromPost": [
@@ -528,11 +464,7 @@
   {
     "id": 17,
     "name": "Joy",
-    "age": null,
-    "gender": "Woman",
     "location": null,
-    "occupation": null,
-    "household": "Married to a Muslim man",
     "faith": "Committed believer",
     "problem": "Marriage",
     "fromPost": [
@@ -561,11 +493,7 @@
   {
     "id": 18,
     "name": "Steven",
-    "age": null,
-    "gender": null,
     "location": null,
-    "occupation": null,
-    "household": null,
     "faith": "Committed believer",
     "problem": "Marriage",
     "fromPost": [
@@ -591,11 +519,7 @@
   {
     "id": 19,
     "name": "Ana",
-    "age": null,
-    "gender": null,
     "location": null,
-    "occupation": null,
-    "household": null,
     "faith": "Committed believer",
     "problem": "Faith",
     "fromPost": [
@@ -622,11 +546,7 @@
   {
     "id": 20,
     "name": "Debbie",
-    "age": null,
-    "gender": null,
     "location": null,
-    "occupation": null,
-    "household": null,
     "faith": "Committed believer",
     "problem": "Loneliness",
     "fromPost": [
@@ -653,11 +573,7 @@
   {
     "id": 21,
     "name": "Paul",
-    "age": null,
-    "gender": "Man",
     "location": "California",
-    "occupation": "IT infrastructure work at an adult-content company; later moved to another company",
-    "household": "Married, father of four; also helps care for his father",
     "faith": "Struggling believer",
     "problem": "Faith",
     "fromPost": [
@@ -693,11 +609,7 @@
   {
     "id": 22,
     "name": "Lisa",
-    "age": 40,
-    "gender": null,
     "location": null,
-    "occupation": null,
-    "household": null,
     "faith": "Struggling believer",
     "problem": "Anxiety",
     "fromPost": [
@@ -726,11 +638,7 @@
   {
     "id": 23,
     "name": "Kayla",
-    "age": null,
-    "gender": "Woman",
     "location": null,
-    "occupation": "Has a job (not named)",
-    "household": "Married",
     "faith": "Struggling believer",
     "problem": "Grief",
     "fromPost": [
@@ -759,11 +667,7 @@
   {
     "id": 24,
     "name": "Destiny",
-    "age": null,
-    "gender": "Woman",
     "location": null,
-    "occupation": null,
-    "household": "Lives with her partner",
     "faith": "Struggling believer",
     "problem": "Grief",
     "fromPost": [
@@ -792,11 +696,7 @@
   {
     "id": 25,
     "name": "Ashley",
-    "age": null,
-    "gender": "Woman",
     "location": null,
-    "occupation": null,
-    "household": "Engaged; her fiancé recently came to faith",
     "faith": "Struggling believer",
     "problem": "Grief",
     "fromPost": [
@@ -825,11 +725,7 @@
   {
     "id": 26,
     "name": "Tasha",
-    "age": 36,
-    "gender": "Woman",
     "location": "Louisiana",
-    "occupation": "Stay-at-home mom",
-    "household": "Married, three kids, facing eviction; plans to move back to Florida and leave her husband",
     "faith": "Struggling believer",
     "problem": "Marriage",
     "fromPost": [
@@ -859,11 +755,7 @@
   {
     "id": 27,
     "name": "Greg",
-    "age": 42,
-    "gender": "Man",
     "location": null,
-    "occupation": "Firefighter-paramedic (17 years)",
-    "household": "Married 19 years, three teenage daughters",
     "faith": "Struggling believer",
     "problem": "Marriage",
     "fromPost": [
@@ -892,11 +784,7 @@
   {
     "id": 28,
     "name": "Nathan",
-    "age": null,
-    "gender": null,
     "location": null,
-    "occupation": null,
-    "household": null,
     "faith": "Struggling believer",
     "problem": "Faith",
     "fromPost": [
@@ -924,11 +812,7 @@
   {
     "id": 29,
     "name": "Megan",
-    "age": null,
-    "gender": null,
     "location": null,
-    "occupation": null,
-    "household": null,
     "faith": "Struggling believer",
     "problem": "Faith",
     "fromPost": [
@@ -955,11 +839,7 @@
   {
     "id": 30,
     "name": "Erik",
-    "age": null,
-    "gender": null,
     "location": null,
-    "occupation": null,
-    "household": null,
     "faith": "Struggling believer",
     "problem": "Faith",
     "fromPost": [
@@ -986,11 +866,7 @@
   {
     "id": 31,
     "name": "Brian",
-    "age": null,
-    "gender": null,
     "location": null,
-    "occupation": null,
-    "household": null,
     "faith": "Struggling believer",
     "problem": "Doubt",
     "fromPost": [
@@ -1018,11 +894,7 @@
   {
     "id": 32,
     "name": "Jasmine",
-    "age": 22,
-    "gender": "Woman",
     "location": null,
-    "occupation": null,
-    "household": "Lived with her mother, who died this year; she was adopted",
     "faith": "Struggling believer",
     "problem": "Grief",
     "fromPost": [
@@ -1051,11 +923,7 @@
   {
     "id": 33,
     "name": "Carol",
-    "age": 70,
-    "gender": "Woman",
     "location": "California",
-    "occupation": "No longer works",
-    "household": "Divorced, lives alone in a mobile home; two daughters and grandkids",
     "faith": "Struggling believer",
     "problem": "Loneliness",
     "fromPost": [
@@ -1085,11 +953,7 @@
   {
     "id": 34,
     "name": "Josh",
-    "age": 32,
-    "gender": "Man",
     "location": null,
-    "occupation": "Works hourly; his hours were cut",
-    "household": "Widowed; his wife and unborn son died",
     "faith": "Struggling believer",
     "problem": "Grief",
     "fromPost": [
@@ -1125,11 +989,7 @@
   {
     "id": 35,
     "name": "Ray",
-    "age": null,
-    "gender": "Man",
     "location": null,
-    "occupation": null,
-    "household": "Widowed after 10 years; has a stepdaughter and a granddaughter",
     "faith": "Struggling believer",
     "problem": "Grief",
     "fromPost": [
@@ -1157,11 +1017,7 @@
   {
     "id": 36,
     "name": "Chris",
-    "age": 38,
-    "gender": "Man",
     "location": null,
-    "occupation": "Military, about to retire",
-    "household": "Separated; two teenage kids live with him",
     "faith": "Struggling believer",
     "problem": "Marriage",
     "fromPost": [
@@ -1190,11 +1046,7 @@
   {
     "id": 37,
     "name": "Lauren",
-    "age": null,
-    "gender": "Woman",
     "location": null,
-    "occupation": null,
-    "household": "Divorcing, with a toddler",
     "faith": "Struggling believer",
     "problem": "Marriage",
     "fromPost": [
@@ -1223,11 +1075,7 @@
   {
     "id": 38,
     "name": "Amy",
-    "age": 38,
-    "gender": "Woman",
     "location": null,
-    "occupation": "Works full-time (job not named)",
-    "household": "Married 12 years, two kids (9 and 12)",
     "faith": "Struggling believer",
     "problem": "Marriage",
     "fromPost": [
@@ -1255,11 +1103,7 @@
   {
     "id": 39,
     "name": "Dustin",
-    "age": null,
-    "gender": "Man",
     "location": null,
-    "occupation": "Swing-shift worker at a paper-making factory",
-    "household": "Married",
     "faith": "Struggling believer",
     "problem": "Anxiety",
     "fromPost": [
@@ -1287,11 +1131,7 @@
   {
     "id": 40,
     "name": "Brittany",
-    "age": 26,
-    "gender": "Woman",
     "location": null,
-    "occupation": "Works about 60 hours a week",
-    "household": "Together 10+ years, a son of almost 3, two dogs",
     "faith": "Struggling believer",
     "problem": "Marriage",
     "fromPost": [
@@ -1320,11 +1160,7 @@
   {
     "id": 41,
     "name": "Wes",
-    "age": 28,
-    "gender": "Man",
     "location": "Texas (works in West Texas)",
-    "occupation": "Works 25 days on, 12 off (job not named)",
-    "household": "Married; his wife is a waitress",
     "faith": "Struggling believer",
     "problem": "Marriage",
     "fromPost": [
@@ -1352,11 +1188,7 @@
   {
     "id": 42,
     "name": "Brenda",
-    "age": 52,
-    "gender": "Woman",
     "location": "Texas",
-    "occupation": "Disabled ghostwriter and published author",
-    "household": "Lives with her daughter, son-in-law and granddaughter",
     "faith": "Struggling believer",
     "problem": "Loneliness",
     "fromPost": [
@@ -1385,11 +1217,7 @@
   {
     "id": 43,
     "name": "Cody",
-    "age": 28,
-    "gender": "Man",
     "location": "Texas",
-    "occupation": null,
-    "household": null,
     "faith": "Struggling believer",
     "problem": "Loneliness",
     "fromPost": [
@@ -1418,11 +1246,7 @@
   {
     "id": 44,
     "name": "Kim",
-    "age": null,
-    "gender": "Woman",
     "location": null,
-    "occupation": "Has a job (not named)",
-    "household": "A mother",
     "faith": "Struggling believer",
     "problem": "Grief",
     "fromPost": [
@@ -1450,11 +1274,7 @@
   {
     "id": 45,
     "name": "Donna",
-    "age": null,
-    "gender": null,
     "location": null,
-    "occupation": null,
-    "household": "Divorced; two other children",
     "faith": "Struggling believer",
     "problem": "Grief",
     "fromPost": [
@@ -1483,11 +1303,7 @@
   {
     "id": 46,
     "name": "Jake",
-    "age": null,
-    "gender": null,
     "location": null,
-    "occupation": "Formerly worked full-time at a megachurch, playing guitar in the worship band",
-    "household": null,
     "faith": "Lapsed / deconstructing",
     "problem": "Doubt",
     "fromPost": [
@@ -1515,11 +1331,7 @@
   {
     "id": 47,
     "name": "Sarah",
-    "age": 33,
-    "gender": "Woman",
     "location": null,
-    "occupation": null,
-    "household": null,
     "faith": "Lapsed / deconstructing",
     "problem": "Anxiety",
     "fromPost": [
@@ -1547,11 +1359,7 @@
   {
     "id": 48,
     "name": "Andrew",
-    "age": null,
-    "gender": null,
     "location": null,
-    "occupation": null,
-    "household": null,
     "faith": "Lapsed / deconstructing",
     "problem": "Doubt",
     "fromPost": [
@@ -1578,11 +1386,7 @@
   {
     "id": 49,
     "name": "Matt",
-    "age": null,
-    "gender": "Man",
     "location": null,
-    "occupation": null,
-    "household": "Married 14 years, three kids",
     "faith": "Lapsed / deconstructing",
     "problem": "Marriage",
     "fromPost": [
@@ -1611,11 +1415,7 @@
   {
     "id": 50,
     "name": "Justin",
-    "age": 30,
-    "gender": "Man",
     "location": null,
-    "occupation": null,
-    "household": "Married; both in therapy",
     "faith": "Lapsed / deconstructing",
     "problem": "Loneliness",
     "fromPost": [
@@ -1644,11 +1444,7 @@
   {
     "id": 51,
     "name": "Rachel",
-    "age": null,
-    "gender": "Woman",
     "location": null,
-    "occupation": "Former church staff member",
-    "household": "Married",
     "faith": "Lapsed / deconstructing",
     "problem": "Doubt",
     "fromPost": [
@@ -1677,11 +1473,7 @@
   {
     "id": 52,
     "name": "Tiffany",
-    "age": null,
-    "gender": "Woman",
     "location": null,
-    "occupation": null,
-    "household": "Engaged to a non-believer",
     "faith": "Lapsed / deconstructing",
     "problem": "Doubt",
     "fromPost": [
@@ -1710,11 +1502,7 @@
   {
     "id": 53,
     "name": "Nicole",
-    "age": null,
-    "gender": null,
     "location": null,
-    "occupation": null,
-    "household": null,
     "faith": "Lapsed / deconstructing",
     "problem": "Anxiety",
     "fromPost": [
@@ -1741,11 +1529,7 @@
   {
     "id": 54,
     "name": "Emily",
-    "age": null,
-    "gender": null,
     "location": null,
-    "occupation": null,
-    "household": null,
     "faith": "Lapsed / deconstructing",
     "problem": "Doubt",
     "fromPost": [
@@ -1779,11 +1563,7 @@
   {
     "id": 55,
     "name": "Luke",
-    "age": 24,
-    "gender": "Man",
     "location": null,
-    "occupation": null,
-    "household": null,
     "faith": "Lapsed / deconstructing",
     "problem": "Doubt",
     "fromPost": [
@@ -1811,11 +1591,7 @@
   {
     "id": 56,
     "name": "Alyssa",
-    "age": null,
-    "gender": null,
     "location": null,
-    "occupation": null,
-    "household": null,
     "faith": "Lapsed / deconstructing",
     "problem": "Doubt",
     "fromPost": [
@@ -1843,11 +1619,7 @@
   {
     "id": 57,
     "name": "Linda",
-    "age": null,
-    "gender": "Woman",
     "location": null,
-    "occupation": null,
-    "household": "Single mom; left her husband and moved back to her hometown",
     "faith": "Lapsed / deconstructing",
     "problem": "Doubt",
     "fromPost": [
@@ -1876,11 +1648,7 @@
   {
     "id": 58,
     "name": "Teresa",
-    "age": null,
-    "gender": null,
     "location": null,
-    "occupation": null,
-    "household": "Parent of three; one son has died",
     "faith": "Lapsed / deconstructing",
     "problem": "Grief",
     "fromPost": [
@@ -1908,11 +1676,7 @@
   {
     "id": 59,
     "name": "Vanessa",
-    "age": null,
-    "gender": null,
     "location": null,
-    "occupation": null,
-    "household": null,
     "faith": "Lapsed / deconstructing",
     "problem": "Doubt",
     "fromPost": [
@@ -1940,11 +1704,7 @@
   {
     "id": 60,
     "name": "Mike",
-    "age": null,
-    "gender": null,
     "location": null,
-    "occupation": null,
-    "household": null,
     "faith": "Lapsed / deconstructing",
     "problem": "Doubt",
     "fromPost": [
@@ -1972,11 +1732,7 @@
   {
     "id": 61,
     "name": "Selam",
-    "age": 19,
-    "gender": "Woman",
     "location": null,
-    "occupation": null,
-    "household": null,
     "faith": "Lapsed / deconstructing",
     "problem": "Doubt",
     "fromPost": [
@@ -2005,11 +1761,7 @@
   {
     "id": 62,
     "name": "Mark",
-    "age": null,
-    "gender": null,
     "location": null,
-    "occupation": null,
-    "household": null,
     "faith": "Lapsed / deconstructing",
     "problem": "Doubt",
     "fromPost": [
@@ -2037,11 +1789,7 @@
   {
     "id": 63,
     "name": "Jen",
-    "age": 34,
-    "gender": "Woman",
     "location": null,
-    "occupation": null,
-    "household": "Back in her hometown; her mother died two years ago",
     "faith": "Lapsed / deconstructing",
     "problem": "Grief",
     "fromPost": [
@@ -2070,11 +1818,7 @@
   {
     "id": 64,
     "name": "Sam",
-    "age": null,
-    "gender": null,
     "location": null,
-    "occupation": null,
-    "household": null,
     "faith": "Lapsed / deconstructing",
     "problem": "Doubt",
     "fromPost": [
@@ -2102,11 +1846,7 @@
   {
     "id": 65,
     "name": "Olivia",
-    "age": null,
-    "gender": null,
     "location": null,
-    "occupation": null,
-    "household": null,
     "faith": "Lapsed / deconstructing",
     "problem": "Doubt",
     "fromPost": [
@@ -2133,11 +1873,7 @@
   {
     "id": 66,
     "name": "Chloe",
-    "age": null,
-    "gender": null,
     "location": null,
-    "occupation": null,
-    "household": null,
     "faith": "Spiritual seeker",
     "problem": "Faith",
     "fromPost": [
@@ -2165,11 +1901,7 @@
   {
     "id": 67,
     "name": "Derek",
-    "age": null,
-    "gender": null,
     "location": null,
-    "occupation": null,
-    "household": null,
     "faith": "Spiritual seeker",
     "problem": "Faith",
     "fromPost": [
@@ -2197,11 +1929,7 @@
   {
     "id": 68,
     "name": "Ryan",
-    "age": 28,
-    "gender": "Man",
     "location": null,
-    "occupation": null,
-    "household": "Previously in a long relationship",
     "faith": "Spiritual seeker",
     "problem": "Faith",
     "fromPost": [
@@ -2230,11 +1958,7 @@
   {
     "id": 69,
     "name": "Zoe",
-    "age": null,
-    "gender": null,
     "location": null,
-    "occupation": null,
-    "household": null,
     "faith": "Spiritual seeker",
     "problem": "Anxiety",
     "fromPost": [
@@ -2261,11 +1985,7 @@
   {
     "id": 70,
     "name": "Jason",
-    "age": null,
-    "gender": null,
     "location": null,
-    "occupation": null,
-    "household": null,
     "faith": "Spiritual seeker",
     "problem": "Anxiety",
     "fromPost": [
@@ -2300,11 +2020,7 @@
   {
     "id": 71,
     "name": "Ben",
-    "age": null,
-    "gender": null,
     "location": null,
-    "occupation": null,
-    "household": null,
     "faith": "Spiritual seeker",
     "problem": "Anxiety",
     "fromPost": [
@@ -2332,11 +2048,7 @@
   {
     "id": 72,
     "name": "Maya",
-    "age": null,
-    "gender": null,
     "location": null,
-    "occupation": null,
-    "household": null,
     "faith": "Spiritual seeker",
     "problem": "Anxiety",
     "fromPost": [
@@ -2362,11 +2074,7 @@
   {
     "id": 73,
     "name": "Kelsey",
-    "age": null,
-    "gender": null,
     "location": null,
-    "occupation": null,
-    "household": "Single",
     "faith": "Spiritual seeker",
     "problem": "Loneliness",
     "fromPost": [
@@ -2394,11 +2102,7 @@
   {
     "id": 74,
     "name": "Owen",
-    "age": null,
-    "gender": null,
     "location": null,
-    "occupation": null,
-    "household": null,
     "faith": "Spiritual seeker",
     "problem": "Loneliness",
     "fromPost": [
@@ -2426,11 +2130,7 @@
   {
     "id": 75,
     "name": "Jada",
-    "age": null,
-    "gender": null,
     "location": null,
-    "occupation": null,
-    "household": "Only child of a single mom; broke up three months ago",
     "faith": "Spiritual seeker",
     "problem": "Loneliness",
     "fromPost": [
@@ -2458,11 +2158,7 @@
   {
     "id": 76,
     "name": "Ruth",
-    "age": null,
-    "gender": null,
     "location": null,
-    "occupation": null,
-    "household": null,
     "faith": "Spiritual seeker",
     "problem": "Grief",
     "fromPost": [
@@ -2490,11 +2186,7 @@
   {
     "id": 77,
     "name": "Madison",
-    "age": null,
-    "gender": null,
     "location": null,
-    "occupation": null,
-    "household": null,
     "faith": "Spiritual seeker",
     "problem": "Grief",
     "fromPost": [
@@ -2521,11 +2213,7 @@
   {
     "id": 78,
     "name": "Jess",
-    "age": null,
-    "gender": null,
     "location": "Colorado",
-    "occupation": null,
-    "household": "Lived with their best friend, who died",
     "faith": "Spiritual seeker",
     "problem": "Grief",
     "fromPost": [
@@ -2552,11 +2240,7 @@
   {
     "id": 79,
     "name": "Diego",
-    "age": null,
-    "gender": null,
     "location": null,
-    "occupation": "Worked with his best friend",
-    "household": null,
     "faith": "Spiritual seeker",
     "problem": "Grief",
     "fromPost": [
@@ -2583,11 +2267,7 @@
   {
     "id": 80,
     "name": "Rob",
-    "age": null,
-    "gender": "Man",
     "location": null,
-    "occupation": null,
-    "household": "Widowed; two children",
     "faith": "Spiritual seeker",
     "problem": "Grief",
     "fromPost": [
@@ -2615,11 +2295,7 @@
   {
     "id": 81,
     "name": "Gary",
-    "age": 60,
-    "gender": "Man",
     "location": null,
-    "occupation": null,
-    "household": "Married twice; has a dog",
     "faith": "Spiritual seeker",
     "problem": "Loneliness",
     "fromPost": [
@@ -2649,11 +2325,7 @@
   {
     "id": 82,
     "name": "Tammy",
-    "age": null,
-    "gender": "Man",
     "location": null,
-    "occupation": null,
-    "household": "Married; their son died 10 years ago",
     "faith": "Spiritual seeker",
     "problem": "Grief",
     "fromPost": [
@@ -2681,11 +2353,7 @@
   {
     "id": 83,
     "name": "Brooke",
-    "age": null,
-    "gender": null,
     "location": null,
-    "occupation": null,
-    "household": null,
     "faith": "Spiritual seeker",
     "problem": "Grief",
     "fromPost": [
@@ -2712,11 +2380,7 @@
   {
     "id": 84,
     "name": "Natalie",
-    "age": null,
-    "gender": null,
     "location": null,
-    "occupation": null,
-    "household": null,
     "faith": "Spiritual seeker",
     "problem": "Loneliness",
     "fromPost": [
@@ -2742,11 +2406,7 @@
   {
     "id": 85,
     "name": "Dennis",
-    "age": null,
-    "gender": null,
     "location": null,
-    "occupation": null,
-    "household": null,
     "faith": "Spiritual seeker",
     "problem": "Loneliness",
     "fromPost": [
@@ -2773,11 +2433,7 @@
   {
     "id": 86,
     "name": "Jacob",
-    "age": null,
-    "gender": null,
     "location": null,
-    "occupation": null,
-    "household": null,
     "faith": "Skeptic",
     "problem": "Doubt",
     "fromPost": [
@@ -2804,11 +2460,7 @@
   {
     "id": 87,
     "name": "Wade",
-    "age": null,
-    "gender": null,
     "location": null,
-    "occupation": null,
-    "household": "Lives on their own land in the woods",
     "faith": "Skeptic",
     "problem": "Doubt",
     "fromPost": [
@@ -2834,11 +2486,7 @@
   {
     "id": 88,
     "name": "Connor",
-    "age": null,
-    "gender": null,
     "location": null,
-    "occupation": null,
-    "household": "Goes to church with their parents",
     "faith": "Skeptic",
     "problem": "Doubt",
     "fromPost": [
@@ -2866,11 +2514,7 @@
   {
     "id": 89,
     "name": "Leah",
-    "age": null,
-    "gender": null,
     "location": null,
-    "occupation": null,
-    "household": null,
     "faith": "Skeptic",
     "problem": "Anxiety",
     "fromPost": [
@@ -2897,11 +2541,7 @@
   {
     "id": 90,
     "name": "Erin",
-    "age": null,
-    "gender": null,
     "location": null,
-    "occupation": null,
-    "household": null,
     "faith": "Skeptic",
     "problem": "Anxiety",
     "fromPost": [
@@ -2928,11 +2568,7 @@
   {
     "id": 91,
     "name": "Crystal",
-    "age": null,
-    "gender": null,
     "location": null,
-    "occupation": null,
-    "household": null,
     "faith": "Skeptic",
     "problem": "Anxiety",
     "fromPost": [
@@ -2959,11 +2595,7 @@
   {
     "id": 92,
     "name": "Taylor",
-    "age": 23,
-    "gender": "Woman",
     "location": null,
-    "occupation": "Started a master's degree",
-    "household": null,
     "faith": "Skeptic",
     "problem": "Anxiety",
     "fromPost": [
@@ -2991,11 +2623,7 @@
   {
     "id": 93,
     "name": "Morgan",
-    "age": null,
-    "gender": null,
     "location": null,
-    "occupation": null,
-    "household": null,
     "faith": "Skeptic",
     "problem": "Loneliness",
     "fromPost": [
@@ -3021,11 +2649,7 @@
   {
     "id": 94,
     "name": "Austin",
-    "age": 28,
-    "gender": "Man",
     "location": null,
-    "occupation": null,
-    "household": "Single; has never had a girlfriend",
     "faith": "Skeptic",
     "problem": "Loneliness",
     "fromPost": [
@@ -3053,11 +2677,7 @@
   {
     "id": 95,
     "name": "Cole",
-    "age": null,
-    "gender": null,
     "location": null,
-    "occupation": null,
-    "household": null,
     "faith": "Skeptic",
     "problem": "Loneliness",
     "fromPost": [
@@ -3084,11 +2704,7 @@
   {
     "id": 96,
     "name": "Brandon",
-    "age": 32,
-    "gender": "Man",
     "location": "Virginia",
-    "occupation": null,
-    "household": "Married 9 years, two daughters",
     "faith": "Skeptic",
     "problem": "Marriage",
     "fromPost": [
@@ -3116,11 +2732,7 @@
   {
     "id": 97,
     "name": "Gina",
-    "age": null,
-    "gender": null,
     "location": "New Jersey",
-    "occupation": null,
-    "household": "Lives in a townhome",
     "faith": "Skeptic",
     "problem": "Anxiety",
     "fromPost": [
@@ -3148,11 +2760,7 @@
   {
     "id": 98,
     "name": "Riley",
-    "age": null,
-    "gender": null,
     "location": "Michigan",
-    "occupation": null,
-    "household": "Has a girlfriend",
     "faith": "Skeptic",
     "problem": "Anxiety",
     "fromPost": [
@@ -3179,11 +2787,7 @@
   {
     "id": 99,
     "name": "Scott",
-    "age": null,
-    "gender": null,
     "location": null,
-    "occupation": "Was promoted twice at work",
-    "household": null,
     "faith": "Skeptic",
     "problem": "Anxiety",
     "fromPost": [
@@ -3212,11 +2816,7 @@
   {
     "id": 100,
     "name": "Neil",
-    "age": null,
-    "gender": null,
     "location": null,
-    "occupation": "Has a job (not named)",
-    "household": null,
     "faith": "Skeptic",
     "problem": "Loneliness",
     "fromPost": [
