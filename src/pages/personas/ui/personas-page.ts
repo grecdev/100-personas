@@ -2,7 +2,8 @@ import { Component, computed, inject, signal } from '@angular/core';
 import { FaithChip, PersonaStore, US_EVIDENCE_LABEL } from '@/entities/persona';
 import { PersonaFilters, PersonaFiltersForm } from '@/features/filter-personas';
 
-type SortKey = 'id' | 'name' | 'age' | 'location' | 'faith' | 'problem';
+/** Only the number columns can be sorted. */
+type SortKey = 'id' | 'age';
 
 /** /personas: the filterable, sortable table and the persona detail panel. */
 @Component({
@@ -16,21 +17,20 @@ export class PersonasPage {
   protected readonly filters = inject(PersonaFilters);
   protected readonly usLabel = US_EVIDENCE_LABEL;
 
-  protected readonly sortKey = signal<SortKey>('id');
+  /** The column the user sorted by, or null for the original order (by id). */
+  protected readonly sortKey = signal<SortKey | null>(null);
   protected readonly sortDir = signal<1 | -1>(1);
   /** The persona open in the side panel; kept in the URL as #persona-<id>. */
   protected readonly openId = signal<number | null>(idFromHash());
 
   protected readonly rows = computed(() => {
     const matches = this.filters.matches();
-    const key = this.sortKey();
-    const dir = this.sortDir();
+    const key = this.sortKey() ?? 'id';
+    const dir = this.sortKey() ? this.sortDir() : 1;
     return this.store.personas()
       .filter(matches)
       .sort((a, b) => {
-        const x = a[key];
-        const y = b[key];
-        return (typeof x === 'number' ? x - (y as number) : String(x).localeCompare(String(y))) * dir;
+        return (a[key] - b[key]) * dir;
       });
   });
 
@@ -38,10 +38,15 @@ export class PersonasPage {
     () => this.store.personas().find((p) => p.id === this.openId()) ?? null,
   );
 
+  /** Each click on a column goes ascending → descending → back to the original order. */
   protected sort(k: SortKey) {
-    if (this.sortKey() === k) this.sortDir.update((d) => (d === 1 ? -1 : 1));
-    else {
+    if (this.sortKey() !== k) {
       this.sortKey.set(k);
+      this.sortDir.set(1);
+    } else if (this.sortDir() === 1) {
+      this.sortDir.set(-1);
+    } else {
+      this.sortKey.set(null);
       this.sortDir.set(1);
     }
   }

@@ -13,6 +13,7 @@ input:focus-visible,select:focus-visible,button:focus-visible,tr:focus-visible{o
 table{width:100%;border-collapse:collapse;background:var(--panel);margin-bottom:64px}
 th{text-align:start;border-bottom:2px solid var(--ink);padding:0}
 th button{all:unset;cursor:pointer;display:block;padding:12px 10px;font-weight:700;font-size:14px}
+th:not(:has(button)){padding:12px 10px;font-weight:700;font-size:14px}
 th[aria-sort=ascending] button::after{content:" ↑";color:var(--acc)}th[aria-sort=descending] button::after{content:" ↓";color:var(--acc)}
 th:not(:has(button)){padding:12px 10px;font-size:14px}
 td{padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:top;font-size:15px}
