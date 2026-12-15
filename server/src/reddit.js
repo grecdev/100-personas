@@ -69,7 +69,9 @@ export function createReddit({ clientId, clientSecret, userAgent, cacheMs = 3600
 export function toPost(p, { keepOld = false } = {}) {
   if (!p || p.over_18 || p.removed_by_category) return null;
   if (!keepOld && p.created_utc < Date.now() / 1000 - YEAR) return null;
-  if (!p.is_self || !p.selftext || p.selftext === '[removed]' || p.selftext === '[deleted]') return null;
+  // Photo and gallery posts count too when they have written text (often a long story under a photo);
+  // only the text is kept, never the image.
+  if (!p.selftext?.trim() || p.selftext === '[removed]' || p.selftext === '[deleted]') return null;
   return {
     id: p.id,
     subreddit: 'r/' + p.subreddit,

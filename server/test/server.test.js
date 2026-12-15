@@ -20,7 +20,8 @@ test('toPost drops usernames and old, NSFW, removed or link posts', () => {
   assert.equal(toPost(raw({ created_utc: now - 400 * 86400 })), null);
   assert.equal(toPost(raw({ over_18: true })), null);
   assert.equal(toPost(raw({ selftext: '[removed]' })), null);
-  assert.equal(toPost(raw({ is_self: false })), null);
+  assert.equal(toPost(raw({ is_self: false, selftext: '' })), null);
+  assert.ok(toPost(raw({ is_self: false })), 'photo post with text is kept');
 });
 
 function fakeFetch(calls) {
