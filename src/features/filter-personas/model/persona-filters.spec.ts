@@ -30,6 +30,18 @@ describe('PersonaFilters', () => {
     expect([ana, ben].filter(filters.matches())).toEqual([ben]);
   });
 
+  it('filters on US evidence', () => {
+    const filters = TestBed.inject(PersonaFilters);
+    const ana = persona({ usEvidence: 'confirmed' });
+    const ben = persona({ id: 2, usEvidence: 'likely' });
+    filters.us.set('confirmed');
+    expect([ana, ben].filter(filters.matches())).toEqual([ana]);
+    filters.us.set('likely');
+    expect([ana, ben].filter(filters.matches())).toEqual([ben]);
+    filters.reset();
+    expect(filters.us()).toBe('');
+  });
+
   it('filterTo clears the other filters first', () => {
     const filters = TestBed.inject(PersonaFilters);
     filters.query.set('x');

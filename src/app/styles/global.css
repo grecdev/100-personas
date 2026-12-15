@@ -24,6 +24,7 @@ tbody tr{cursor:pointer}tbody tr:hover{background:#f6f3ee}
 .panel{position:fixed;top:0;right:0;bottom:0;width:min(640px,100%);overflow:auto;background:var(--panel);padding:28px 28px 48px;box-shadow:-8px 0 40px rgb(0 0 0/.25)}
 .panel h2{font-size:36px;line-height:1.05;margin:4px 0 6px}
 .x{position:absolute;top:12px;right:12px;width:44px;height:44px;border:0;background:none;font-size:28px;color:var(--ink);cursor:pointer}
+.us-tag{display:inline-block;margin-left:6px;font-size:13px;padding:1px 8px;border:1px solid var(--line);border-radius:999px;color:var(--soft);white-space:nowrap}
 .pid{color:var(--acc2);font-weight:700;font-size:14px;margin:0}.meta{color:var(--soft);margin:0 0 10px}
 .summary{font-size:19px;line-height:1.4;margin:16px 0}
 dl{margin:0}dt{font-weight:700;font-size:14px;margin-top:16px}dd{margin:4px 0 0}.hook{font-size:18px;color:var(--acc2)}

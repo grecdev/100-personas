@@ -1,15 +1,36 @@
 # Assumptions and decisions
 
-- **Audience**: a mix of believers and skeptics. Personas span five faith stances: committed believer,
-  struggling believer, lapsed / deconstructing, spiritual seeker, skeptic.
-- **Sources**: public Reddit posts from the last 12 months, collected via Reddit's public JSON listings
-  (`server/src/collect.js`, official OAuth API). Subreddits cover the life problems the brief names (grief, marriage, anxiety,
-  loneliness, addiction) plus money, family, trauma, and faith/doubt communities. Not only Christian ones.
-- **US only**: a post is used only when it signals the US (states, US institutions, dollar amounts, US
-  terms like "insurance copay", "Thanksgiving").
-- **No real identities**: personas are composites. Names are invented, locations are given at state or
-  region level, and no usernames are stored anywhere in this repo. Raw downloads are git-ignored.
-  Each persona keeps only the post link and a short quote.
-- **Specific means usable**: every persona includes what they want, what makes them bounce, and how
-  they'd react to onboarding, the paywall and ads.
+- **Audience**: a mix of believers and skeptics. Personas span five faith stances, in this mix:
+  20 committed believers, 25 struggling believers, 20 lapsed / deconstructing, 20 spiritual seekers,
+  15 skeptics.
+- **Sources**: public Reddit posts from the last 12 months. Reddit's API needs approval, so the posts
+  were gathered by opening each subreddit's "top of the past year" JSON page by hand in a browser,
+  saving it to `research/json/` and running `npm run import` (see the README). 607 posts from
+  7 subreddits were imported: GriefSupport, marriageadvice, Anxietyhelp, loneliness, Christianity,
+  TrueChristian, Deconstruction. Photo posts count when they have written text; only the text is kept.
+- **No addiction personas**: the brief names addiction, but no recovery subreddit was collected
+  (the owner chose to skip them), so no persona has addiction as its main problem. Some mention
+  drinking or other habits because their source post does.
+- **Problem mix follows the data**: Faith, Doubt, Grief, Anxiety, Loneliness and Marriage.
+- **US filtering**: only 46 of the 607 posts name a state, US institution, holiday or dollar amount.
+  The owner chose "US-plausible, marked": posts with a clear US sign are used first, then posts that
+  show no sign of another country (no £/€, NHS, "mum", Canadian or other foreign places). Posts with a
+  foreign sign and no US sign are not used. Every persona has `usEvidence`: `confirmed` (a source has
+  a US sign) or `likely` (none says where it is from). The app shows it as a label and a filter.
+  All personas are placed in US states.
+- **No real identities**: personas are composites. Names are invented, locations are given at state
+  level, and no usernames are stored anywhere. Names of people in the posts, exact accident details,
+  employers and towns are left out. Raw downloads (`research/json/`, `research/raw/`) are git-ignored.
+  Each persona keeps only the post link and a short quote (at most 25 words) from the post.
+- **Crisis posts**: personas built on posts that mention suicide or not wanting to go on carry a note
+  that the app must show the 988 Suicide & Crisis Lifeline before any verse or chat reply.
+- **Specific means usable**: every persona includes what they want, what makes them bounce, how they'd
+  react to onboarding questions, the paywall/free trial and push notifications, and an ad line that
+  would make them tap (or, for the hardest skeptics, a note that they are not reachable).
+- **How the file is made**: `research/personas.src.mjs` holds the personas;
+  `node research/build-personas.mjs` writes `server/data/personas.json` (source links, dates and
+  subreddits are filled from the posts), and `node research/validate-personas.mjs` checks it:
+  100 personas, unique ids, no empty fields, faith mix, every source exists, every quote appears in its
+  post, no post used by more than 2 personas, usEvidence correct, 988 note where needed.
+  Both need the posts in `research/raw/`, which are only on the machine that collected them.
 - **App**: Angular 22.3 (latest at time of writing), standalone + zoneless, signals.

@@ -1,5 +1,5 @@
 import { Component, computed, inject, signal } from '@angular/core';
-import { FaithChip, PersonaStore } from '@/entities/persona';
+import { FaithChip, PersonaStore, US_EVIDENCE_LABEL } from '@/entities/persona';
 import { PersonaFilters, PersonaFiltersForm } from '@/features/filter-personas';
 
 type SortKey = 'id' | 'name' | 'age' | 'location' | 'faith' | 'problem';
@@ -14,6 +14,7 @@ type SortKey = 'id' | 'name' | 'age' | 'location' | 'faith' | 'problem';
 export class PersonasPage {
   protected readonly store = inject(PersonaStore);
   protected readonly filters = inject(PersonaFilters);
+  protected readonly usLabel = US_EVIDENCE_LABEL;
 
   protected readonly sortKey = signal<SortKey>('id');
   protected readonly sortDir = signal<1 | -1>(1);

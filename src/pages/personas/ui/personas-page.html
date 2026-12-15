@@ -56,6 +56,9 @@
     <h2>{{ p.name }}, {{ p.age }}</h2>
     <p class="meta">{{ p.gender }} · {{ p.location }} · {{ p.occupation }} · {{ p.household }}</p>
     <app-faith-chip [faith]="p.faith" />
+    @if (p.usEvidence) {
+      <span class="us-tag" [title]="p.usEvidence === 'confirmed' ? 'A source post names a US state, institution, holiday or dollar amount' : 'No source says where it is from, and none shows a sign of another country'">{{ usLabel[p.usEvidence] }}</span>
+    }
     <p class="summary">{{ p.summary }}</p>
     <dl>
       <dt>Situation</dt><dd>{{ p.story }}</dd>

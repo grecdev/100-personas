@@ -5,9 +5,9 @@ import { ageBandOf } from '../lib/age-band';
 const STORAGE_KEY = 'pt-filters';
 
 /**
- * Filters for the persona list: free-text search, faith stance, problem and age band.
+ * Filters for the persona list: free-text search, faith stance, problem, age band and US evidence.
  * Shared app-wide, so another page can set a filter and open the list.
- * Faith, problem and age band are remembered in localStorage between visits.
+ * All but the search are remembered in localStorage between visits.
  */
 @Injectable({ providedIn: 'root' })
 export class PersonaFilters {
@@ -15,6 +15,7 @@ export class PersonaFilters {
   readonly faith = signal('');
   readonly problem = signal('');
   readonly ageBand = signal('');
+  readonly us = signal('');
 
   /** A predicate for the current filters, recomputed when any of them changes. */
   readonly matches = computed(() => {
@@ -22,7 +23,9 @@ export class PersonaFilters {
     const f = this.faith();
     const pr = this.problem();
     const band = this.ageBand();
+    const us = this.us();
     return (p: Persona) =>
+      (!us || p.usEvidence === us) &&
       (!f || p.faith === f) &&
       (!pr || p.problem === pr) &&
       (!band || ageBandOf(p.age) === band) &&
@@ -35,12 +38,13 @@ export class PersonaFilters {
       if (saved.faith) this.faith.set(saved.faith);
       if (saved.problem) this.problem.set(saved.problem);
       if (saved.ageBand) this.ageBand.set(saved.ageBand);
+      if (saved.us) this.us.set(saved.us);
     } catch {}
     effect(() => {
       try {
         localStorage.setItem(
           STORAGE_KEY,
-          JSON.stringify({ faith: this.faith(), problem: this.problem(), ageBand: this.ageBand() }),
+          JSON.stringify({ faith: this.faith(), problem: this.problem(), ageBand: this.ageBand(), us: this.us() }),
         );
       } catch {}
     });
@@ -51,6 +55,7 @@ export class PersonaFilters {
     this.faith.set('');
     this.problem.set('');
     this.ageBand.set('');
+    this.us.set('');
   }
 
   /** Clear the filters, then filter to one faith stance or one problem. */
