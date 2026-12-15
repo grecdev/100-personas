@@ -8,7 +8,7 @@ export const US_SIGNAL = new RegExp(
   'i',
 );
 
-export const NON_US_SIGNAL = /£|€|\bNHS\b|\bmum\b|\bmums\b|\bUK\b|\bEngland\b|\bScotland\b|\bIreland\b|\bAustralia\b|\bCanada\b|\bCanadian\b|\bOttawa\b|\bToronto\b|\bIndia\b|\bPhilippines\b|\bNigeria\b|\bGermany\b|\bBrazil\b|\bSouth Africa\b|\bKenya\b|\bcolour\b|\bfavourite\b/i;
+export const NON_US_SIGNAL = /£|€|\bNHS\b|\bmum\b|\bmums\b|\bUK\b|\bEngland\b|\bScotland\b|\bIreland\b|\bAustralia\b|\bCanada\b|\bCanadian\b|\bOttawa\b|\bToronto\b|\bIndia\b|\bPhilippines\b|\bNigeria\b|\bGermany\b|\bBrazil\b|\bSouth Africa\b|\bKenya\b|\bcolour\b|\bfavourite\b|\bR\d{1,3}(,\d{3})+\b|\brands?\b/i;
 
 /** The matched US signal in a post, or null. */
 export function usSignal(post) {

@@ -9,7 +9,7 @@ class Blank {}
 async function setup(url = '/personas') {
   await TestBed.configureTestingModule({
     imports: [SiteHeader],
-    providers: [provideRouter([{ path: '', component: Blank }, { path: 'personas', component: Blank }, { path: 'posts', component: Blank }])],
+    providers: [provideRouter([{ path: '', component: Blank }, { path: 'personas', component: Blank }])],
   }).compileComponents();
   const fixture = TestBed.createComponent(SiteHeader);
   await TestBed.inject(Router).navigateByUrl(url);
@@ -20,8 +20,8 @@ async function setup(url = '/personas') {
 describe('SiteHeader', () => {
   it('links to each page and marks the current one', async () => {
     const { el } = await setup();
-    expect([...el.querySelectorAll('.site-nav a')].map((a) => a.getAttribute('href'))).toEqual(['/', '/personas', '/posts']);
-    expect([...el.querySelectorAll('.sidebar a')].map((a) => a.getAttribute('href'))).toEqual(['/', '/personas', '/posts']);
+    expect([...el.querySelectorAll('.site-nav a')].map((a) => a.getAttribute('href'))).toEqual(['/', '/personas']);
+    expect([...el.querySelectorAll('.sidebar a')].map((a) => a.getAttribute('href'))).toEqual(['/', '/personas']);
     expect(el.querySelector('.brand')?.getAttribute('href')).toBe('/');
     expect(el.querySelector('.site-nav [aria-current="page"]')?.textContent).toContain('Personas');
   });
@@ -46,7 +46,7 @@ describe('SiteHeader', () => {
 
     button.click();
     await fixture.whenStable();
-    await TestBed.inject(Router).navigateByUrl('/posts');
+    await TestBed.inject(Router).navigateByUrl('/');
     await fixture.whenStable();
     expect(sidebar.classList).not.toContain('open');
   });

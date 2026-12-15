@@ -21,7 +21,6 @@ export class SiteHeader {
   protected readonly links = [
     { path: '/', label: 'Overview', exact: true },
     { path: '/personas', label: 'Personas', exact: false },
-    { path: '/posts', label: 'Live Reddit posts', exact: false },
   ];
 
   /** Whether the mobile sidebar is open. */

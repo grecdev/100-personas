@@ -25,8 +25,8 @@ describe('App', () => {
     const harness = await RouterTestingHarness.create();
     await harness.navigateByUrl('/personas');
     expect(harness.routeNativeElement?.querySelector('#q')).toBeTruthy();
-    await harness.navigateByUrl('/posts');
-    expect(harness.routeNativeElement?.querySelector('#sub')).toBeTruthy();
+    await harness.navigateByUrl('/posts'); // hidden until Reddit API access: goes to the overview
+    expect(harness.routeNativeElement?.querySelector('h1')?.textContent).toContain('100 people');
     await harness.navigateByUrl('/nowhere');
     expect(harness.routeNativeElement?.querySelector('h1')?.textContent).toContain('100 people');
   });

@@ -1,6 +1,6 @@
 // Build server/data/personas.json from personas.src.mjs and the posts in research/raw/.
 // Fills each source's url, date and subreddit from the post itself, sets usEvidence, numbers the
-// personas, and adds the crisis note where needed. Run: node research/build-personas.mjs
+// personas, and adds the crisis note where needed. Details a post doesn't state stay null. Run: node research/build-personas.mjs
 import { readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { CRISIS, PERSONAS } from './personas.src.mjs';
@@ -19,18 +19,18 @@ export function loadPosts(dir = rawDir) {
 }
 
 export function build(posts) {
-  return PERSONAS.map((row, i) => {
-    const [faith, problem, name, age, gender, location, occupation, household,
-      summary, story, wants, objections, funnelReaction, adHook, sources, crisis] = row;
+  return PERSONAS.map((p, i) => {
+    const { faith, problem, name, age, gender, location, occupation, household, fromPost,
+      summary, story, wants, objections, funnelReaction, adHook, sources, crisis } = p;
     const src = sources.map(([postId, quote]) => {
-      const p = posts.get(postId);
-      if (!p) throw new Error(`Persona ${i + 1} (${name}): post ${postId} is not in research/raw/`);
-      return { postId, url: p.url, subreddit: p.subreddit, date: p.date, quote };
+      const post = posts.get(postId);
+      if (!post) throw new Error(`Persona ${i + 1} (${name}): post ${postId} is not in research/raw/`);
+      return { postId, url: post.url, subreddit: post.subreddit, date: post.date, quote };
     });
     const confirmed = sources.some(([postId]) => usSignal(posts.get(postId)));
     return {
       id: i + 1, name, age, gender, location, occupation, household, faith, problem,
-      summary, story, wants, objections,
+      fromPost, summary, story, wants, objections,
       funnelReaction: crisis ? funnelReaction + CRISIS : funnelReaction,
       adHook,
       usEvidence: confirmed ? 'confirmed' : 'likely',

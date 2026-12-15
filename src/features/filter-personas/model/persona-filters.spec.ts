@@ -30,6 +30,16 @@ describe('PersonaFilters', () => {
     expect([ana, ben].filter(filters.matches())).toEqual([ben]);
   });
 
+  it('has a "Not mentioned" age band for personas whose posts give no age', () => {
+    const filters = TestBed.inject(PersonaFilters);
+    const ana = persona({});
+    const kim = persona({ id: 2, age: null });
+    filters.ageBand.set('Not mentioned');
+    expect([ana, kim].filter(filters.matches())).toEqual([kim]);
+    filters.ageBand.set('30–44');
+    expect([ana, kim].filter(filters.matches())).toEqual([ana]);
+  });
+
   it('filters on US evidence', () => {
     const filters = TestBed.inject(PersonaFilters);
     const ana = persona({ usEvidence: 'confirmed' });
