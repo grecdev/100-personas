@@ -10,36 +10,19 @@ const FAITH_TARGET = {
   'Spiritual seeker': 20, Skeptic: 15,
 };
 const FIELDS = ['name', 'faith', 'problem', 'summary', 'story', 'wants', 'objections', 'funnelReaction', 'adHook'];
-/** Filled in only when a source post states them; otherwise null ("Not mentioned" in the app). */
-const DETAILS = ['age', 'gender', 'location', 'occupation', 'household'];
+/** Filled in only when a source post states it; otherwise null ("Not mentioned" in the app). */
+const DETAILS = ['location'];
+/** Not kept at all (removed 2026-12-15). */
+const REMOVED = ['age', 'gender', 'occupation', 'household'];
 const STATE_ABBR = { Virginia: 'VA', 'New Jersey': 'NJ', California: 'CA', Texas: 'TX', 'New York': 'NY' };
 
-/**
- * Why a stated detail can't be traced to the source text, or null if it can. Household is free
- * text and is only checked for being non-empty. text is the normalized title and body of all sources.
- */
+/** Why a stated location can't be traced to the source text, or null if it can. text is normalized. */
 export function untraced(field, value, text) {
-  if (field === 'age') {
-    const re = new RegExp(`\\b${value}\\s?(m|f|yo|y/o|-?years?[- ]old|-year-old|yrs?|year old)\\b|\\b[mf]\\s?${value}\\b|\\(${value}\\)|\\b(i'm|im|i am|turned|aged?|only|now) ${value}\\b|\\b${value}-yr|-${value}\\b|${value}-yr old`);
-    return re.test(text) ? null : `age ${value} is not stated in a source`;
-  }
-  if (field === 'gender') {
-    const re = value === 'Woman'
-      ? /\b\d{2}\s?f\b|\(f\)|\b(woman|female|girl|mother|mom|grandma|my husband|my fianc[eé]|my boyfriend|mommy|pregnant again|i miscarried|i had a miscarriage)\b|\bf\)/
-      : /\b\d{2}\s?m\b|\(m\d{2}\)|\b(man|male|guy|father|dad|my wife|my girlfriend|men's group)\b/;
-    return re.test(text) ? null : `gender "${value}" is not supported by a source`;
-  }
   if (field === 'location') {
     const state = value.replace(/\s*\(.*\)$/, '');
     const abbr = STATE_ABBR[state];
     return text.includes(state.toLowerCase()) || (abbr && new RegExp(`\\b${abbr.toLowerCase()}\\b`).test(text))
       ? null : `location "${value}" is not named in a source`;
-  }
-  if (field === 'occupation') {
-    const words = value.toLowerCase().replace(/\(.*?\)/g, '').split(/[^a-z]+/).filter((w) => w.length > 3 && !/^(works?|with|about|former|formerly|full|time|playing|started|later|years?|days?|job|named|has|no|longer)$/.test(w));
-    if (/not named/.test(value) && /\b(work|job|shift|coworker)/.test(text)) return null;
-    if (/no longer works/i.test(value) && /no longer work|can no longer work/.test(text)) return null;
-    return words.some((w) => text.includes(w.slice(0, 5))) ? null : `occupation "${value}" is not supported by a source`;
   }
   return null;
 }
@@ -71,7 +54,7 @@ export function validate(personas, posts, { now = Date.now() } = {}) {
       if (p[f] === undefined) err(p, `missing field ${f} (use null when the post doesn't say)`);
       else if (p[f] !== null && String(p[f]).trim() === '') err(p, `${f} is empty; use null when the post doesn't say`);
     }
-    if (p.age !== null && !(Number.isInteger(p.age) && p.age >= 13 && p.age <= 100)) err(p, `age ${p.age} is not a whole number from 13 to 100`);
+    for (const f of REMOVED) if (f in p) err(p, `${f} should not be kept`);
     if (!Array.isArray(p.fromPost) || p.fromPost.length === 0) err(p, 'fromPost needs at least one fact from the post');
     const text = norm((p.sources ?? []).map((s) => posts.get(s.postId)).filter(Boolean).map((x) => `${x.title} ${x.body}`).join(' '));
     for (const f of DETAILS) {

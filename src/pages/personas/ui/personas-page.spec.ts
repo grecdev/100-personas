@@ -2,9 +2,9 @@ import { TestBed } from '@angular/core/testing';
 import { Persona, PersonaStore } from '@/entities/persona';
 import { PersonasPage } from './personas-page';
 
-const persona = (id: number, name: string, age: number | null): Persona =>
+const persona = (id: number, name: string, location: string | null = null): Persona =>
   ({
-    id, name, age, gender: null, location: null, occupation: null, household: null, faith: 'Skeptic', problem: 'Grief',
+    id, name, location, faith: 'Skeptic', problem: 'Grief',
     summary: '', story: '', wants: '', objections: '', funnelReaction: '', adHook: '', sources: [],
   }) as Persona;
 
@@ -15,74 +15,53 @@ describe('PersonasPage', () => {
     await TestBed.configureTestingModule({ imports: [PersonasPage] }).compileComponents();
   });
 
-  it('sorts a column ascending, then descending, then back to the original order', async () => {
+  async function setup(personas: Persona[]) {
     const store = TestBed.inject(PersonaStore);
     const fixture = TestBed.createComponent(PersonasPage);
     while (store.loading()) await new Promise((r) => setTimeout(r)); // let the mocked fetch finish first
-    store.personas.set([persona(1, 'Cara', 40), persona(2, 'Abe', 25), persona(3, 'Bo', 61)]);
+    store.personas.set(personas);
     await fixture.whenStable();
+    return { fixture, el: fixture.nativeElement as HTMLElement };
+  }
 
-    const el: HTMLElement = fixture.nativeElement;
-    const ages = () => [...el.querySelectorAll('tbody tr')].map((tr) => tr.querySelectorAll('td')[2].textContent?.trim());
-    const header = el.querySelectorAll('th')[2];
+  it('sorts # ascending, then descending, then back to the original order', async () => {
+    const { fixture, el } = await setup([persona(2, 'Abe'), persona(1, 'Cara'), persona(3, 'Bo')]);
+    const ids = () => [...el.querySelectorAll('tbody tr')].map((tr) => tr.querySelectorAll('td')[0].textContent?.trim());
+    const header = el.querySelectorAll('th')[0];
     const click = async () => { header.querySelector('button')!.click(); await fixture.whenStable(); };
 
-    expect(ages()).toEqual(['40', '25', '61']);
+    expect(ids()).toEqual(['1', '2', '3']);
     expect(header.getAttribute('aria-sort')).toBe('none');
     await click();
-    expect(ages()).toEqual(['25', '40', '61']);
+    expect(ids()).toEqual(['1', '2', '3']);
     expect(header.getAttribute('aria-sort')).toBe('ascending');
     await click();
-    expect(ages()).toEqual(['61', '40', '25']);
+    expect(ids()).toEqual(['3', '2', '1']);
     expect(header.getAttribute('aria-sort')).toBe('descending');
     await click();
-    expect(ages()).toEqual(['40', '25', '61']);
+    expect(ids()).toEqual(['1', '2', '3']);
     expect(header.getAttribute('aria-sort')).toBe('none');
   });
 
-  it('only the number columns (# and Age) can be sorted', async () => {
-    const store = TestBed.inject(PersonaStore);
-    const fixture = TestBed.createComponent(PersonasPage);
-    while (store.loading()) await new Promise((r) => setTimeout(r));
-    store.personas.set([persona(1, 'Cara', 40)]);
-    await fixture.whenStable();
-    const sortable = [...fixture.nativeElement.querySelectorAll('th button')].map((b: Element) => b.textContent?.trim());
-    expect(sortable).toEqual(['#', 'Age']);
+  it('has no age, gender, work or home-life columns, and only # can be sorted', async () => {
+    const { el } = await setup([persona(1, 'Cara', 'Texas'), persona(2, 'Abe')]);
+    const headers = [...el.querySelectorAll('th')].map((th) => th.textContent?.trim());
+    expect(headers).toEqual(['#', 'Person', 'Where', 'Faith', 'Problem', 'Right now', 'Sources']);
+    expect([...el.querySelectorAll('th button')].map((b) => b.textContent?.trim())).toEqual(['#']);
+    const where = [...el.querySelectorAll('tbody tr')].map((tr) => tr.querySelectorAll('td')[2].textContent?.trim());
+    expect(where).toEqual(['Texas', 'Not mentioned']);
   });
 
-  it('shows "Not mentioned" for unknown ages and keeps them last when sorting', async () => {
-    const store = TestBed.inject(PersonaStore);
-    const fixture = TestBed.createComponent(PersonasPage);
-    while (store.loading()) await new Promise((r) => setTimeout(r));
-    store.personas.set([persona(1, 'Cara', null), persona(2, 'Abe', 25), persona(3, 'Bo', 61)]);
-    await fixture.whenStable();
-
-    const el: HTMLElement = fixture.nativeElement;
-    const ages = () => [...el.querySelectorAll('tbody tr')].map((tr) => tr.querySelectorAll('td')[2].textContent?.trim());
-    const click = async () => { el.querySelectorAll('th')[2].querySelector('button')!.click(); await fixture.whenStable(); };
-
-    expect(ages()).toEqual(['Not mentioned', '25', '61']);
-    await click();
-    expect(ages()).toEqual(['25', '61', 'Not mentioned']);
-    await click();
-    expect(ages()).toEqual(['61', '25', 'Not mentioned']);
-  });
-
-  it('the detail panel marks the name as a pseudonym, the details as from the post and the rest as predicted', async () => {
-    const store = TestBed.inject(PersonaStore);
-    const fixture = TestBed.createComponent(PersonasPage);
-    while (store.loading()) await new Promise((r) => setTimeout(r));
-    store.personas.set([{ ...persona(1, 'Cara', null), gender: 'Woman', fromPost: ['Was baptized this spring'] }]);
-    await fixture.whenStable();
-    const el: HTMLElement = fixture.nativeElement;
+  it('the detail panel marks the name as a pseudonym and the predictions as predicted', async () => {
+    const { fixture, el } = await setup([{ ...persona(1, 'Cara'), fromPost: ['Was baptized this spring'] }]);
     (el.querySelector('tbody tr') as HTMLElement).click();
     await fixture.whenStable();
 
     const panel = el.querySelector('.panel')!;
     expect(panel.querySelector('h2')?.textContent?.trim()).toBe('Cara');
     expect(panel.querySelector('.pseudo')?.textContent).toContain('pseudonym');
-    const facts = [...panel.querySelectorAll('dl.facts dd')].map((d) => d.textContent?.trim());
-    expect(facts).toEqual(['Not mentioned', 'Woman', 'Not mentioned', 'Not mentioned', 'Not mentioned']);
+    expect([...panel.querySelectorAll('dl.facts dt')].map((d) => d.textContent)).toEqual(['Where']);
+    expect(panel.querySelector('dl.facts dd')?.textContent?.trim()).toBe('Not mentioned');
     expect(panel.querySelector('.from-post')?.textContent).toContain('Was baptized this spring');
     expect(panel.querySelector('.predicted')?.textContent).toContain('Predicted');
     history.replaceState(null, '', location.pathname);

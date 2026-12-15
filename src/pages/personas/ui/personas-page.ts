@@ -2,8 +2,8 @@ import { Component, computed, inject, signal } from '@angular/core';
 import { FaithChip, NOT_MENTIONED, PersonaStore, US_EVIDENCE_LABEL } from '@/entities/persona';
 import { PersonaFilters, PersonaFiltersForm } from '@/features/filter-personas';
 
-/** Only the number columns can be sorted. */
-type SortKey = 'id' | 'age';
+/** Only the # column can be sorted. */
+type SortKey = 'id';
 
 /** /personas: the filterable, sortable table and the persona detail panel. */
 @Component({
@@ -31,10 +31,7 @@ export class PersonasPage {
     return this.store.personas()
       .filter(matches)
       .sort((a, b) => {
-        const x = a[key], y = b[key];
-        // Personas whose age isn't mentioned stay at the end in both directions.
-        if (x === null || y === null) return x === y ? a.id - b.id : x === null ? 1 : -1;
-        return (x - y) * dir;
+        return (a[key] - b[key]) * dir;
       });
   });
 

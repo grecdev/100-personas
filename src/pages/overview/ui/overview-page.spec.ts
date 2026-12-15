@@ -6,7 +6,7 @@ import { OverviewPage } from './overview-page';
 
 const persona = (id: number, faith: Persona['faith'], problem: string): Persona =>
   ({
-    id, name: 'P' + id, age: 30, gender: '', location: '', occupation: '', household: '',
+    id, name: 'P' + id, location: null,
     faith, problem, summary: '', story: '', wants: '', objections: '', funnelReaction: '', adHook: '',
     sources: [{ postId: 'p' + id, url: '#', subreddit: 'r/test' + (id % 2), date: '2026-01-01', quote: '' }],
   }) as Persona;

@@ -20,7 +20,6 @@
         <tr>
           <th [attr.aria-sort]="aria('id')"><button (click)="sort('id')">#</button></th>
           <th>Person</th>
-          <th [attr.aria-sort]="aria('age')"><button (click)="sort('age')">Age</button></th>
           <th>Where</th>
           <th>Faith</th>
           <th>Problem</th>
@@ -33,7 +32,6 @@
           <tr tabindex="0" (click)="show(p.id)" (keydown.enter)="show(p.id)">
             <td class="num">{{ p.id }}</td>
             <td><b>{{ p.name }}</b></td>
-            <td class="num" [class.nm]="p.age === null">{{ p.age ?? none }}</td>
             <td [class.nm]="!p.location">{{ p.location ?? none }}</td>
             <td><app-faith-chip [faith]="p.faith" /></td>
             <td>{{ p.problem }}</td>
@@ -41,7 +39,7 @@
             <td class="num">{{ p.sources.length }}</td>
           </tr>
         } @empty {
-          <tr><td colspan="8" class="none">No one matches these filters. <button class="ghost" (click)="filters.reset()">Clear filters</button></td></tr>
+          <tr><td colspan="7" class="none">No one matches these filters. <button class="ghost" (click)="filters.reset()">Clear filters</button></td></tr>
         }
       </tbody>
     </table>
@@ -53,14 +51,10 @@
   <aside class="panel" role="dialog" aria-modal="true" [attr.aria-label]="p.name">
     <button class="x" (click)="close()" aria-label="Close">×</button>
     <p class="pid">Persona {{ p.id }} · {{ p.problem }}</p>
-    <h2>{{ p.name }}@if (p.age !== null) {, {{ p.age }}}</h2>
-    <p class="pseudo">Name is a pseudonym. Details below come only from the source posts.</p>
+    <h2>{{ p.name }}</h2>
+    <p class="pseudo">Name is a pseudonym. Facts below come only from the source posts.</p>
     <dl class="facts">
-      <dt>Age</dt><dd [class.nm]="p.age === null">{{ p.age ?? none }}</dd>
-      <dt>Gender</dt><dd [class.nm]="!p.gender">{{ p.gender ?? none }}</dd>
       <dt>Where</dt><dd [class.nm]="!p.location">{{ p.location ?? none }}</dd>
-      <dt>Work</dt><dd [class.nm]="!p.occupation">{{ p.occupation ?? none }}</dd>
-      <dt>Home life</dt><dd [class.nm]="!p.household">{{ p.household ?? none }}</dd>
     </dl>
     <app-faith-chip [faith]="p.faith" />
     @if (p.usEvidence) {
