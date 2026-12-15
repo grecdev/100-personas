@@ -8,6 +8,18 @@ export const FAITHS: Faith[] = [
   'Skeptic',
 ];
 
+/**
+ * How sure we are the persona's source posts are from the US.
+ * confirmed: a source names a state, US institution, holiday or dollar amount.
+ * likely: no source says where it is from, and none shows a sign of another country.
+ */
+export type UsEvidence = 'confirmed' | 'likely';
+
+export const US_EVIDENCE_LABEL: Record<UsEvidence, string> = {
+  confirmed: 'US confirmed',
+  likely: 'US likely',
+};
+
 export interface Source {
   postId: string;       // Reddit post id; the backend refreshes it from the API
   url: string;          // link to the Reddit post (no usernames)
@@ -36,5 +48,6 @@ export interface Persona {
   objections: string;     // what makes them bounce
   funnelReaction: string; // how they'd react to onboarding / paywall / ads
   adHook: string;         // a message that would make them tap
+  usEvidence?: UsEvidence;
   sources: Source[];
 }

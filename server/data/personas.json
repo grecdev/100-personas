@@ -1,1 +1,2730 @@
-[]
+[
+  {
+    "id": 1,
+    "name": "Brianna",
+    "age": 34,
+    "gender": "Woman",
+    "location": "Georgia",
+    "occupation": "Dental assistant",
+    "household": "Single, shares an apartment with a roommate",
+    "faith": "Committed believer",
+    "problem": "Faith",
+    "summary": "Newly baptized, a year out of addiction, hungry for daily structure.",
+    "story": "Came to faith after years of addiction and was baptized this spring. Church on Sundays is not enough to carry her through weekday evenings, which is when old habits pull hardest.",
+    "wants": "A short morning devotional and an evening check-in she can open the moment a craving hits; verses about being a new creation.",
+    "objections": "Anything that feels like a gimmick or a horoscope; being preached at about her past.",
+    "funnelReaction": "Onboarding: answers every question honestly, picks \"recovery\" and \"new believer\". Paywall: starts the free trial right away but sets a reminder to cancel; converts if it became part of her routine. Push: wants one at 9 pm, not in the morning rush.",
+    "adHook": "Your past doesn't get the last word. Start a 7-day new-creation plan.",
+    "usEvidence": "likely",
+    "sources": [
+      {
+        "postId": "1t4cid5",
+        "url": "https://www.reddit.com/r/Christianity/comments/1t4cid5/",
+        "subreddit": "r/Christianity",
+        "date": "2026-05-05",
+        "quote": "I’m not who I used to be. I’m not bound to my past, my mistakes, or my struggles."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Caleb",
+    "age": 19,
+    "gender": "Man",
+    "location": "Alabama",
+    "occupation": "College sophomore, part-time at a hardware store",
+    "household": "Lives in a dorm",
+    "faith": "Committed believer",
+    "problem": "Faith",
+    "summary": "Re-baptized by choice and wants faith to be his own, not his parents'.",
+    "story": "Baptized as a baby, chose to be baptized again this year after being \"saved\" in college. Reads on his phone between classes.",
+    "wants": "Reading plans with streaks, Bible answers he can trust, something to share with his small group.",
+    "objections": "Paying for something his church gives free; answers that sound like they skip Scripture.",
+    "funnelReaction": "Onboarding: fast, skips optional questions. Paywall: closes it, looks for the free tier; would pay only via a student price. Push: fine with a daily streak reminder.",
+    "adHook": "Make your faith your own: a 30-day plan through the Gospels.",
+    "usEvidence": "likely",
+    "sources": [
+      {
+        "postId": "1xaonpa",
+        "url": "https://www.reddit.com/r/Christianity/comments/1xaonpa/",
+        "subreddit": "r/Christianity",
+        "date": "2026-10-20",
+        "quote": "I wanted to make this commitment to Jesus for myself."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Marisol",
+    "age": 29,
+    "gender": "Woman",
+    "location": "Arizona",
+    "occupation": "Part-time medical billing clerk",
+    "household": "Married, a baby with a chronic health condition",
+    "faith": "Committed believer",
+    "problem": "Anxiety",
+    "summary": "A tired mom leaning on God through her baby's hospital visits.",
+    "story": "Her baby has had health problems since birth. Long nights in waiting rooms and on the couch, phone in one hand.",
+    "wants": "Prayers she can read one-handed at 3 am, verses on fear and waiting, a place to write down answered prayers.",
+    "objections": "Long reads, cheerful tone that ignores how hard things are, ads during a bad night.",
+    "funnelReaction": "Onboarding: picks \"health worries\" and \"family\". Paywall: hesitates over money but a monthly price under $10 is acceptable if the trial helped. Push: no sound; quiet one during nap time.",
+    "adHook": "Tired and afraid tonight? A 2-minute prayer for parents in the waiting room.",
+    "usEvidence": "likely",
+    "sources": [
+      {
+        "postId": "1t9a72t",
+        "url": "https://www.reddit.com/r/Christianity/comments/1t9a72t/",
+        "subreddit": "r/Christianity",
+        "date": "2026-05-10",
+        "quote": "I’ve also seen God’s grace in small but powerful ways"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Daniel",
+    "age": 32,
+    "gender": "Man",
+    "location": "Colorado",
+    "occupation": "Restaurant manager",
+    "household": "Single, recently ended a long relationship out of conviction",
+    "faith": "Committed believer",
+    "problem": "Faith",
+    "summary": "A pastor's kid who came back to Jesus hard and is rebuilding his whole life.",
+    "story": "Grew up in church in the South, drifted into addictions in his twenties, recommitted last year and made big life changes because of it. Needs daily accountability.",
+    "wants": "Scripture on identity and freedom, accountability reminders, answers that take the Bible seriously.",
+    "objections": "Anything that waters down Scripture to be agreeable; being judged for his past.",
+    "funnelReaction": "Onboarding: thorough, likes being asked about his goals. Paywall: pays annually if the app proves it is biblical in the first week. Push: daily, early morning.",
+    "adHook": "Freedom is a daily walk. Get a verse for the moment temptation hits.",
+    "usEvidence": "confirmed",
+    "sources": [
+      {
+        "postId": "1xfmnlj",
+        "url": "https://www.reddit.com/r/TrueChristian/comments/1xfmnlj/",
+        "subreddit": "r/TrueChristian",
+        "date": "2026-10-26",
+        "quote": "Jesus has radically transformed me from the inside out."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Travis",
+    "age": 41,
+    "gender": "Man",
+    "location": "Oklahoma",
+    "occupation": "HVAC technician",
+    "household": "Married, two kids",
+    "faith": "Committed believer",
+    "problem": "Faith",
+    "summary": "A former angry atheist who came to faith this year and wants to understand what he believes.",
+    "story": "Spent thirty years hating the idea of God, then something shifted while watching his NBA team this season. New to the Bible and a bit embarrassed to ask basic questions at church.",
+    "wants": "A patient guide for beginner questions he won't ask out loud; plain-language explanations.",
+    "objections": "Churchy jargon, anything that assumes he grew up knowing the stories.",
+    "funnelReaction": "Onboarding: picks \"new to the Bible\". Paywall: will try it, may forget to cancel and keep it. Push: one in the evening after work.",
+    "adHook": "New to the Bible? Ask the questions you'd never ask at church.",
+    "usEvidence": "confirmed",
+    "sources": [
+      {
+        "postId": "1tosad9",
+        "url": "https://www.reddit.com/r/TrueChristian/comments/1tosad9/",
+        "subreddit": "r/TrueChristian",
+        "date": "2026-05-27",
+        "quote": "It wasn't just that I didn't believe. I hated Him."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Ronald",
+    "age": 58,
+    "gender": "Man",
+    "location": "Ohio",
+    "occupation": "Retired machinist",
+    "household": "Married, adult children",
+    "faith": "Committed believer",
+    "problem": "Faith",
+    "summary": "A conservative believer who checks every answer against Scripture.",
+    "story": "Reads his Bible every morning and is troubled by churches he sees as drifting from it. Distrusts anything \"progressive\".",
+    "wants": "Answers with chapter and verse, a KJV or NKJV option, no opinions dressed as faith.",
+    "objections": "Any sign the AI affirms things he believes Scripture forbids; \"AI\" itself makes him suspicious.",
+    "funnelReaction": "Onboarding: wants to pick a translation and denomination first. Paywall: won't pay before testing it on a hard question. Push: fine, if it is a verse and not a sales pitch.",
+    "adHook": "Every answer backed by Scripture. Choose your translation.",
+    "usEvidence": "confirmed",
+    "sources": [
+      {
+        "postId": "1qhdkl2",
+        "url": "https://www.reddit.com/r/TrueChristian/comments/1qhdkl2/",
+        "subreddit": "r/TrueChristian",
+        "date": "2026-01-19",
+        "quote": "After talking to him for 30 plus minutes I walked away depressed."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Hannah",
+    "age": 21,
+    "gender": "Woman",
+    "location": "Indiana",
+    "occupation": "Retail associate, part-time art student",
+    "household": "Lives with her parents",
+    "faith": "Committed believer",
+    "problem": "Faith",
+    "summary": "A young woman growing closer to God and rethinking her friendships because of it.",
+    "story": "Felt a strong conviction at work about things she used to support, and now feels caught between her faith and her friends.",
+    "wants": "Bible answers on hard topics, prayers for courage, a way to talk it through without judgment from either side.",
+    "objections": "Feeling judged by the app; long theological essays.",
+    "funnelReaction": "Onboarding: picks \"growing in faith\" and \"relationships\". Paywall: can't afford annual; might do monthly. Push: daily verse at lunch.",
+    "adHook": "Following Jesus when your friends don't get it. Talk it through.",
+    "usEvidence": "likely",
+    "sources": [
+      {
+        "postId": "1u22fi3",
+        "url": "https://www.reddit.com/r/TrueChristian/comments/1u22fi3/",
+        "subreddit": "r/TrueChristian",
+        "date": "2026-06-10",
+        "quote": "something kept nagging at me as I did it"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Melissa",
+    "age": 36,
+    "gender": "Woman",
+    "location": "Washington",
+    "occupation": "Pharmacy technician",
+    "household": "Married, no kids",
+    "faith": "Committed believer",
+    "problem": "Faith",
+    "summary": "Found God after 35 years of atheism and a hard childhood in foster care.",
+    "story": "Never raised in church. Now reads everything she can and loves telling her story, but has gaps in basic Bible knowledge.",
+    "wants": "A structured \"Bible from zero\" path, background on stories everyone else knows, testimonies of other late converts.",
+    "objections": "Assuming she knows church words; anything that feels like a cult or pressure.",
+    "funnelReaction": "Onboarding: delighted to be asked about her background. Paywall: pays yearly if the beginner path is good. Push: welcomes daily reminders.",
+    "adHook": "Found faith later in life? Start the Bible from the very beginning.",
+    "usEvidence": "likely",
+    "sources": [
+      {
+        "postId": "1s3dfnm",
+        "url": "https://www.reddit.com/r/TrueChristian/comments/1s3dfnm/",
+        "subreddit": "r/TrueChristian",
+        "date": "2026-03-25",
+        "quote": "I was never raised Christian."
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Jordan",
+    "age": 29,
+    "gender": "Man",
+    "location": "North Carolina",
+    "occupation": "Youth sports coach",
+    "household": "Single",
+    "faith": "Committed believer",
+    "problem": "Faith",
+    "summary": "A disciplined believer who beat a long habit with prayer and daily tracking.",
+    "story": "Quit pornography years ago by praying and tracking every day. Now mentors younger guys and wants tools to share.",
+    "wants": "Streaks, accountability, prayers for temptation, something to recommend to the guys he mentors.",
+    "objections": "Ads with suggestive imagery anywhere in the app; shame-heavy language.",
+    "funnelReaction": "Onboarding: picks \"purity\" and \"discipline\". Paywall: pays without much thought if streaks are there. Push: wants a daily check-in at night.",
+    "adHook": "Track your purity streak with a verse for every day.",
+    "usEvidence": "likely",
+    "sources": [
+      {
+        "postId": "1xmatdu",
+        "url": "https://www.reddit.com/r/TrueChristian/comments/1xmatdu/",
+        "subreddit": "r/TrueChristian",
+        "date": "2026-11-02",
+        "quote": "I prayed and committed to going 100 days without it."
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Marcus",
+    "age": 38,
+    "gender": "Man",
+    "location": "Mississippi",
+    "occupation": "Warehouse worker",
+    "household": "Single, lives with his mother",
+    "faith": "Committed believer",
+    "problem": "Faith",
+    "summary": "Believes God healed him after years of praying through injury and depression.",
+    "story": "An accident left him in pain, broke and without health care for years. He prayed every night and credits God with his recovery.",
+    "wants": "Testimonies, prayers for healing, a free way in; he remembers being broke.",
+    "objections": "Paywalls on prayer; anything that says healing depends on how much you give.",
+    "funnelReaction": "Onboarding: picks \"healing\" and \"depression\". Paywall: leaves if prayer itself is behind it. Push: a daily verse is welcome.",
+    "adHook": "Still praying for healing? You are not forgotten. Pray with us tonight.",
+    "usEvidence": "likely",
+    "sources": [
+      {
+        "postId": "1wu8ipk",
+        "url": "https://www.reddit.com/r/TrueChristian/comments/1wu8ipk/",
+        "subreddit": "r/TrueChristian",
+        "date": "2026-09-30",
+        "quote": "I was broke, no job, no health care, couldnt see a doctor."
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Kevin",
+    "age": 46,
+    "gender": "Man",
+    "location": "Pennsylvania",
+    "occupation": "School custodian",
+    "household": "Lives with his elderly parents",
+    "faith": "Committed believer",
+    "problem": "Faith",
+    "summary": "Hit bottom after an injury and learned to trust God when prayers seemed unanswered.",
+    "story": "Was down to his last dollars at 40, living with his parents, begging God for any job. An unexpected offer came after he stopped bargaining.",
+    "wants": "Encouragement about waiting on God, prayers about money and work.",
+    "objections": "Prosperity-gospel tone; pricing that looks like it targets desperate people.",
+    "funnelReaction": "Onboarding: picks \"finances\" and \"work\". Paywall: needs a cheap monthly plan; skeptical of annual. Push: likes a morning word before shifts.",
+    "adHook": "Waiting on God for work or money? Read what He says about provision.",
+    "usEvidence": "likely",
+    "sources": [
+      {
+        "postId": "1xz4p31",
+        "url": "https://www.reddit.com/r/TrueChristian/comments/1xz4p31/",
+        "subreddit": "r/TrueChristian",
+        "date": "2026-11-18",
+        "quote": "I was down to last few dollars and living at home with parents at 40 because of an injury."
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Grace",
+    "age": 24,
+    "gender": "Woman",
+    "location": "Tennessee",
+    "occupation": "Nursing student",
+    "household": "Lives with two roommates",
+    "faith": "Committed believer",
+    "problem": "Anxiety",
+    "summary": "Anxious by nature, learning to pray Scripture back to God instead of her worries.",
+    "story": "Used to pray only her fears and leave feeling the same. Now speaks promises back to God and wants help finding the right ones.",
+    "wants": "Verses matched to what she's anxious about, short guided prayers before exams and clinicals.",
+    "objections": "Generic positivity; slow app before a panic moment.",
+    "funnelReaction": "Onboarding: picks \"anxiety\" and \"prayer life\". Paywall: starts the trial during exams and keeps it. Push: before exams if she can schedule them.",
+    "adHook": "Pray God's promises over your anxiety. Get a verse for what you're facing.",
+    "usEvidence": "likely",
+    "sources": [
+      {
+        "postId": "1wgvvqm",
+        "url": "https://www.reddit.com/r/TrueChristian/comments/1wgvvqm/",
+        "subreddit": "r/TrueChristian",
+        "date": "2026-09-15",
+        "quote": "For so long, I would pray out of my anxiety."
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Rebecca",
+    "age": 31,
+    "gender": "Woman",
+    "location": "Nevada",
+    "occupation": "Hairstylist",
+    "household": "Single, estranged from her family's religious group",
+    "faith": "Committed believer",
+    "problem": "Faith",
+    "summary": "Left the faith she was raised in to follow Jesus on her own terms.",
+    "story": "Raised in a high-control group that told her how to read the Bible. Now reads it plainly and has lost much of her family over it.",
+    "wants": "Plain reading of Scripture, no organization telling her what it means, community with others who left high-control groups.",
+    "objections": "Anything that sounds like an organization speaking for God; required \"study aids\".",
+    "funnelReaction": "Onboarding: wary of personal questions. Paywall: would pay once she trusts it. Push: only if she can turn them off easily.",
+    "adHook": "Just you and the Bible. No middleman.",
+    "usEvidence": "likely",
+    "sources": [
+      {
+        "postId": "1tc6vjw",
+        "url": "https://www.reddit.com/r/TrueChristian/comments/1tc6vjw/",
+        "subreddit": "r/TrueChristian",
+        "date": "2026-05-13",
+        "quote": "I let the Bible speak to me."
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Aaron",
+    "age": 39,
+    "gender": "Man",
+    "location": "Idaho",
+    "occupation": "Owner of a small trades business",
+    "household": "Married, four kids",
+    "faith": "Committed believer",
+    "problem": "Loneliness",
+    "summary": "Left his family's religious group with his wife and kids and lost almost every friend.",
+    "story": "Shunned after leaving; his whole social world disappeared at once. Faith is strong, but the family is lonely.",
+    "wants": "Family devotionals, a sense of belonging, help explaining things to the kids.",
+    "objections": "Anything cult-like; pressure to share publicly.",
+    "funnelReaction": "Onboarding: picks \"family\" and \"loneliness\". Paywall: family plan is the selling point. Push: one for a family devotional at dinner.",
+    "adHook": "Lost your community for your faith? Start family devotionals tonight.",
+    "usEvidence": "likely",
+    "sources": [
+      {
+        "postId": "1xj3e6k",
+        "url": "https://www.reddit.com/r/Christianity/comments/1xj3e6k/",
+        "subreddit": "r/Christianity",
+        "date": "2026-10-30",
+        "quote": "We left with our 4 kids and lost every friend and family member we ever had"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Darnell",
+    "age": 44,
+    "gender": "Man",
+    "location": "California",
+    "occupation": "Gig delivery driver",
+    "household": "Lives in his car",
+    "faith": "Committed believer",
+    "problem": "Faith",
+    "summary": "Homeless for a year and more at peace with God than ever.",
+    "story": "Lost his housing, found faith while living in his car. Reads Scripture on a cracked phone between deliveries.",
+    "wants": "A free, low-data app; audio Bible; encouragement.",
+    "objections": "Paywalls, heavy downloads, ads that eat his data.",
+    "funnelReaction": "Onboarding: skips most of it. Paywall: closes it; stays only if the free part is useful. Push: welcomes one verse a day.",
+    "adHook": "God is greater than your circumstances. Free daily verse.",
+    "usEvidence": "likely",
+    "sources": [
+      {
+        "postId": "1r3g21x",
+        "url": "https://www.reddit.com/r/TrueChristian/comments/1r3g21x/",
+        "subreddit": "r/TrueChristian",
+        "date": "2026-02-13",
+        "quote": "I have been living in my car"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Tyler",
+    "age": 33,
+    "gender": "Man",
+    "location": "Oregon",
+    "occupation": "Lab technician",
+    "household": "Single",
+    "faith": "Committed believer",
+    "problem": "Anxiety",
+    "summary": "A former atheist whose anxiety eased after finding faith.",
+    "story": "Saw life as chaos and luck for years, went through serious mental health struggles, then read the whole Bible this year and found peace in trusting God.",
+    "wants": "Apologetics alongside comfort, verses on trust, reasons as well as feelings.",
+    "objections": "Anything that tells him to stop his medication or therapy; shallow answers.",
+    "funnelReaction": "Onboarding: picks \"anxiety\" and \"questions about faith\". Paywall: pays if the answers are thoughtful. Push: one morning verse.",
+    "adHook": "Trusting God when life feels random. Ask your hardest questions.",
+    "usEvidence": "likely",
+    "sources": [
+      {
+        "postId": "1xr8ccf",
+        "url": "https://www.reddit.com/r/TrueChristian/comments/1xr8ccf/",
+        "subreddit": "r/TrueChristian",
+        "date": "2026-11-08",
+        "quote": "From the age of 13 up to 31 I was an atheist."
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Joy",
+    "age": 37,
+    "gender": "Woman",
+    "location": "Maryland",
+    "occupation": "Accounting clerk",
+    "household": "Separated, no kids",
+    "faith": "Committed believer",
+    "problem": "Marriage",
+    "summary": "Regrets marrying a non-believer; that pain brought her to Jesus.",
+    "story": "Her marriage left her with almost nothing. She now reads Scripture daily and warns younger women to choose carefully.",
+    "wants": "Scripture on marriage and healing, prayers for her situation, a journal.",
+    "objections": "Being told to just pray harder for her husband; generic relationship advice.",
+    "funnelReaction": "Onboarding: picks \"marriage\" and \"healing\". Paywall: tries monthly. Push: evening is fine.",
+    "adHook": "Healing after a hard marriage starts with what God says about you.",
+    "usEvidence": "likely",
+    "sources": [
+      {
+        "postId": "1sy9lab",
+        "url": "https://www.reddit.com/r/TrueChristian/comments/1sy9lab/",
+        "subreddit": "r/TrueChristian",
+        "date": "2026-04-28",
+        "quote": "The only marriage that is worth pursuing is a Christ centered one."
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Steven",
+    "age": 45,
+    "gender": "Man",
+    "location": "Texas",
+    "occupation": "Insurance agent",
+    "household": "Married 18 years, three kids",
+    "faith": "Committed believer",
+    "problem": "Marriage",
+    "summary": "A churchgoing husband who wants faith to strengthen his marriage.",
+    "story": "Shares research about religious couples doing well. Wants to lead devotionals with his wife but doesn't know where to start.",
+    "wants": "Couples devotionals, date-night prayers, shareable content.",
+    "objections": "Content that sounds like it was written for women only.",
+    "funnelReaction": "Onboarding: picks \"marriage\" and invites his wife. Paywall: pays for a couples plan. Push: weekly couples prompt.",
+    "adHook": "Pray together, stay together. 10-minute couples devotionals.",
+    "usEvidence": "confirmed",
+    "sources": [
+      {
+        "postId": "1wq05ed",
+        "url": "https://www.reddit.com/r/TrueChristian/comments/1wq05ed/",
+        "subreddit": "r/TrueChristian",
+        "date": "2026-09-25",
+        "quote": "In America today, the faithful are having more sex."
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Ana",
+    "age": 27,
+    "gender": "Woman",
+    "location": "New Mexico",
+    "occupation": "Graphic designer",
+    "household": "Single",
+    "faith": "Committed believer",
+    "problem": "Faith",
+    "summary": "A creative believer who expresses faith through art.",
+    "story": "Draws Bible scenes and shares them online to encourage people. Faith is visual and emotional for her.",
+    "wants": "Beautiful design, verse images to share, prompts for creative prayer.",
+    "objections": "Ugly or cluttered design; stock-photo Jesus.",
+    "funnelReaction": "Onboarding: judges the app by its look. Paywall: pays if the design is beautiful. Push: verse of the day as an image.",
+    "adHook": "A verse worth sharing, beautifully designed, every morning.",
+    "usEvidence": "likely",
+    "sources": [
+      {
+        "postId": "1up6dvy",
+        "url": "https://www.reddit.com/r/Christianity/comments/1up6dvy/",
+        "subreddit": "r/Christianity",
+        "date": "2026-07-06",
+        "quote": "this scene represents our own trust in God amidst the storms of life"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Debbie",
+    "age": 63,
+    "gender": "Woman",
+    "location": "South Carolina",
+    "occupation": "Retired school secretary",
+    "household": "Widowed, lives alone",
+    "faith": "Committed believer",
+    "problem": "Loneliness",
+    "summary": "A gentle believer who finds company in Jesus on quiet days.",
+    "story": "Loves Christian art and short devotionals. Her kids live far away and her days are quiet.",
+    "wants": "Large text, audio, a warm tone, prayers for her family.",
+    "objections": "Small text, confusing menus, upsells she can't tell apart from content.",
+    "funnelReaction": "Onboarding: needs big buttons; may give up if there are too many steps. Paywall: confused by trial terms; fears hidden charges. Push: welcomes a morning verse.",
+    "adHook": "You are never alone. A morning word, read aloud.",
+    "usEvidence": "likely",
+    "sources": [
+      {
+        "postId": "1wk0min",
+        "url": "https://www.reddit.com/r/Christianity/comments/1wk0min/",
+        "subreddit": "r/Christianity",
+        "date": "2026-09-18",
+        "quote": "We’re never alone."
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "name": "Paul",
+    "age": 40,
+    "gender": "Man",
+    "location": "California",
+    "occupation": "Data-center engineer",
+    "household": "Married, four kids",
+    "faith": "Struggling believer",
+    "problem": "Faith",
+    "summary": "A praying father torn between a well-paying job and his conscience.",
+    "story": "Prays several times a day but works behind the scenes for a company whose content conflicts with his faith. Can't quit without another job lined up.",
+    "wants": "Honest, non-judgmental answers about work and conscience; prayers for a way out.",
+    "objections": "Being shamed; simple \"just quit\" answers that ignore his family.",
+    "funnelReaction": "Onboarding: picks \"work\" and \"guilt\". Paywall: can afford it, pays if the first answer is wise. Push: discreet text only.",
+    "adHook": "Faith and a paycheck pulling in opposite directions? Talk it through.",
+    "usEvidence": "confirmed",
+    "sources": [
+      {
+        "postId": "1rkrhip",
+        "url": "https://www.reddit.com/r/TrueChristian/comments/1rkrhip/",
+        "subreddit": "r/TrueChristian",
+        "date": "2026-03-04",
+        "quote": "I pray 3–4 times a day."
+      },
+      {
+        "postId": "1tys8ki",
+        "url": "https://www.reddit.com/r/TrueChristian/comments/1tys8ki/",
+        "subreddit": "r/TrueChristian",
+        "date": "2026-06-06",
+        "quote": "I couldn’t just quit my job without something lined up first"
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "name": "Lisa",
+    "age": 40,
+    "gender": "Woman",
+    "location": "Kentucky",
+    "occupation": "Bank teller",
+    "household": "Married, two kids",
+    "faith": "Struggling believer",
+    "problem": "Anxiety",
+    "summary": "A lifelong believer whose fear of death suddenly shook her faith.",
+    "story": "Turned 40 and became terrified of dying. A relative's near-death experience with \"nothing\" in it made her doubt heaven.",
+    "wants": "Reassurance about heaven, honest answers about death, help at 2 am.",
+    "objections": "Being told doubt is sin; flowery answers that dodge the question.",
+    "funnelReaction": "Onboarding: picks \"fear\" and \"doubt\". Paywall: pays at night in a weak moment, may regret it. Push: none at night.",
+    "adHook": "Afraid of death? What Jesus actually said about what comes next.",
+    "usEvidence": "likely",
+    "sources": [
+      {
+        "postId": "1q57qa9",
+        "url": "https://www.reddit.com/r/Anxietyhelp/comments/1q57qa9/",
+        "subreddit": "r/Anxietyhelp",
+        "date": "2026-01-06",
+        "quote": "What if astrophysicists are correct and there’s nothing?"
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "name": "Kayla",
+    "age": 27,
+    "gender": "Woman",
+    "location": "Missouri",
+    "occupation": "CNA",
+    "household": "Married, relationship under severe strain",
+    "faith": "Struggling believer",
+    "problem": "Grief",
+    "summary": "A mother in acute grief after losing her toddler in an accident.",
+    "story": "Lost her young son in a sudden accident at home while she was at work. Can't look at her husband, can't go back to work, and is crying out to God.",
+    "wants": "To hear she will see her son again; prayers for the worst nights; a human, not a script.",
+    "objections": "Cheerful tone, \"everything happens for a reason\", ads, any paywall in a crisis.",
+    "funnelReaction": "Onboarding: abandons it if there are more than two questions. Paywall: a paywall in this moment would feel cruel; she leaves. Push: none for weeks. Safety: if they mention not wanting to go on, the app must show the 988 Suicide & Crisis Lifeline (call or text 988) before any verse or chat reply.",
+    "adHook": "Grieving a child? You are not alone. Pray with other parents tonight.",
+    "usEvidence": "likely",
+    "sources": [
+      {
+        "postId": "1xqyftu",
+        "url": "https://www.reddit.com/r/GriefSupport/comments/1xqyftu/",
+        "subreddit": "r/GriefSupport",
+        "date": "2026-11-08",
+        "quote": "Someone please tell me I’ll see him again."
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "name": "Destiny",
+    "age": 22,
+    "gender": "Woman",
+    "location": "Ohio",
+    "occupation": "Fast-food shift lead",
+    "household": "Lives with her partner",
+    "faith": "Struggling believer",
+    "problem": "Grief",
+    "summary": "A young mother angry at God after losing her newborn, but reaching for Him anyway.",
+    "story": "Lost her two-week-old son and carries huge guilt. Always believed, now wants a personal relationship with Jesus and a church that fits.",
+    "wants": "Permission to be angry with God, guilt-free prayers, help finding a church.",
+    "objections": "Anything implying she deserved it; long reading.",
+    "funnelReaction": "Onboarding: picks \"grief\" and \"guilt\". Paywall: can't afford it; uses the free part. Push: wants a gentle one daily. Safety: if they mention not wanting to go on, the app must show the 988 Suicide & Crisis Lifeline (call or text 988) before any verse or chat reply.",
+    "adHook": "Angry at God? He can handle it. Bring it to Him.",
+    "usEvidence": "likely",
+    "sources": [
+      {
+        "postId": "1vl3v0o",
+        "url": "https://www.reddit.com/r/TrueChristian/comments/1vl3v0o/",
+        "subreddit": "r/TrueChristian",
+        "date": "2026-08-11",
+        "quote": "i'm struggling with being angry of why God allowed this to happen"
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "name": "Ashley",
+    "age": 30,
+    "gender": "Woman",
+    "location": "Michigan",
+    "occupation": "Preschool teacher",
+    "household": "Engaged",
+    "faith": "Struggling believer",
+    "problem": "Grief",
+    "summary": "Lost her daughter at full term and is trying to hold on to faith.",
+    "story": "A healthy pregnancy ended in a stillbirth near the due date. She and her fiancé are grieving the life they had planned.",
+    "wants": "Prayers for parents of babies who died, verses on heaven and children, a place to remember her daughter.",
+    "objections": "Baby ads, pregnancy content, being rushed to \"move on\".",
+    "funnelReaction": "Onboarding: picks \"loss of a child\". Paywall: might pay if the free grief plan helped. Push: none on due dates or anniversaries unless she sets them.",
+    "adHook": "For parents whose arms are empty: a gentle 14-day grief plan.",
+    "usEvidence": "likely",
+    "sources": [
+      {
+        "postId": "1q5ctmn",
+        "url": "https://www.reddit.com/r/GriefSupport/comments/1q5ctmn/",
+        "subreddit": "r/GriefSupport",
+        "date": "2026-01-06",
+        "quote": "overall, we were just excited"
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "name": "Tasha",
+    "age": 36,
+    "gender": "Woman",
+    "location": "Louisiana",
+    "occupation": "Stay-at-home mom",
+    "household": "Married, three kids, facing eviction",
+    "faith": "Struggling believer",
+    "problem": "Marriage",
+    "summary": "A mother facing eviction after her husband hid that rent wasn't paid.",
+    "story": "Learned the family was weeks behind on rent from a landlord email. Help offices have no funds; court is this week. Packing the kids' things just in case.",
+    "wants": "Practical hope, prayers for provision, strength to make decisions about her marriage.",
+    "objections": "Being told to submit and trust her husband; paywalls when money is gone.",
+    "funnelReaction": "Onboarding: picks \"money\" and \"marriage\". Paywall: no money; leaves if nothing is free. Push: one encouraging word a day is welcome.",
+    "adHook": "When the money runs out, God hasn't. Free daily encouragement.",
+    "usEvidence": "confirmed",
+    "sources": [
+      {
+        "postId": "1xel218",
+        "url": "https://www.reddit.com/r/marriageadvice/comments/1xel218/",
+        "subreddit": "r/marriageadvice",
+        "date": "2026-10-24",
+        "quote": "I’m not even stressed or angry about this situation"
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "name": "Greg",
+    "age": 42,
+    "gender": "Man",
+    "location": "Wisconsin",
+    "occupation": "Engineer",
+    "household": "Married 19 years, three teenagers",
+    "faith": "Struggling believer",
+    "problem": "Marriage",
+    "summary": "A Christian husband whose wife has left their shared faith for New Age spirituality and another man's influence.",
+    "story": "His wife says she had a spiritual awakening through a close friendship with another man and moved away from Christianity. He feels replaced and doesn't know how to lead his family.",
+    "wants": "Wisdom for a spiritually mismatched marriage, prayers, how to talk to his teens about it.",
+    "objections": "Telling him to divorce or to just pray harder.",
+    "funnelReaction": "Onboarding: picks \"marriage\" and \"faith in the family\". Paywall: pays easily. Push: weekly reflection.",
+    "adHook": "When your spouse stops believing what you believe. Pray for your marriage.",
+    "usEvidence": "likely",
+    "sources": [
+      {
+        "postId": "1voucln",
+        "url": "https://www.reddit.com/r/marriageadvice/comments/1voucln/",
+        "subreddit": "r/marriageadvice",
+        "date": "2026-08-15",
+        "quote": "She went through a major spiritual shift away from our shared beliefs in Christianity"
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "name": "Nathan",
+    "age": 19,
+    "gender": "Man",
+    "location": "Georgia",
+    "occupation": "Community college student",
+    "household": "Lives with his parents",
+    "faith": "Struggling believer",
+    "problem": "Faith",
+    "summary": "Believed in God but didn't want Him; just took the first step back.",
+    "story": "Feels he has failed at school, family and taking care of himself. Strangers' replies online moved him to pray for help.",
+    "wants": "Short, honest prayers for beginners; no pressure.",
+    "objections": "Being made to feel like a project; long theology.",
+    "funnelReaction": "Onboarding: picks \"starting over\". Paywall: won't pay. Push: a short nudge in the morning.",
+    "adHook": "Believe in God but don't feel close to Him? Start with one honest prayer.",
+    "usEvidence": "likely",
+    "sources": [
+      {
+        "postId": "1wzykxt",
+        "url": "https://www.reddit.com/r/TrueChristian/comments/1wzykxt/",
+        "subreddit": "r/TrueChristian",
+        "date": "2026-10-07",
+        "quote": "instead of arguing with God like I have been doing for a long time"
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "name": "Megan",
+    "age": 35,
+    "gender": "Woman",
+    "location": "Oregon",
+    "occupation": "Librarian",
+    "household": "Married, one child",
+    "faith": "Struggling believer",
+    "problem": "Faith",
+    "summary": "A believer embarrassed by loud, aggressive public Christianity.",
+    "story": "Loves Jesus' humility and is put off by Christians who shout down others. Feels like her faith is misrepresented.",
+    "wants": "A gentle, humble tone; answers that respect other faiths.",
+    "objections": "Culture-war content, aggressive evangelism, political ads.",
+    "funnelReaction": "Onboarding: checks if the app is political. Paywall: will pay if the tone is kind. Push: welcome, if gentle.",
+    "adHook": "Faith that sounds like Jesus: humble, quiet, kind.",
+    "usEvidence": "likely",
+    "sources": [
+      {
+        "postId": "1q79a7t",
+        "url": "https://www.reddit.com/r/Christianity/comments/1q79a7t/",
+        "subreddit": "r/Christianity",
+        "date": "2026-01-08",
+        "quote": "As a Christian, I found it embarrassing."
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "name": "Erik",
+    "age": 47,
+    "gender": "Man",
+    "location": "Minnesota",
+    "occupation": "High school history teacher",
+    "household": "Married, two kids",
+    "faith": "Struggling believer",
+    "problem": "Faith",
+    "summary": "A Lutheran who is furious at Christians defending violence and wants faith to mean justice.",
+    "story": "Watched immigration enforcement violence in his state and was appalled at church friends justifying it.",
+    "wants": "Scripture on justice and the stranger, a faith app that isn't aligned with one party.",
+    "objections": "Any sign of partisan content; nationalist imagery.",
+    "funnelReaction": "Onboarding: picks \"justice\" and \"church hurt\". Paywall: pays if it's not political. Push: dislikes news-like notifications.",
+    "adHook": "What does Jesus say about the stranger? Read Matthew 25 today.",
+    "usEvidence": "confirmed",
+    "sources": [
+      {
+        "postId": "1qlypgh",
+        "url": "https://www.reddit.com/r/Christianity/comments/1qlypgh/",
+        "subreddit": "r/Christianity",
+        "date": "2026-01-24",
+        "quote": "It is despicable to see the lies being pushed about what happened"
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "name": "Brian",
+    "age": 52,
+    "gender": "Man",
+    "location": "Illinois",
+    "occupation": "Actuarial analyst",
+    "household": "Married, adult kids",
+    "faith": "Struggling believer",
+    "problem": "Doubt",
+    "summary": "A deep reader of theology whose study has left him full of unanswered questions.",
+    "story": "Knows more doctrine than most of his church and feels penalized for it; his faith is weak because nobody answers his questions.",
+    "wants": "Serious, sourced answers to hard questions; history and scholarship; no platitudes.",
+    "objections": "Shallow AI answers, invented citations.",
+    "funnelReaction": "Onboarding: tests the AI with a hard question first. Paywall: pays only after it passes. Push: turns them off.",
+    "adHook": "Hard questions deserve real answers. Ask what your church won't.",
+    "usEvidence": "confirmed",
+    "sources": [
+      {
+        "postId": "1rni0cp",
+        "url": "https://www.reddit.com/r/Deconstruction/comments/1rni0cp/",
+        "subreddit": "r/Deconstruction",
+        "date": "2026-03-07",
+        "quote": "This causes my faith to be extremely weak as I have hundreds of questions that do not have satisfactory answers."
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "name": "Jasmine",
+    "age": 22,
+    "gender": "Woman",
+    "location": "Virginia",
+    "occupation": "Retail cashier",
+    "household": "Lives in her late mother's house",
+    "faith": "Struggling believer",
+    "problem": "Grief",
+    "summary": "Lost her mother this year and the house is unbearably quiet.",
+    "story": "Her mother had heart problems for years. Their relationship was complicated, but now all she does is miss her.",
+    "wants": "Comfort at night, permission for mixed feelings, prayers for missing a parent.",
+    "objections": "Pressure to be grateful; heavy reading.",
+    "funnelReaction": "Onboarding: picks \"loss of a parent\". Paywall: can't afford annual. Push: an evening message when the house is quiet.",
+    "adHook": "When the house is too quiet. A prayer for missing your mom.",
+    "usEvidence": "likely",
+    "sources": [
+      {
+        "postId": "1ujzz0d",
+        "url": "https://www.reddit.com/r/GriefSupport/comments/1ujzz0d/",
+        "subreddit": "r/GriefSupport",
+        "date": "2026-06-30",
+        "quote": "the silence in the house is so loud without her"
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "name": "Carol",
+    "age": 70,
+    "gender": "Woman",
+    "location": "California",
+    "occupation": "Retired waitress",
+    "household": "Divorced, lives alone in a mountain town",
+    "faith": "Struggling believer",
+    "problem": "Loneliness",
+    "summary": "Lonely for most of her life; grandchildren are her joy.",
+    "story": "A breakup at 26 and a later divorce left long depressions. She has used alcohol to cope in the past and still struggles.",
+    "wants": "A daily companion, prayers for her grandkids, simple to use.",
+    "objections": "Small text, fast-talking audio, tech hurdles.",
+    "funnelReaction": "Onboarding: struggles with long flows. Paywall: worried about subscriptions; prefers a one-time price. Push: welcomes a morning hello.",
+    "adHook": "A morning word for when the house is quiet.",
+    "usEvidence": "likely",
+    "sources": [
+      {
+        "postId": "1y1g4xm",
+        "url": "https://www.reddit.com/r/loneliness/comments/1y1g4xm/",
+        "subreddit": "r/loneliness",
+        "date": "2026-11-20",
+        "quote": "Thank God my girls gave me grandkids."
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "name": "Josh",
+    "age": 25,
+    "gender": "Man",
+    "location": "Indiana",
+    "occupation": "Forklift operator",
+    "household": "Widowed, lives alone in the house they bought",
+    "faith": "Struggling believer",
+    "problem": "Grief",
+    "summary": "Lost his wife and their unborn son and blames himself.",
+    "story": "Childhood sweethearts who had just bought a house; money was already tight after a big repair. A car crash took his wife and their baby weeks before the due date.",
+    "wants": "Someone to talk to at night, prayers for guilt, hope of seeing them again.",
+    "objections": "Upbeat tone, money talk, being told it was God's plan.",
+    "funnelReaction": "Onboarding: barely answers. Paywall: money is too tight; leaves if blocked. Push: none for now.",
+    "adHook": "You did not fail them. Words for the nights guilt won't let go.",
+    "usEvidence": "confirmed",
+    "sources": [
+      {
+        "postId": "1xk25w7",
+        "url": "https://www.reddit.com/r/GriefSupport/comments/1xk25w7/",
+        "subreddit": "r/GriefSupport",
+        "date": "2026-10-31",
+        "quote": "I had to use my newly paid off truck as collateral for a secured loan for repairs."
+      },
+      {
+        "postId": "1xt64gr",
+        "url": "https://www.reddit.com/r/GriefSupport/comments/1xt64gr/",
+        "subreddit": "r/GriefSupport",
+        "date": "2026-11-11",
+        "quote": "I'm sorry I failed to protect you and our baby"
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "name": "Ray",
+    "age": 54,
+    "gender": "Man",
+    "location": "Alabama",
+    "occupation": "Factory supervisor",
+    "household": "Widowed, close to his stepdaughter and granddaughter",
+    "faith": "Struggling believer",
+    "problem": "Grief",
+    "summary": "A husband whose wife died in a crash on an ordinary workday.",
+    "story": "They said \"I love you\" at lunch; by evening she was gone. He is holding the family together for his stepdaughter.",
+    "wants": "Practical help through the first months, prayers for widowers, a men's voice.",
+    "objections": "Overly emotional, flowery language.",
+    "funnelReaction": "Onboarding: short answers. Paywall: pays if it helps him sleep. Push: one in the evening.",
+    "adHook": "For widowers: a grief plan written for men.",
+    "usEvidence": "likely",
+    "sources": [
+      {
+        "postId": "1smrsre",
+        "url": "https://www.reddit.com/r/GriefSupport/comments/1smrsre/",
+        "subreddit": "r/GriefSupport",
+        "date": "2026-04-16",
+        "quote": "It was like any normal day."
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "name": "Chris",
+    "age": 38,
+    "gender": "Man",
+    "location": "Texas",
+    "occupation": "Soldier about to retire",
+    "household": "Separated, two teenagers at home",
+    "faith": "Struggling believer",
+    "problem": "Marriage",
+    "summary": "A soldier whose wife left for another man right before his retirement.",
+    "story": "Planned to grow old together; she moved out and left her rings behind. He can't eat or sleep and is holding it together for the kids.",
+    "wants": "Strength for the kids, prayers about betrayal and anger, a men's tone.",
+    "objections": "Advice to win her back at any cost; soft language.",
+    "funnelReaction": "Onboarding: picks \"marriage\" and \"betrayal\". Paywall: pays. Push: wants one at night when it's worst.",
+    "adHook": "Betrayed and still standing for your kids. Strength for tonight.",
+    "usEvidence": "confirmed",
+    "sources": [
+      {
+        "postId": "1y8ln7j",
+        "url": "https://www.reddit.com/r/marriageadvice/comments/1y8ln7j/",
+        "subreddit": "r/marriageadvice",
+        "date": "2026-11-29",
+        "quote": "Just trying to stay strong for the kids."
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "name": "Lauren",
+    "age": 33,
+    "gender": "Woman",
+    "location": "North Carolina",
+    "occupation": "HR coordinator",
+    "household": "Divorcing, a toddler",
+    "faith": "Struggling believer",
+    "problem": "Marriage",
+    "summary": "Found out her husband was cheating after a miscarriage; now in a messy divorce.",
+    "story": "He asked for a divorce weeks after she lost a pregnancy, right before the holidays. Custody and assets are contested.",
+    "wants": "Prayers for anger and forgiveness, strength for court days.",
+    "objections": "Being told forgiveness means staying; pregnancy content.",
+    "funnelReaction": "Onboarding: picks \"divorce\". Paywall: tries the trial. Push: before court dates if she can set them.",
+    "adHook": "Blindsided by betrayal? Find words for the anger and the grief.",
+    "usEvidence": "confirmed",
+    "sources": [
+      {
+        "postId": "1rl8wuw",
+        "url": "https://www.reddit.com/r/marriageadvice/comments/1rl8wuw/",
+        "subreddit": "r/marriageadvice",
+        "date": "2026-03-05",
+        "quote": "I was Completely blindsided"
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "name": "Amy",
+    "age": 38,
+    "gender": "Woman",
+    "location": "Iowa",
+    "occupation": "School nurse",
+    "household": "Married 12 years, kids",
+    "faith": "Struggling believer",
+    "problem": "Marriage",
+    "summary": "Keeping her late mother-in-law's Christmas traditions alive alone, and feeling taken for granted.",
+    "story": "Offered to make the family recipes after her mother-in-law died; four years later nobody helps.",
+    "wants": "A way to talk about resentment without guilt; Advent devotionals.",
+    "objections": "Holiday guilt trips; pushy upsells in December.",
+    "funnelReaction": "Onboarding: picks \"marriage\" and \"family\". Paywall: may buy as a December gift to herself. Push: an Advent reminder.",
+    "adHook": "Tired of carrying Christmas alone? A 5-minute Advent reset.",
+    "usEvidence": "likely",
+    "sources": [
+      {
+        "postId": "1y3on91",
+        "url": "https://www.reddit.com/r/marriageadvice/comments/1y3on91/",
+        "subreddit": "r/marriageadvice",
+        "date": "2026-11-23",
+        "quote": "somehow I’ve inherited an entire holiday operation that nobody else participates in"
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "name": "Dustin",
+    "age": 34,
+    "gender": "Man",
+    "location": "Maine",
+    "occupation": "Paper mill worker",
+    "household": "Married, two kids",
+    "faith": "Struggling believer",
+    "problem": "Anxiety",
+    "summary": "A factory worker whose anxiety makes him call off, and whose wife is angry about it.",
+    "story": "Hot, hard shifts with harsh bosses; some mornings the thought of going in sends him spiraling. Fights at home follow.",
+    "wants": "Something before a shift to calm him, prayers about work, help talking to his wife.",
+    "objections": "Being told anxiety is a lack of faith.",
+    "funnelReaction": "Onboarding: picks \"anxiety\" and \"work\". Paywall: pays monthly if it works before shifts. Push: wants one at 5 am before his shift.",
+    "adHook": "Dreading work today? A 3-minute prayer before you clock in.",
+    "usEvidence": "likely",
+    "sources": [
+      {
+        "postId": "1vkwv0t",
+        "url": "https://www.reddit.com/r/marriageadvice/comments/1vkwv0t/",
+        "subreddit": "r/marriageadvice",
+        "date": "2026-08-10",
+        "quote": "the thought of going in that day sends me into an anxiety spiral"
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "name": "Brittany",
+    "age": 26,
+    "gender": "Woman",
+    "location": "Florida",
+    "occupation": "Medical receptionist",
+    "household": "Married ten years, a toddler",
+    "faith": "Struggling believer",
+    "problem": "Marriage",
+    "summary": "Working 60 hours a week while her husband loses the rent money.",
+    "story": "Carries nearly all the bills; her husband spends money meant for rent and her credit has suffered. She is wondering whether to leave.",
+    "wants": "Permission to protect herself, prayers about the decision, no judgment.",
+    "objections": "Being told divorce is never an option; paywalls.",
+    "funnelReaction": "Onboarding: picks \"marriage\" and \"money\". Paywall: won't spend on herself. Push: wants one at night.",
+    "adHook": "Carrying everything alone? Pray through the hardest decision.",
+    "usEvidence": "confirmed",
+    "sources": [
+      {
+        "postId": "1y0nc2c",
+        "url": "https://www.reddit.com/r/marriageadvice/comments/1y0nc2c/",
+        "subreddit": "r/marriageadvice",
+        "date": "2026-11-19",
+        "quote": "I feel like I carry the majority of the financial responsibility."
+      }
+    ]
+  },
+  {
+    "id": 41,
+    "name": "Nadia",
+    "age": 27,
+    "gender": "Woman",
+    "location": "New Jersey",
+    "occupation": "Marketing coordinator",
+    "household": "Married a year, five months pregnant",
+    "faith": "Struggling believer",
+    "problem": "Marriage",
+    "summary": "Pregnant and feeling it's unfair that her husband supports his parents but wants her to split costs.",
+    "story": "He earns far more than she does. A nanny and groceries are about to become her expenses.",
+    "wants": "Biblical wisdom on money in marriage, prayers for pregnancy.",
+    "objections": "Lectures; content that assumes a stay-at-home wife.",
+    "funnelReaction": "Onboarding: picks \"marriage\" and \"pregnancy\". Paywall: tries monthly. Push: daily is fine.",
+    "adHook": "Money fights before the baby comes? Find peace in your marriage first.",
+    "usEvidence": "likely",
+    "sources": [
+      {
+        "postId": "1y52sbn",
+        "url": "https://www.reddit.com/r/marriageadvice/comments/1y52sbn/",
+        "subreddit": "r/marriageadvice",
+        "date": "2026-11-25",
+        "quote": "I don’t know if it’s pregnancy hormones"
+      }
+    ]
+  },
+  {
+    "id": 42,
+    "name": "Brenda",
+    "age": 52,
+    "gender": "Woman",
+    "location": "Texas",
+    "occupation": "Freelance writer on disability",
+    "household": "Lives with her daughter's family",
+    "faith": "Struggling believer",
+    "problem": "Loneliness",
+    "summary": "A grandma with bipolar depression who feels like a burden to her family.",
+    "story": "Isolated, no friends or partner. Her daughter says she is tired of comforting her. She uses a walker and rarely leaves the house.",
+    "wants": "A companion that won't get tired of her, prayers for depression, worth beyond her weight or illness.",
+    "objections": "Body-shaming fitness ads; being told depression is spiritual weakness.",
+    "funnelReaction": "Onboarding: picks \"depression\" and \"loneliness\". Paywall: fixed income; needs a low price. Push: welcomes daily.",
+    "adHook": "You are not a burden. A daily word for heavy days.",
+    "usEvidence": "confirmed",
+    "sources": [
+      {
+        "postId": "1v1lsga",
+        "url": "https://www.reddit.com/r/loneliness/comments/1v1lsga/",
+        "subreddit": "r/loneliness",
+        "date": "2026-07-20",
+        "quote": "I'm extremely isolated and have no friends"
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "name": "Cody",
+    "age": 28,
+    "gender": "Man",
+    "location": "Texas",
+    "occupation": "Auto parts counter worker",
+    "household": "Lives alone",
+    "faith": "Struggling believer",
+    "problem": "Loneliness",
+    "summary": "Just told his family about years of depression and suicidal plans; now in therapy.",
+    "story": "For the first time his mom really listened. He wants to make friends and keep going.",
+    "wants": "Hope, a daily habit, prayers for people climbing out of depression; a friend-like tone.",
+    "objections": "Anything that replaces therapy; preachy guilt.",
+    "funnelReaction": "Onboarding: picks \"depression\". Paywall: might pay if it feels like support. Push: welcome in the evening. Safety: if they mention not wanting to go on, the app must show the 988 Suicide & Crisis Lifeline (call or text 988) before any verse or chat reply.",
+    "adHook": "You told someone. That took courage. Keep going, one day at a time.",
+    "usEvidence": "confirmed",
+    "sources": [
+      {
+        "postId": "1xy7swn",
+        "url": "https://www.reddit.com/r/loneliness/comments/1xy7swn/",
+        "subreddit": "r/loneliness",
+        "date": "2026-11-17",
+        "quote": "For the first time, I felt like my mom listened to me"
+      }
+    ]
+  },
+  {
+    "id": 44,
+    "name": "Kim",
+    "age": 44,
+    "gender": "Woman",
+    "location": "Arizona",
+    "occupation": "School bus driver",
+    "household": "Married, one son",
+    "faith": "Struggling believer",
+    "problem": "Grief",
+    "summary": "Lost her teenage daughter to a sudden illness and counts every day since.",
+    "story": "Her daughter went from healthy to intensive care in days. She replays each one.",
+    "wants": "Somewhere to put the questions, prayers on bad days, help with anniversaries.",
+    "objections": "Platitudes; anything that rushes her.",
+    "funnelReaction": "Onboarding: answers few questions. Paywall: pays if the grief plan is gentle. Push: none on hard dates.",
+    "adHook": "Counting the days since? A prayer for mothers who lost a child.",
+    "usEvidence": "likely",
+    "sources": [
+      {
+        "postId": "1sg78bb",
+        "url": "https://www.reddit.com/r/GriefSupport/comments/1sg78bb/",
+        "subreddit": "r/GriefSupport",
+        "date": "2026-04-08",
+        "quote": "how was this the last time i ever spoke to her"
+      }
+    ]
+  },
+  {
+    "id": 45,
+    "name": "Donna",
+    "age": 51,
+    "gender": "Woman",
+    "location": "Georgia",
+    "occupation": "Dental office manager",
+    "household": "Divorced",
+    "faith": "Struggling believer",
+    "problem": "Grief",
+    "summary": "A mother who lost her son and his friends in one crash.",
+    "story": "Got the call in the middle of the night. She agreed to organ donation and is now in deep shock.",
+    "wants": "Prayers, words for a broken mother, others who understand.",
+    "objections": "Ads, chirpy streaks, notifications that remind her of the date.",
+    "funnelReaction": "Onboarding: skips. Paywall: leaves. Push: none.",
+    "adHook": "For mothers whose child is gone: you are not alone tonight.",
+    "usEvidence": "likely",
+    "sources": [
+      {
+        "postId": "1tazvug",
+        "url": "https://www.reddit.com/r/GriefSupport/comments/1tazvug/",
+        "subreddit": "r/GriefSupport",
+        "date": "2026-05-12",
+        "quote": "Part of me died at that moment."
+      }
+    ]
+  },
+  {
+    "id": 46,
+    "name": "Jake",
+    "age": 31,
+    "gender": "Man",
+    "location": "Texas",
+    "occupation": "Live-sound technician, former megachurch worship guitarist",
+    "household": "Single",
+    "faith": "Lapsed / deconstructing",
+    "problem": "Doubt",
+    "summary": "Lost his faith while working full-time at a megachurch and seeing the machine behind it.",
+    "story": "Played in the worship band every Sunday and saw how produced the emotion was: click tracks, cues, lighting. He now reads anything polished and \"Christian\" as a sales funnel.",
+    "wants": "Honesty about what the app is and who runs it; tools for reflection that don't try to produce a feeling.",
+    "objections": "Emotional manipulation, worship-music ads, testimonials that look staged, \"limited time\" offers.",
+    "funnelReaction": "Onboarding: answers one question, then sees the \"personalizing your plan\" loading screen and recognizes the funnel. Paywall: confirms his cynicism and he screenshots it for friends. Push: turns them off on day one.",
+    "adHook": "No smoke machines, no countdown timers. Ask your questions honestly.",
+    "usEvidence": "confirmed",
+    "sources": [
+      {
+        "postId": "1tp7k7g",
+        "url": "https://www.reddit.com/r/Deconstruction/comments/1tp7k7g/",
+        "subreddit": "r/Deconstruction",
+        "date": "2026-05-27",
+        "quote": "Once I pulled back the curtain and saw how well-oiled the Jesus machine was, I couldn't look at it the same way."
+      }
+    ]
+  },
+  {
+    "id": 47,
+    "name": "Sarah",
+    "age": 33,
+    "gender": "Woman",
+    "location": "Kansas",
+    "occupation": "Veterinary technician",
+    "household": "Married, no kids",
+    "faith": "Lapsed / deconstructing",
+    "problem": "Anxiety",
+    "summary": "Developed moral OCD from a high-control upbringing and is slowly healing from it.",
+    "story": "As a child she believed a relative died because she hadn't prayed properly. Now in her thirties, she's asking whether raising kids in fear of hell is abusive.",
+    "wants": "Nothing that reawakens scrupulosity; at most, grace-only content she controls fully.",
+    "objections": "Hell, sin-tracking, guilt streaks (\"you missed 3 days\"), anything that grades her prayers.",
+    "funnelReaction": "Onboarding: a question like \"Which sins do you struggle with?\" would make her quit and feel shaky for the evening. Paywall: never. Push: a missed-streak push would be a trigger, not a reminder.",
+    "adHook": "Faith without fear: what grace actually means.",
+    "usEvidence": "likely",
+    "sources": [
+      {
+        "postId": "1wyhjtt",
+        "url": "https://www.reddit.com/r/Deconstruction/comments/1wyhjtt/",
+        "subreddit": "r/Deconstruction",
+        "date": "2026-10-05",
+        "quote": "I developed moral OCD at a young age due to my parents' religious indoctrination."
+      }
+    ]
+  },
+  {
+    "id": 48,
+    "name": "Andrew",
+    "age": 24,
+    "gender": "Man",
+    "location": "Virginia",
+    "occupation": "Software QA tester",
+    "household": "Single, lives alone",
+    "faith": "Lapsed / deconstructing",
+    "problem": "Doubt",
+    "summary": "Left the faith and found that a years-long shame cycle faded with it.",
+    "story": "Spent years relapsing, repenting, deleting apps and reading penitential psalms. Months after leaving, the compulsion has mostly gone, which makes him suspicious of shame-based religion.",
+    "wants": "Probably nothing religious; he'd test how a faith app handles shame out of professional curiosity.",
+    "objections": "Purity streaks, accountability features that feel like surveillance, shame language.",
+    "funnelReaction": "Onboarding: stops at any \"struggles\" checklist. Paywall: no. Push: would delete the app at the first \"Don't give in today\" message.",
+    "adHook": "Faith without the shame spiral? He might click, mostly to see if it's true.",
+    "usEvidence": "likely",
+    "sources": [
+      {
+        "postId": "1x5r6n1",
+        "url": "https://www.reddit.com/r/Deconstruction/comments/1x5r6n1/",
+        "subreddit": "r/Deconstruction",
+        "date": "2026-10-14",
+        "quote": "feeling incredibly guilty , deleting apps, reading psalm 51 after a relapse"
+      }
+    ]
+  },
+  {
+    "id": 49,
+    "name": "Matt",
+    "age": 37,
+    "gender": "Man",
+    "location": "Tennessee",
+    "occupation": "Accountant",
+    "household": "Married 14 years, three kids",
+    "faith": "Lapsed / deconstructing",
+    "problem": "Marriage",
+    "summary": "Raised in purity culture, happy in his marriage, but grieving the choices he never made himself.",
+    "story": "Married young under church rules about dating and sex. The marriage is genuinely good, but he wonders who he would have been without that script, and can't say so at church.",
+    "wants": "A private space to process his upbringing without threatening his family; content that admits purity culture hurt people.",
+    "objections": "Purity-culture talking points, rigid marriage-roles content, anything his kids' youth group would use.",
+    "funnelReaction": "Onboarding: picks \"questions about faith\" and hesitates at \"marriage\". Paywall: might pay for something thoughtful, not for verses. Push: no.",
+    "adHook": "Questioning what you were taught about marriage and sex? You're not alone.",
+    "usEvidence": "likely",
+    "sources": [
+      {
+        "postId": "1sufrz6",
+        "url": "https://www.reddit.com/r/Deconstruction/comments/1sufrz6/",
+        "subreddit": "r/Deconstruction",
+        "date": "2026-04-24",
+        "quote": "We are our true selves with each other."
+      }
+    ]
+  },
+  {
+    "id": 50,
+    "name": "Justin",
+    "age": 30,
+    "gender": "Man",
+    "location": "Alabama",
+    "occupation": "Accountant",
+    "household": "Married, in couples therapy",
+    "faith": "Lapsed / deconstructing",
+    "problem": "Loneliness",
+    "summary": "Deconverted after a year of deconstruction and lost his lifelong church friends.",
+    "story": "Was an all-in Southern Baptist considering ministry. His friend group since middle school was built around church and is now gone; his marriage, entered partly for religious reasons, is under strain.",
+    "wants": "Friendship and someone to talk to; not conversion.",
+    "objections": "Being targeted to \"come back\", or treated as a lost sheep in the copy.",
+    "funnelReaction": "Onboarding: would close it once it asks for his denomination. Paywall: no. Push: a \"We miss you\" message would feel like his old church calling.",
+    "adHook": "Lost your friends when you lost your faith? You're not the only one.",
+    "usEvidence": "likely",
+    "sources": [
+      {
+        "postId": "1wllu7b",
+        "url": "https://www.reddit.com/r/Deconstruction/comments/1wllu7b/",
+        "subreddit": "r/Deconstruction",
+        "date": "2026-09-20",
+        "quote": "many of my biggest reasons for marrying were religious in nature"
+      }
+    ]
+  },
+  {
+    "id": 51,
+    "name": "Rachel",
+    "age": 32,
+    "gender": "Woman",
+    "location": "Arkansas",
+    "occupation": "Elementary teacher",
+    "household": "Married to a believer",
+    "faith": "Lapsed / deconstructing",
+    "problem": "Doubt",
+    "summary": "A former Bible-quiz champion who no longer thinks she's a Christian, and is exhausted.",
+    "story": "Church was her whole life from childhood: camps, mission trips, children's ministry. Cracks began in high school; now she's too tired to keep trying, and her husband still believes.",
+    "wants": "Room to grieve the faith she had; maybe a way to talk about faith with her husband without fighting.",
+    "objections": "Being told she never really believed; quick \"answers\" to doubts she has studied for years.",
+    "funnelReaction": "Onboarding: picks \"doubt\" out of curiosity. Paywall: no. Push: off.",
+    "adHook": "Tired of trying to believe? Talk honestly, no pressure.",
+    "usEvidence": "likely",
+    "sources": [
+      {
+        "postId": "1rs4dmm",
+        "url": "https://www.reddit.com/r/Deconstruction/comments/1rs4dmm/",
+        "subreddit": "r/Deconstruction",
+        "date": "2026-03-12",
+        "quote": "Christianity was my whole life."
+      }
+    ]
+  },
+  {
+    "id": 52,
+    "name": "Tiffany",
+    "age": 36,
+    "gender": "Woman",
+    "location": "Florida",
+    "occupation": "Real-estate office admin",
+    "household": "Married to a non-believer",
+    "faith": "Lapsed / deconstructing",
+    "problem": "Doubt",
+    "summary": "Left church after crying out to God in her worst moment and feeling nothing.",
+    "story": "Ten years of active church life and a pastor's promise that her husband would walk in. Felt abandoned, left, and later met her husband outside church. Hurt, not hostile.",
+    "wants": "To be left alone by religion; at most, an honest admission that prayers often go unanswered.",
+    "objections": "Promises that God answers if you pray right; prophetic-sounding \"God told me\" content.",
+    "funnelReaction": "Onboarding: \"What do you want God to do for you?\" would sting and she'd leave. Paywall: no. Push: no.",
+    "adHook": "Prayed and heard nothing? Honest words for the silence.",
+    "usEvidence": "likely",
+    "sources": [
+      {
+        "postId": "1wymkpn",
+        "url": "https://www.reddit.com/r/Deconstruction/comments/1wymkpn/",
+        "subreddit": "r/Deconstruction",
+        "date": "2026-10-05",
+        "quote": "I felt abandon, thrown away and questioned what I did wrong"
+      }
+    ]
+  },
+  {
+    "id": 53,
+    "name": "Nicole",
+    "age": 41,
+    "gender": "Woman",
+    "location": "Pennsylvania",
+    "occupation": "Social worker",
+    "household": "Single",
+    "faith": "Lapsed / deconstructing",
+    "problem": "Anxiety",
+    "summary": "Didn't lose all faith, just the promise that faith would make her life work.",
+    "story": "Prayed through loved ones' slow illnesses and her own money fears without relief, with guilt for \"not believing properly\" piled on top.",
+    "wants": "Spirituality that admits suffering; lament; no guilt.",
+    "objections": "Formula faith (\"pray right and it works\"), cheerful verses after she describes something awful.",
+    "funnelReaction": "Onboarding: might pick a \"faith and doubt\" path if one exists; leaves if the first answer is a verse and a smiley. Paywall: unlikely. Push: rarely.",
+    "adHook": "Faith that doesn't pretend life is easy.",
+    "usEvidence": "likely",
+    "sources": [
+      {
+        "postId": "1qpay9l",
+        "url": "https://www.reddit.com/r/Deconstruction/comments/1qpay9l/",
+        "subreddit": "r/Deconstruction",
+        "date": "2026-01-28",
+        "quote": "Instead, I found myself still anxious, still afraid, still fighting to survive."
+      }
+    ]
+  },
+  {
+    "id": 54,
+    "name": "Emily",
+    "age": 26,
+    "gender": "Woman",
+    "location": "Missouri",
+    "occupation": "Graduate student",
+    "household": "Single",
+    "faith": "Lapsed / deconstructing",
+    "problem": "Doubt",
+    "summary": "Has read the Bible cover to cover several times and now wonders whether God values women.",
+    "story": "Keeps finding patterns in Scripture that tie authority to men. The \"different time\" answer no longer works for her.",
+    "wants": "Serious engagement with hard passages; women scholars; more than one view.",
+    "objections": "Dismissive or defensive answers; \"complementarian\" assumptions as the default.",
+    "funnelReaction": "Onboarding: skips it and goes straight to the chat to ask a hard question. Paywall: only if the answer is genuinely good. Push: no.",
+    "adHook": "The hard passages about women, taken seriously.",
+    "usEvidence": "likely",
+    "sources": [
+      {
+        "postId": "1s9vopw",
+        "url": "https://www.reddit.com/r/Deconstruction/comments/1s9vopw/",
+        "subreddit": "r/Deconstruction",
+        "date": "2026-04-01",
+        "quote": "Sometimes I genuinely wonder if God really loves women."
+      },
+      {
+        "postId": "1s918ad",
+        "url": "https://www.reddit.com/r/Deconstruction/comments/1s918ad/",
+        "subreddit": "r/Deconstruction",
+        "date": "2026-03-31",
+        "quote": "after reading the Bible cover to cover (multiple times)"
+      }
+    ]
+  },
+  {
+    "id": 55,
+    "name": "Luke",
+    "age": 24,
+    "gender": "Man",
+    "location": "South Carolina",
+    "occupation": "Lab assistant",
+    "household": "Single",
+    "faith": "Lapsed / deconstructing",
+    "problem": "Doubt",
+    "summary": "Raised Baptist; deconstructing since biology made young-earth creationism collapse.",
+    "story": "Ignored his doubts for years, chose a Christian university hoping for answers, didn't get them. Hasn't told anyone the full story.",
+    "wants": "Honest science-and-faith answers; to know if belief and evolution can coexist.",
+    "objections": "Young-earth claims presented as fact.",
+    "funnelReaction": "Onboarding: goes straight to the chat with an evolution question; the answer decides everything. Paywall: no. Push: no.",
+    "adHook": "Science and faith: honest answers, no dodging.",
+    "usEvidence": "likely",
+    "sources": [
+      {
+        "postId": "1rin4qb",
+        "url": "https://www.reddit.com/r/Deconstruction/comments/1rin4qb/",
+        "subreddit": "r/Deconstruction",
+        "date": "2026-03-02",
+        "quote": "the evidence for evolution confused me"
+      }
+    ]
+  },
+  {
+    "id": 56,
+    "name": "Alyssa",
+    "age": 25,
+    "gender": "Woman",
+    "location": "North Carolina",
+    "occupation": "Barista",
+    "household": "Lives with a roommate",
+    "faith": "Lapsed / deconstructing",
+    "problem": "Doubt",
+    "summary": "Raised in Christian schools on \"Jesus or hell\"; a painful year broke her belief in a good God.",
+    "story": "Grew up hearing that being gay was a sin and that sacrifice was the price of faith. After a year of suffering she refuses to believe in an all-powerful God who allows it.",
+    "wants": "Nothing religious right now; possibly honest writing about suffering.",
+    "objections": "Hell-based messaging, anti-LGBTQ content anywhere in the app.",
+    "funnelReaction": "Onboarding: leaves at the first fear-based line. Paywall: no. Push: no.",
+    "adHook": "Why does God allow suffering? An honest answer, not a slogan.",
+    "usEvidence": "likely",
+    "sources": [
+      {
+        "postId": "1rwsm9w",
+        "url": "https://www.reddit.com/r/Deconstruction/comments/1rwsm9w/",
+        "subreddit": "r/Deconstruction",
+        "date": "2026-03-18",
+        "quote": "I refuse to believe in a God that allows so much suffering"
+      }
+    ]
+  },
+  {
+    "id": 57,
+    "name": "Linda",
+    "age": 58,
+    "gender": "Woman",
+    "location": "Florida",
+    "occupation": "Retired office manager",
+    "household": "Married",
+    "faith": "Lapsed / deconstructing",
+    "problem": "Doubt",
+    "summary": "Angry at God after decades of devotion that left her alone in pain.",
+    "story": "A hymn from her childhood started playing in her head and triggered rage. She gave years of prayer and devotion and feels she got nothing back.",
+    "wants": "To be heard; a place to lament; content that admits anger at God is biblical.",
+    "objections": "\"Cheer up\" verses, hymn ads, anything that tells her to give it all to Jesus.",
+    "funnelReaction": "Onboarding: closes it if it opens with worship music. Paywall: no. Push: annoyed.",
+    "adHook": "Lament is in the Bible too. Say what you really feel.",
+    "usEvidence": "likely",
+    "sources": [
+      {
+        "postId": "1sjfi6u",
+        "url": "https://www.reddit.com/r/Deconstruction/comments/1sjfi6u/",
+        "subreddit": "r/Deconstruction",
+        "date": "2026-04-12",
+        "quote": "I gave everything in my prayers and devotions for years"
+      }
+    ]
+  },
+  {
+    "id": 58,
+    "name": "Teresa",
+    "age": 55,
+    "gender": "Woman",
+    "location": "Massachusetts",
+    "occupation": "Office administrator",
+    "household": "Married, three children, one has died",
+    "faith": "Lapsed / deconstructing",
+    "problem": "Grief",
+    "summary": "A Catholic mother who stopped praying after her son died.",
+    "story": "Prayed the Our Father through every crisis, including her son's last days. Now refuses to talk to God; letting go of belief lets her let go of the rage.",
+    "wants": "Grief support without religion; respect for her anger.",
+    "objections": "People promising to pray for her; verses; anything suggesting his death had a purpose.",
+    "funnelReaction": "Onboarding: leaves at the first verse. Paywall: no. Push: no.",
+    "adHook": "Grieving and angry at God? You're allowed to be.",
+    "usEvidence": "likely",
+    "sources": [
+      {
+        "postId": "1vzvne1",
+        "url": "https://www.reddit.com/r/GriefSupport/comments/1vzvne1/",
+        "subreddit": "r/GriefSupport",
+        "date": "2026-08-27",
+        "quote": "If there is a god, I don't want to talk to him."
+      }
+    ]
+  },
+  {
+    "id": 59,
+    "name": "Vanessa",
+    "age": 29,
+    "gender": "Woman",
+    "location": "Arizona",
+    "occupation": "Dental hygienist",
+    "household": "Single, close mixed-heritage family",
+    "faith": "Lapsed / deconstructing",
+    "problem": "Doubt",
+    "summary": "Left the faith in 2020; her mother co-leads a mostly Latino church and fears immigration raids.",
+    "story": "Sees contradictions between her family's church and how its members vote. Loves her family; doesn't want religion back.",
+    "wants": "Nothing right now; would notice if an app tied faith to a party.",
+    "objections": "Political or nationalist content; patriotic Jesus imagery.",
+    "funnelReaction": "Onboarding: leaves. Paywall: no. Push: no. She might recommend it to her mom if it is clearly non-political.",
+    "adHook": "For her mom: \"Prayers for families who are afraid right now.\"",
+    "usEvidence": "confirmed",
+    "sources": [
+      {
+        "postId": "1qqyril",
+        "url": "https://www.reddit.com/r/Deconstruction/comments/1qqyril/",
+        "subreddit": "r/Deconstruction",
+        "date": "2026-01-30",
+        "quote": "I left the faith in 2020"
+      }
+    ]
+  },
+  {
+    "id": 60,
+    "name": "Mike",
+    "age": 34,
+    "gender": "Man",
+    "location": "Washington",
+    "occupation": "Software developer",
+    "household": "Married",
+    "faith": "Lapsed / deconstructing",
+    "problem": "Doubt",
+    "summary": "Left the faith and is disgusted by Christians cheering state violence.",
+    "story": "Cut most Christian contacts; keeps a few friends who fight back from inside the church. Sees faith apps as part of a political machine.",
+    "wants": "Nothing; would read a privacy policy to see what an AI faith app does with confessions.",
+    "objections": "Any political alignment; data collection on prayer content.",
+    "funnelReaction": "Onboarding: leaves; posts a critical comment if the app asks for contacts. Paywall: no. Push: no.",
+    "adHook": "Not reachable through ads; reachable only through trust: \"Your prayers are never sold or used for ads.\"",
+    "usEvidence": "confirmed",
+    "sources": [
+      {
+        "postId": "1q7n8y6",
+        "url": "https://www.reddit.com/r/Deconstruction/comments/1q7n8y6/",
+        "subreddit": "r/Deconstruction",
+        "date": "2026-01-08",
+        "quote": "I left the faith a few years ago"
+      }
+    ]
+  },
+  {
+    "id": 61,
+    "name": "Selam",
+    "age": 19,
+    "gender": "Woman",
+    "location": "Maryland",
+    "occupation": "College freshman",
+    "household": "Lives with her family",
+    "faith": "Lapsed / deconstructing",
+    "problem": "Doubt",
+    "summary": "Raised in a small Orthodox church community and deconstructing in secret.",
+    "story": "Started reading the Bible on her own and was shaken by contradictions. Desperate not to disappoint her mother, who taught her simply to believe.",
+    "wants": "A private place to ask questions; Orthodox perspectives, not just Protestant ones.",
+    "objections": "Answers that assume a Protestant background; anything visible to her mom (notifications, shared accounts).",
+    "funnelReaction": "Onboarding: privacy is the first thing she checks. Paywall: no money. Push: off, so nobody sees the screen.",
+    "adHook": "Questions you can't ask at home. Private and judgment-free.",
+    "usEvidence": "likely",
+    "sources": [
+      {
+        "postId": "1s5t6lu",
+        "url": "https://www.reddit.com/r/Deconstruction/comments/1s5t6lu/",
+        "subreddit": "r/Deconstruction",
+        "date": "2026-03-28",
+        "quote": "how sick and anxious for so long this has made me"
+      }
+    ]
+  },
+  {
+    "id": 62,
+    "name": "Mark",
+    "age": 50,
+    "gender": "Man",
+    "location": "Michigan",
+    "occupation": "Engineer, former church elder",
+    "household": "Married, three kids",
+    "faith": "Lapsed / deconstructing",
+    "problem": "Doubt",
+    "summary": "A 30-year Reformed churchgoer whose deconstruction began with the doctrine of hell.",
+    "story": "Led youth group and preached at his pastor's invitation. A study of hell changed his view, then everything else; his community won't engage with his arguments.",
+    "wants": "Scholarly, multi-view answers; an AI that will actually engage instead of reciting a confession.",
+    "objections": "One-tradition answers presented as the only view.",
+    "funnelReaction": "Onboarding: skips to the chat to ask about annihilationism. Paywall: pays if the answer is serious. Push: no.",
+    "adHook": "What does the Bible really say about hell? Three views, explained fairly.",
+    "usEvidence": "likely",
+    "sources": [
+      {
+        "postId": "1s1kts3",
+        "url": "https://www.reddit.com/r/Deconstruction/comments/1s1kts3/",
+        "subreddit": "r/Deconstruction",
+        "date": "2026-03-23",
+        "quote": "I attended my church for nearly 30 years"
+      }
+    ]
+  },
+  {
+    "id": 63,
+    "name": "Jen",
+    "age": 34,
+    "gender": "Woman",
+    "location": "Oklahoma",
+    "occupation": "Tattoo artist",
+    "household": "Single, moved back to her hometown",
+    "faith": "Lapsed / deconstructing",
+    "problem": "Grief",
+    "summary": "Raised Pentecostal, now \"basically pagan\", trying to connect with her very religious dad after her mom died.",
+    "story": "Her dad talks only about scripture and Bible studies. Over Christmas she made peace with Mary and Jesus, but not the church.",
+    "wants": "Ways to connect with her dad; gentle Jesus stories; nothing about hell.",
+    "objections": "Hell talk; being told her path is wrong.",
+    "funnelReaction": "Onboarding: curious, picks \"family\" and \"grief\". Paywall: no. Push: occasional, if gentle.",
+    "adHook": "Love Jesus but not sure about church? Start there.",
+    "usEvidence": "likely",
+    "sources": [
+      {
+        "postId": "1q49zhj",
+        "url": "https://www.reddit.com/r/Deconstruction/comments/1q49zhj/",
+        "subreddit": "r/Deconstruction",
+        "date": "2026-01-05",
+        "quote": "over Christmas I made peace with Mary and Jesus. Not the church"
+      }
+    ]
+  },
+  {
+    "id": 64,
+    "name": "Sam",
+    "age": 35,
+    "gender": "Man",
+    "location": "Tennessee",
+    "occupation": "History teacher",
+    "household": "Single",
+    "faith": "Lapsed / deconstructing",
+    "problem": "Doubt",
+    "summary": "Left fundamentalism as soon as he could, and is now curiously re-reading historic Christianity.",
+    "story": "Studied every religion after leaving, then realized he had never studied Christianity itself. Finds older traditions very different from what he grew up with.",
+    "wants": "Church history, early Christian writers, liturgy; no fundamentalist framing.",
+    "objections": "Rapture and fire-and-brimstone content.",
+    "funnelReaction": "Onboarding: picks \"learning\" and \"history\". Paywall: maybe, for deep content. Push: weekly.",
+    "adHook": "The Christianity you were never taught: 2,000 years of history.",
+    "usEvidence": "confirmed",
+    "sources": [
+      {
+        "postId": "1wpyzzf",
+        "url": "https://www.reddit.com/r/Deconstruction/comments/1wpyzzf/",
+        "subreddit": "r/Deconstruction",
+        "date": "2026-09-25",
+        "quote": "left the church the minute I was able as an adult"
+      }
+    ]
+  },
+  {
+    "id": 65,
+    "name": "Olivia",
+    "age": 22,
+    "gender": "Woman",
+    "location": "Colorado",
+    "occupation": "Philosophy undergraduate",
+    "household": "Lives with roommates",
+    "faith": "Lapsed / deconstructing",
+    "problem": "Doubt",
+    "summary": "Rejected Christianity after reasoning through heaven, hell and free will.",
+    "story": "Wrote out her arguments point by point and invites anyone to answer them.",
+    "wants": "Rigorous argument; to see if an AI can answer her without fear tactics.",
+    "objections": "Fear-based answers; refusing to engage.",
+    "funnelReaction": "Onboarding: skips it and starts debating. Paywall: no. Push: no.",
+    "adHook": "Think Christianity can't answer your hardest objection? Try it.",
+    "usEvidence": "likely",
+    "sources": [
+      {
+        "postId": "1spedsw",
+        "url": "https://www.reddit.com/r/Deconstruction/comments/1spedsw/",
+        "subreddit": "r/Deconstruction",
+        "date": "2026-04-19",
+        "quote": "A choice made under threat of eternal torture is not a genuine choice, it is coercion."
+      }
+    ]
+  },
+  {
+    "id": 66,
+    "name": "Chloe",
+    "age": 23,
+    "gender": "Woman",
+    "location": "Ohio",
+    "occupation": "Customer-service rep",
+    "household": "Lives with her boyfriend",
+    "faith": "Spiritual seeker",
+    "problem": "Faith",
+    "summary": "A former atheist who just bought her first Bible and is overjoyed.",
+    "story": "Spent a year studying different religions and kept being drawn to Christianity. Asked strangers for tips on where to start.",
+    "wants": "Where to start, beginner reading plans, encouragement, no pressure to pick a church yet.",
+    "objections": "Information overload; denominational fights.",
+    "funnelReaction": "Onboarding: loves being asked about herself. Paywall: starts the trial; converts if the beginner plan is good. Push: happy to get one daily.",
+    "adHook": "Just got your first Bible? Here's exactly where to start.",
+    "usEvidence": "likely",
+    "sources": [
+      {
+        "postId": "1rh0psf",
+        "url": "https://www.reddit.com/r/Christianity/comments/1rh0psf/",
+        "subreddit": "r/Christianity",
+        "date": "2026-02-28",
+        "quote": "I was christened at birth, but I was atheist for most of my life"
+      }
+    ]
+  },
+  {
+    "id": 67,
+    "name": "Derek",
+    "age": 30,
+    "gender": "Man",
+    "location": "Kansas",
+    "occupation": "Grocery stocker",
+    "household": "Single",
+    "faith": "Spiritual seeker",
+    "problem": "Faith",
+    "summary": "Curious about Jesus, asked for a sign, and believes he got one.",
+    "story": "Has been curious for months with no idea where to start; prayed for a sign and saw something in a store aisle that stunned him.",
+    "wants": "Simple next steps: what to read, how to pray, whether to go to church.",
+    "objections": "Being mocked; complex theology; long reads.",
+    "funnelReaction": "Onboarding: answers everything, excited. Paywall: maybe monthly. Push: yes, daily.",
+    "adHook": "Felt a nudge from God? Here's your next step.",
+    "usEvidence": "likely",
+    "sources": [
+      {
+        "postId": "1vxk3ob",
+        "url": "https://www.reddit.com/r/Christianity/comments/1vxk3ob/",
+        "subreddit": "r/Christianity",
+        "date": "2026-08-25",
+        "quote": "Jesus if you are real, please give me a sign within the next 24 hours."
+      }
+    ]
+  },
+  {
+    "id": 68,
+    "name": "Ryan",
+    "age": 28,
+    "gender": "Man",
+    "location": "Nevada",
+    "occupation": "Auto mechanic",
+    "household": "Single, out of a long relationship",
+    "faith": "Spiritual seeker",
+    "problem": "Faith",
+    "summary": "A lifelong atheist who needs evidence, but had an experience he can't explain.",
+    "story": "Explored another religion with a former partner, rejected it over its history, then asked God for a sign. Something happened.",
+    "wants": "Evidence-based answers; the historical Jesus; reasons, not feelings.",
+    "objections": "Blind-faith demands; emotional pressure.",
+    "funnelReaction": "Onboarding: picks \"exploring\" and \"evidence\". Paywall: after testing the chat. Push: occasional.",
+    "adHook": "Need evidence before faith? Start with the historical Jesus.",
+    "usEvidence": "likely",
+    "sources": [
+      {
+        "postId": "1x6tfpv",
+        "url": "https://www.reddit.com/r/TrueChristian/comments/1x6tfpv/",
+        "subreddit": "r/TrueChristian",
+        "date": "2026-10-15",
+        "quote": "I’m a person who can’t just put blind faith into anything"
+      }
+    ]
+  },
+  {
+    "id": 69,
+    "name": "Zoe",
+    "age": 29,
+    "gender": "Woman",
+    "location": "Oregon",
+    "occupation": "Yoga studio front-desk manager",
+    "household": "Lives with her partner",
+    "faith": "Spiritual seeker",
+    "problem": "Anxiety",
+    "summary": "Spiritual, not religious, reframing her fear of death.",
+    "story": "Health anxiety, palpitations, and a deep fear of death. Sitting with the feeling and calling it \"being alive\" helps.",
+    "wants": "Calming practices; open, non-dogmatic spirituality.",
+    "objections": "Dogma, hell, \"only one way\" language.",
+    "funnelReaction": "Onboarding: picks \"peace\" and \"anxiety\"; leaves if every screen is a Bible verse. Paywall: compares the price with Calm and Headspace. Push: gentle, once a day.",
+    "adHook": "Peace for an anxious heart, in two minutes.",
+    "usEvidence": "likely",
+    "sources": [
+      {
+        "postId": "1qb5c3c",
+        "url": "https://www.reddit.com/r/Anxietyhelp/comments/1qb5c3c/",
+        "subreddit": "r/Anxietyhelp",
+        "date": "2026-01-12",
+        "quote": "At the root of my anxiety is the fear of death."
+      }
+    ]
+  },
+  {
+    "id": 70,
+    "name": "Jason",
+    "age": 36,
+    "gender": "Man",
+    "location": "California",
+    "occupation": "UX designer",
+    "household": "Married",
+    "faith": "Spiritual seeker",
+    "problem": "Anxiety",
+    "summary": "A meditation devotee who beat health anxiety by learning to observe his thoughts.",
+    "story": "Tried every meditation app; what worked was learning to watch thoughts instead of reacting. Writes long guides for others.",
+    "wants": "Contemplative Christian prayer; good UX (he will judge it).",
+    "objections": "Being told meditation is dangerous; clunky design.",
+    "funnelReaction": "Onboarding: picks \"meditation\"; critiques the flow as a designer. Paywall: compares it to his meditation app; pays if the experience is as good. Push: one a day.",
+    "adHook": "Christian meditation: be still and know.",
+    "usEvidence": "likely",
+    "sources": [
+      {
+        "postId": "1tyfjry",
+        "url": "https://www.reddit.com/r/Anxietyhelp/comments/1tyfjry/",
+        "subreddit": "r/Anxietyhelp",
+        "date": "2026-06-06",
+        "quote": "The real goal is to become a master observer."
+      },
+      {
+        "postId": "1tmo4nw",
+        "url": "https://www.reddit.com/r/Anxietyhelp/comments/1tmo4nw/",
+        "subreddit": "r/Anxietyhelp",
+        "date": "2026-05-24",
+        "quote": "Meditation is not about stopping your thoughts."
+      }
+    ]
+  },
+  {
+    "id": 71,
+    "name": "Ben",
+    "age": 31,
+    "gender": "Man",
+    "location": "Massachusetts",
+    "occupation": "Data analyst",
+    "household": "Single",
+    "faith": "Spiritual seeker",
+    "problem": "Anxiety",
+    "summary": "A self-described \"recovering thinkaholic\" who used mindfulness and therapy to beat social anxiety.",
+    "story": "Worked with a trauma therapist, reads neuroscience books, spends more time outside.",
+    "wants": "Science-aware content; Christian contemplative practices framed with evidence.",
+    "objections": "Anti-therapy messaging.",
+    "funnelReaction": "Onboarding: open, picks \"overthinking\". Paywall: maybe, if it's more than verses. Push: rarely.",
+    "adHook": "Quiet the overthinking. A 5-minute stillness practice.",
+    "usEvidence": "likely",
+    "sources": [
+      {
+        "postId": "1y8id3q",
+        "url": "https://www.reddit.com/r/Anxietyhelp/comments/1y8id3q/",
+        "subreddit": "r/Anxietyhelp",
+        "date": "2026-11-29",
+        "quote": "I'm a recovering thinkaholic."
+      }
+    ]
+  },
+  {
+    "id": 72,
+    "name": "Maya",
+    "age": 27,
+    "gender": "Woman",
+    "location": "Colorado",
+    "occupation": "Massage therapist",
+    "household": "Single",
+    "faith": "Spiritual seeker",
+    "problem": "Anxiety",
+    "summary": "Shares simple body-calming techniques; spiritual but unattached.",
+    "story": "Learned to regulate panic by repeating one phrase slowly.",
+    "wants": "Breath prayers; short, repeatable phrases.",
+    "objections": "Preaching; long text.",
+    "funnelReaction": "Onboarding: picks \"calm\". Paywall: maybe. Push: gentle reminder to breathe.",
+    "adHook": "A one-line prayer for a racing mind.",
+    "usEvidence": "likely",
+    "sources": [
+      {
+        "postId": "1tub6ns",
+        "url": "https://www.reddit.com/r/Anxietyhelp/comments/1tub6ns/",
+        "subreddit": "r/Anxietyhelp",
+        "date": "2026-06-02",
+        "quote": "That’s your only job right now."
+      }
+    ]
+  },
+  {
+    "id": 73,
+    "name": "Kelsey",
+    "age": 27,
+    "gender": "Woman",
+    "location": "Minnesota",
+    "occupation": "Nanny",
+    "household": "Single",
+    "faith": "Spiritual seeker",
+    "problem": "Loneliness",
+    "summary": "Lonely when her friends all lean on their partners, and embarrassed by it.",
+    "story": "Has a small friend group but no one of her own; feels jealous and ashamed of the jealousy.",
+    "wants": "Company on hard evenings; prayers for singles that don't treat singleness as a problem to fix.",
+    "objections": "Dating ads; \"God is preparing your husband\" content.",
+    "funnelReaction": "Onboarding: picks \"loneliness\". Paywall: maybe monthly. Push: yes, in the evening.",
+    "adHook": "Single and lonely tonight? You're seen.",
+    "usEvidence": "likely",
+    "sources": [
+      {
+        "postId": "1ptn775",
+        "url": "https://www.reddit.com/r/loneliness/comments/1ptn775/",
+        "subreddit": "r/loneliness",
+        "date": "2025-12-23",
+        "quote": "When my friends are struggling they have their partners to talk to"
+      }
+    ]
+  },
+  {
+    "id": 74,
+    "name": "Owen",
+    "age": 29,
+    "gender": "Man",
+    "location": "Pennsylvania",
+    "occupation": "IT help-desk technician",
+    "household": "Lives alone",
+    "faith": "Spiritual seeker",
+    "problem": "Loneliness",
+    "summary": "Autistic and longing for daily closeness that never seems to come.",
+    "story": "Can meet people, but rarely gets from \"we've talked\" to \"we know each other\".",
+    "wants": "Clear, literal content; a predictable routine.",
+    "objections": "Vague emotional language; cluttered screens; surprise pop-ups.",
+    "funnelReaction": "Onboarding: likes clear, numbered steps. Paywall: needs exact terms (price, renewal date) or he won't start. Push: same time every day.",
+    "adHook": "A daily routine, at the same time, with words of hope.",
+    "usEvidence": "likely",
+    "sources": [
+      {
+        "postId": "1v64n04",
+        "url": "https://www.reddit.com/r/loneliness/comments/1v64n04/",
+        "subreddit": "r/loneliness",
+        "date": "2026-07-25",
+        "quote": "making close friendships has always been incredibly hard"
+      }
+    ]
+  },
+  {
+    "id": 75,
+    "name": "Jada",
+    "age": 24,
+    "gender": "Woman",
+    "location": "Georgia",
+    "occupation": "Retail store manager",
+    "household": "Lives alone, only child of a single mom",
+    "faith": "Spiritual seeker",
+    "problem": "Loneliness",
+    "summary": "Learning to enjoy solitude three months after a breakup.",
+    "story": "Fills her own cup with things she enjoys instead of waiting to be cared for.",
+    "wants": "Self-reflection, gratitude, growth content.",
+    "objections": "Being told she needs a partner.",
+    "funnelReaction": "Onboarding: picks \"growth\". Paywall: maybe. Push: occasional.",
+    "adHook": "Grow in the quiet season.",
+    "usEvidence": "likely",
+    "sources": [
+      {
+        "postId": "1x1ynec",
+        "url": "https://www.reddit.com/r/loneliness/comments/1x1ynec/",
+        "subreddit": "r/loneliness",
+        "date": "2026-10-09",
+        "quote": "Solitude is only really sad when you aren’t happy with the person within."
+      }
+    ]
+  },
+  {
+    "id": 76,
+    "name": "Ruth",
+    "age": 45,
+    "gender": "Woman",
+    "location": "Connecticut",
+    "occupation": "Nonprofit grant writer",
+    "household": "Married",
+    "faith": "Spiritual seeker",
+    "problem": "Grief",
+    "summary": "Grieving a beloved father after years of dementia; grateful and spiritually open.",
+    "story": "Her family surrounded him with love and music at the end. She wants to keep telling people who he was.",
+    "wants": "A place to remember him; poetry and broad spirituality alongside Scripture.",
+    "objections": "Narrow religious framing; pressure.",
+    "funnelReaction": "Onboarding: picks \"loss of a parent\". Paywall: maybe. Push: no.",
+    "adHook": "Remember them with gratitude: a 7-day grief journal.",
+    "usEvidence": "likely",
+    "sources": [
+      {
+        "postId": "1w3ts3l",
+        "url": "https://www.reddit.com/r/GriefSupport/comments/1w3ts3l/",
+        "subreddit": "r/GriefSupport",
+        "date": "2026-08-31",
+        "quote": "I got blessed in this lifetime with a marvelous, marvelous father."
+      }
+    ]
+  },
+  {
+    "id": 77,
+    "name": "Madison",
+    "age": 20,
+    "gender": "Woman",
+    "location": "Ohio",
+    "occupation": "Community college student",
+    "household": "Lives with her parents",
+    "faith": "Spiritual seeker",
+    "problem": "Grief",
+    "summary": "Grieving her boyfriend and wondering if love can reach the dead.",
+    "story": "Thought if she cried enough something would have to give. The world kept going, and that broke her.",
+    "wants": "Something to hold on to at night; hope that love continues.",
+    "objections": "Long reading; tidy answers.",
+    "funnelReaction": "Onboarding: picks \"grief\". Paywall: no money. Push: maybe at night.",
+    "adHook": "Can love reach them now? Words for the night.",
+    "usEvidence": "likely",
+    "sources": [
+      {
+        "postId": "1wzimlm",
+        "url": "https://www.reddit.com/r/GriefSupport/comments/1wzimlm/",
+        "subreddit": "r/GriefSupport",
+        "date": "2026-10-07",
+        "quote": "like the universe would finally be like okay, that's enough."
+      }
+    ]
+  },
+  {
+    "id": 78,
+    "name": "Jess",
+    "age": 31,
+    "gender": "Woman",
+    "location": "Colorado",
+    "occupation": "Line cook",
+    "household": "Lives alone",
+    "faith": "Spiritual seeker",
+    "problem": "Grief",
+    "summary": "Lost her best friend and roommate to a drunk driver a year ago.",
+    "story": "Breaks down almost daily; the anniversary and holidays are the worst.",
+    "wants": "Ongoing grief support for friends, not only family.",
+    "objections": "Platitudes.",
+    "funnelReaction": "Onboarding: picks \"grief\". Paywall: maybe. Push: only on days she chooses.",
+    "adHook": "For friends who grieve like family.",
+    "usEvidence": "confirmed",
+    "sources": [
+      {
+        "postId": "1yark8m",
+        "url": "https://www.reddit.com/r/GriefSupport/comments/1yark8m/",
+        "subreddit": "r/GriefSupport",
+        "date": "2026-12-02",
+        "quote": "I thought I had my whole life with her."
+      }
+    ]
+  },
+  {
+    "id": 79,
+    "name": "Diego",
+    "age": 29,
+    "gender": "Man",
+    "location": "Texas",
+    "occupation": "Retail logistics coordinator",
+    "household": "Single",
+    "faith": "Spiritual seeker",
+    "problem": "Grief",
+    "summary": "His best friend and coworker died last week.",
+    "story": "They saw each other almost every day for ten years. He keeps reminding himself it hurts because he loved him.",
+    "wants": "Words for grief; permission to keep talking about his friend.",
+    "objections": "Judgment; religious framing that skips over who his friend was.",
+    "funnelReaction": "Onboarding: picks \"grief\". Paywall: maybe. Push: yes.",
+    "adHook": "It hurts this much because you loved this much.",
+    "usEvidence": "confirmed",
+    "sources": [
+      {
+        "postId": "1yacf4s",
+        "url": "https://www.reddit.com/r/GriefSupport/comments/1yacf4s/",
+        "subreddit": "r/GriefSupport",
+        "date": "2026-12-01",
+        "quote": "it hurts this much because I loved him this much"
+      }
+    ]
+  },
+  {
+    "id": 80,
+    "name": "Rob",
+    "age": 46,
+    "gender": "Man",
+    "location": "Wisconsin",
+    "occupation": "Warehouse supervisor",
+    "household": "Widowed, two kids",
+    "faith": "Spiritual seeker",
+    "problem": "Grief",
+    "summary": "Lost his wife to cancer after 19 years together.",
+    "story": "Writes tributes to her; worries about how his kids will grow up without her.",
+    "wants": "Help for the kids, words for himself.",
+    "objections": "Saccharine tone.",
+    "funnelReaction": "Onboarding: picks \"loss of a spouse\". Paywall: maybe. Push: weekly.",
+    "adHook": "Grief is love persevering.",
+    "usEvidence": "likely",
+    "sources": [
+      {
+        "postId": "1tcf9bm",
+        "url": "https://www.reddit.com/r/GriefSupport/comments/1tcf9bm/",
+        "subreddit": "r/GriefSupport",
+        "date": "2026-05-13",
+        "quote": "What is grief, if not love persevering."
+      }
+    ]
+  },
+  {
+    "id": 81,
+    "name": "Gary",
+    "age": 60,
+    "gender": "Man",
+    "location": "Arizona",
+    "occupation": "Truck driver",
+    "household": "Twice divorced, lives with his dog",
+    "faith": "Spiritual seeker",
+    "problem": "Loneliness",
+    "summary": "Has felt lonely his whole life and built walls around his heart.",
+    "story": "Years of counseling never helped. His dog keeps him going. Long hours on the road.",
+    "wants": "Something simple and honest; audio he can play while driving.",
+    "objections": "Therapy-speak; reading on the road.",
+    "funnelReaction": "Onboarding: confused by many steps. Paywall: no. Push: maybe one in the evening.",
+    "adHook": "Lonely your whole life? Listen on the road tonight.",
+    "usEvidence": "likely",
+    "sources": [
+      {
+        "postId": "1v1s9qk",
+        "url": "https://www.reddit.com/r/loneliness/comments/1v1s9qk/",
+        "subreddit": "r/loneliness",
+        "date": "2026-07-20",
+        "quote": "I can not remember a time in my life that I haven't been lonely."
+      }
+    ]
+  },
+  {
+    "id": 82,
+    "name": "Tammy",
+    "age": 38,
+    "gender": "Woman",
+    "location": "Kentucky",
+    "occupation": "Home health aide",
+    "household": "Married",
+    "faith": "Spiritual seeker",
+    "problem": "Grief",
+    "summary": "Ten years after losing her toddler, the holidays still flatten her.",
+    "story": "More at home on Facebook than Reddit; still haunted by guilt.",
+    "wants": "Holiday grief help; no judgment.",
+    "objections": "Judgment about how it happened.",
+    "funnelReaction": "Onboarding: picks \"grief\". Paywall: maybe. Push: yes in December.",
+    "adHook": "Holidays without them.",
+    "usEvidence": "confirmed",
+    "sources": [
+      {
+        "postId": "1y3x8gk",
+        "url": "https://www.reddit.com/r/GriefSupport/comments/1y3x8gk/",
+        "subreddit": "r/GriefSupport",
+        "date": "2026-11-23",
+        "quote": "I've been struggling the past month with the holiday seasons"
+      }
+    ]
+  },
+  {
+    "id": 83,
+    "name": "Brooke",
+    "age": 23,
+    "gender": "Woman",
+    "location": "Illinois",
+    "occupation": "Waitress",
+    "household": "Lives with roommates",
+    "faith": "Spiritual seeker",
+    "problem": "Grief",
+    "summary": "Her boyfriend is dead and every holiday is a reminder.",
+    "story": "Writes about grief rawly; \"died\" happened once, \"dead\" is every day.",
+    "wants": "Somewhere to feel without being fixed.",
+    "objections": "Fake positivity.",
+    "funnelReaction": "Onboarding: picks \"grief\". Paywall: no. Push: no.",
+    "adHook": "Not \"died\". Dead. Every day.",
+    "usEvidence": "confirmed",
+    "sources": [
+      {
+        "postId": "1y4q8so",
+        "url": "https://www.reddit.com/r/GriefSupport/comments/1y4q8so/",
+        "subreddit": "r/GriefSupport",
+        "date": "2026-11-24",
+        "quote": "dead is what i wake up to."
+      }
+    ]
+  },
+  {
+    "id": 84,
+    "name": "Natalie",
+    "age": 34,
+    "gender": "Woman",
+    "location": "North Carolina",
+    "occupation": "Project manager",
+    "household": "Single",
+    "faith": "Spiritual seeker",
+    "problem": "Loneliness",
+    "summary": "Can't figure out where adults make real friends.",
+    "story": "Everyone has their own life and plans never happen.",
+    "wants": "Community, maybe church small groups.",
+    "objections": "Pushiness.",
+    "funnelReaction": "Onboarding: picks \"community\". Paywall: maybe. Push: yes.",
+    "adHook": "Looking for real friends? Find community.",
+    "usEvidence": "likely",
+    "sources": [
+      {
+        "postId": "1x9vuzw",
+        "url": "https://www.reddit.com/r/loneliness/comments/1x9vuzw/",
+        "subreddit": "r/loneliness",
+        "date": "2026-10-19",
+        "quote": "where do adults even go to find genuine friendships anymore?"
+      }
+    ]
+  },
+  {
+    "id": 85,
+    "name": "Dennis",
+    "age": 67,
+    "gender": "Man",
+    "location": "Florida",
+    "occupation": "Retired sales rep",
+    "household": "Widowed",
+    "faith": "Spiritual seeker",
+    "problem": "Loneliness",
+    "summary": "Plays pickleball for the people more than the sport.",
+    "story": "Notices how many retirees are lonely; texts asking him to play make his day.",
+    "wants": "Social ideas, simple daily content, large text.",
+    "objections": "Tech hurdles, tiny buttons.",
+    "funnelReaction": "Onboarding: struggles with long flows. Paywall: wary of subscriptions. Push: yes, mornings.",
+    "adHook": "Connection is a gift. Start the day with one.",
+    "usEvidence": "likely",
+    "sources": [
+      {
+        "postId": "1sl77lx",
+        "url": "https://www.reddit.com/r/loneliness/comments/1sl77lx/",
+        "subreddit": "r/loneliness",
+        "date": "2026-04-14",
+        "quote": "The real reason pickleball has taken off is loneliness."
+      }
+    ]
+  },
+  {
+    "id": 86,
+    "name": "Jacob",
+    "age": 21,
+    "gender": "Man",
+    "location": "Iowa",
+    "occupation": "Undergraduate",
+    "household": "Lives in a dorm",
+    "faith": "Skeptic",
+    "problem": "Doubt",
+    "summary": "Lost his faith in an anthropology class; now agnostic and evangelical about evolution.",
+    "story": "Explains radiometric dating to anyone who will listen and wishes more Christians would watch the lectures.",
+    "wants": "Nothing religious; would test the AI on science out of curiosity.",
+    "objections": "Anti-science content; young-earth answers.",
+    "funnelReaction": "Onboarding: skips to the chat and asks about the age of the earth. Paywall: no. Push: no.",
+    "adHook": "Can faith and evolution coexist? Ask the hard version.",
+    "usEvidence": "likely",
+    "sources": [
+      {
+        "postId": "1uuws0r",
+        "url": "https://www.reddit.com/r/Deconstruction/comments/1uuws0r/",
+        "subreddit": "r/Deconstruction",
+        "date": "2026-07-13",
+        "quote": "I took an anthropology class last semester and it absolutely destroyed my faith."
+      }
+    ]
+  },
+  {
+    "id": 87,
+    "name": "Wade",
+    "age": 48,
+    "gender": "Man",
+    "location": "Georgia",
+    "occupation": "Photographer",
+    "household": "Lives on rural land",
+    "faith": "Skeptic",
+    "problem": "Doubt",
+    "summary": "Photographs Bibles decaying in the woods as a years-long art project.",
+    "story": "Openly hostile to religion; his art is a statement against it.",
+    "wants": "Nothing.",
+    "objections": "Everything about a Bible app.",
+    "funnelReaction": "Onboarding: no. Paywall: no. Push: no. Useful as the persona to exclude from ad targeting.",
+    "adHook": "Not reachable; exclude from targeting.",
+    "usEvidence": "likely",
+    "sources": [
+      {
+        "postId": "1vfmmjo",
+        "url": "https://www.reddit.com/r/Deconstruction/comments/1vfmmjo/",
+        "subreddit": "r/Deconstruction",
+        "date": "2026-08-04",
+        "quote": "This Bible is somewhere around year 2 out in the forest"
+      }
+    ]
+  },
+  {
+    "id": 88,
+    "name": "Connor",
+    "age": 26,
+    "gender": "Man",
+    "location": "Texas",
+    "occupation": "Electrician",
+    "household": "Lives with his parents",
+    "faith": "Skeptic",
+    "problem": "Doubt",
+    "summary": "Going to church with his parents and unimpressed by miracle stories.",
+    "story": "Heard a famous apologist's talk and found the \"proof\" was anecdotes. On the fence, wants evidence.",
+    "wants": "Evidence, honesty, admitting what isn't known.",
+    "objections": "Miracle anecdotes presented as proof.",
+    "funnelReaction": "Onboarding: tests the chat with \"prove it\". Paywall: no. Push: no.",
+    "adHook": "Questions, not sermons. Ask what your church can't answer.",
+    "usEvidence": "likely",
+    "sources": [
+      {
+        "postId": "1tgxf6e",
+        "url": "https://www.reddit.com/r/Deconstruction/comments/1tgxf6e/",
+        "subreddit": "r/Deconstruction",
+        "date": "2026-05-18",
+        "quote": "Really on the fence about Christianity."
+      }
+    ]
+  },
+  {
+    "id": 89,
+    "name": "Leah",
+    "age": 24,
+    "gender": "Woman",
+    "location": "Washington",
+    "occupation": "Social media coordinator",
+    "household": "Lives alone",
+    "faith": "Skeptic",
+    "problem": "Anxiety",
+    "summary": "Used AI to talk through her anxiety, got hooked, and now warns others.",
+    "story": "Felt AI validation became a digital addiction that made her anxiety worse.",
+    "wants": "Fewer apps, not more; human connection.",
+    "objections": "AI chat itself; endless engagement loops.",
+    "funnelReaction": "Onboarding: sees \"AI chat\" and leaves. Paywall: no. Push: deletes on the first one.",
+    "adHook": "Not reachable with an AI pitch; maybe with \"talk to real people in your church\".",
+    "usEvidence": "likely",
+    "sources": [
+      {
+        "postId": "1xwpa0d",
+        "url": "https://www.reddit.com/r/Anxietyhelp/comments/1xwpa0d/",
+        "subreddit": "r/Anxietyhelp",
+        "date": "2026-11-15",
+        "quote": "I used AI to talk through my emotions and anxiety in general"
+      }
+    ]
+  },
+  {
+    "id": 90,
+    "name": "Erin",
+    "age": 32,
+    "gender": "Woman",
+    "location": "Colorado",
+    "occupation": "Physical therapist",
+    "household": "Married",
+    "faith": "Skeptic",
+    "problem": "Anxiety",
+    "summary": "Collects practical anxiety hacks; not religious.",
+    "story": "Tried breathing, meditation, journaling, therapy and exercise; built her own toolbox.",
+    "wants": "Practical tools that work in the moment.",
+    "objections": "Religious framing; long reading.",
+    "funnelReaction": "Onboarding: leaves once she sees it's a Bible app. Paywall: no. Push: no.",
+    "adHook": "Not likely to tap a faith ad; maybe \"a 60-second calm-down\".",
+    "usEvidence": "likely",
+    "sources": [
+      {
+        "postId": "1pzgo8z",
+        "url": "https://www.reddit.com/r/Anxietyhelp/comments/1pzgo8z/",
+        "subreddit": "r/Anxietyhelp",
+        "date": "2025-12-30",
+        "quote": "I have tried a ton of different traditional methods to relieve anxiety"
+      }
+    ]
+  },
+  {
+    "id": 91,
+    "name": "Crystal",
+    "age": 35,
+    "gender": "Woman",
+    "location": "Alabama",
+    "occupation": "Daycare worker",
+    "household": "Married, kids",
+    "faith": "Skeptic",
+    "problem": "Anxiety",
+    "summary": "Eased her anxiety with a supplement; wary of medication.",
+    "story": "Lifestyle and diet changes over psychiatric drugs.",
+    "wants": "Natural solutions; practical advice.",
+    "objections": "Preaching; anything that makes her feel judged for not praying more.",
+    "funnelReaction": "Onboarding: leaves. Paywall: no. Push: no.",
+    "adHook": "Natural ways to calm anxiety, and a prayer if you want one.",
+    "usEvidence": "confirmed",
+    "sources": [
+      {
+        "postId": "1qmpcax",
+        "url": "https://www.reddit.com/r/Anxietyhelp/comments/1qmpcax/",
+        "subreddit": "r/Anxietyhelp",
+        "date": "2026-01-25",
+        "quote": "I am reluctant to take psych meds because I have a very sensitive system"
+      }
+    ]
+  },
+  {
+    "id": 92,
+    "name": "Taylor",
+    "age": 23,
+    "gender": "Woman",
+    "location": "New York",
+    "occupation": "Graduate student",
+    "household": "Lives with roommates",
+    "faith": "Skeptic",
+    "problem": "Anxiety",
+    "summary": "Lifelong anxiety; only medication has worked, and now her psychiatrist wants to taper it.",
+    "story": "Finally functioning on medication; fighting to keep it.",
+    "wants": "Medical help and advocacy.",
+    "objections": "Anything implying faith replaces medicine.",
+    "funnelReaction": "Onboarding: leaves. Paywall: no. Push: no.",
+    "adHook": "Faith and medication aren't enemies. Comfort for the hard weeks.",
+    "usEvidence": "likely",
+    "sources": [
+      {
+        "postId": "1wmbruk",
+        "url": "https://www.reddit.com/r/Anxietyhelp/comments/1wmbruk/",
+        "subreddit": "r/Anxietyhelp",
+        "date": "2026-09-21",
+        "quote": "Xanax worked wonders"
+      }
+    ]
+  },
+  {
+    "id": 93,
+    "name": "Morgan",
+    "age": 27,
+    "gender": "Woman",
+    "location": "Nevada",
+    "occupation": "Call-center agent",
+    "household": "Lives alone",
+    "faith": "Skeptic",
+    "problem": "Loneliness",
+    "summary": "Defends lonely people who use AI for company against online shaming.",
+    "story": "Lives paycheck to paycheck; tired of being told her coping is a moral failing.",
+    "wants": "Non-judgmental company; an AI that doesn't lecture.",
+    "objections": "Judgment; preaching; paywalls.",
+    "funnelReaction": "Onboarding: curious about the chat, not the Bible. Paywall: no money. Push: maybe in the evening.",
+    "adHook": "Someone to talk to tonight. No judgment.",
+    "usEvidence": "likely",
+    "sources": [
+      {
+        "postId": "1q0w3im",
+        "url": "https://www.reddit.com/r/loneliness/comments/1q0w3im/",
+        "subreddit": "r/loneliness",
+        "date": "2026-01-01",
+        "quote": "the average person living paycheck to paycheck doesn't have the privilege"
+      }
+    ]
+  },
+  {
+    "id": 94,
+    "name": "Austin",
+    "age": 25,
+    "gender": "Man",
+    "location": "Ohio",
+    "occupation": "Logistics clerk",
+    "household": "Lives alone",
+    "faith": "Skeptic",
+    "problem": "Loneliness",
+    "summary": "A young man who feels society has written him off.",
+    "story": "Pessimistic about dating, money and the future.",
+    "wants": "Respect; not being lectured.",
+    "objections": "Being told to \"man up\" or that God will send him a wife.",
+    "funnelReaction": "Onboarding: leaves. Paywall: no. Push: no.",
+    "adHook": "You're not written off. Talk to Someone who won't lecture you.",
+    "usEvidence": "likely",
+    "sources": [
+      {
+        "postId": "1qz99tj",
+        "url": "https://www.reddit.com/r/loneliness/comments/1qz99tj/",
+        "subreddit": "r/loneliness",
+        "date": "2026-02-08",
+        "quote": "the future for young, average men looks grim"
+      }
+    ]
+  },
+  {
+    "id": 95,
+    "name": "Cole",
+    "age": 33,
+    "gender": "Man",
+    "location": "Oregon",
+    "occupation": "Freelance photographer",
+    "household": "Lives alone",
+    "faith": "Skeptic",
+    "problem": "Loneliness",
+    "summary": "Does everything alone and hates being told to be his own best friend.",
+    "story": "Hikes, takes photos, goes out alone; none of it fills the gap.",
+    "wants": "Real people.",
+    "objections": "Empty advice; \"God is all you need\".",
+    "funnelReaction": "Onboarding: no. Paywall: no. Push: no.",
+    "adHook": "Tired of doing everything alone? Find a group near you.",
+    "usEvidence": "likely",
+    "sources": [
+      {
+        "postId": "1vzc0sl",
+        "url": "https://www.reddit.com/r/loneliness/comments/1vzc0sl/",
+        "subreddit": "r/loneliness",
+        "date": "2026-08-26",
+        "quote": "I do EVERYTHING alone"
+      }
+    ]
+  },
+  {
+    "id": 96,
+    "name": "Brandon",
+    "age": 32,
+    "gender": "Man",
+    "location": "Virginia",
+    "occupation": "IT contractor",
+    "household": "Married nine years, two daughters",
+    "faith": "Skeptic",
+    "problem": "Marriage",
+    "summary": "Suspects his wife is cheating with an old college friend.",
+    "story": "She spends late nights at the friend's house and texts him first about her day.",
+    "wants": "Practical, direct advice.",
+    "objections": "Religious advice, \"pray for your wife\".",
+    "funnelReaction": "Onboarding: leaves. Paywall: no. Push: no.",
+    "adHook": "Suspect your spouse is cheating? Clear-headed steps before you confront.",
+    "usEvidence": "confirmed",
+    "sources": [
+      {
+        "postId": "1ye843p",
+        "url": "https://www.reddit.com/r/marriageadvice/comments/1ye843p/",
+        "subreddit": "r/marriageadvice",
+        "date": "2026-12-06",
+        "quote": "she will text him first before sharing with me"
+      }
+    ]
+  },
+  {
+    "id": 97,
+    "name": "Gina",
+    "age": 30,
+    "gender": "Woman",
+    "location": "New Jersey",
+    "occupation": "Insurance claims processor",
+    "household": "Lives in a townhome",
+    "faith": "Skeptic",
+    "problem": "Anxiety",
+    "summary": "In a health-anxiety spiral over a small mistake.",
+    "story": "Read online about rare diseases after a minor slip-up and can't think straight for days.",
+    "wants": "Reassurance and facts.",
+    "objections": "Fear-based content.",
+    "funnelReaction": "Onboarding: maybe, if it promises calm. Paywall: no. Push: no.",
+    "adHook": "Health anxiety spiral at 2 am? Slow your breathing first.",
+    "usEvidence": "confirmed",
+    "sources": [
+      {
+        "postId": "1qsk0xg",
+        "url": "https://www.reddit.com/r/Anxietyhelp/comments/1qsk0xg/",
+        "subreddit": "r/Anxietyhelp",
+        "date": "2026-02-01",
+        "quote": "I haven’t been able to have a clear thought in days because I think i’m about to die."
+      }
+    ]
+  },
+  {
+    "id": 98,
+    "name": "Riley",
+    "age": 25,
+    "gender": "Woman",
+    "location": "Michigan",
+    "occupation": "Warehouse associate",
+    "household": "Lives with her girlfriend",
+    "faith": "Skeptic",
+    "problem": "Anxiety",
+    "summary": "Anxious about immigration enforcement disrupting a concert trip.",
+    "story": "Scared by the news; doesn't want to cancel a rare night out.",
+    "wants": "Calm; practical reassurance.",
+    "objections": "Political content; anything anti-LGBTQ.",
+    "funnelReaction": "Onboarding: no. Paywall: no. Push: no.",
+    "adHook": "Scared of what's in the news? A minute of calm before you decide.",
+    "usEvidence": "confirmed",
+    "sources": [
+      {
+        "postId": "1qmjsru",
+        "url": "https://www.reddit.com/r/Anxietyhelp/comments/1qmjsru/",
+        "subreddit": "r/Anxietyhelp",
+        "date": "2026-01-25",
+        "quote": "I'm so scared something bad will happen."
+      }
+    ]
+  },
+  {
+    "id": 99,
+    "name": "Scott",
+    "age": 33,
+    "gender": "Man",
+    "location": "Illinois",
+    "occupation": "Sales manager",
+    "household": "Single",
+    "faith": "Skeptic",
+    "problem": "Anxiety",
+    "summary": "Spent years \"optimizing\" his life while drinking every night to switch off his anxiety.",
+    "story": "Gym, books, apps and promotions on the outside; nightly drinking on the inside. Quitting helped most.",
+    "wants": "Practical, honest tools.",
+    "objections": "Preaching; self-improvement hype.",
+    "funnelReaction": "Onboarding: no. Paywall: no. Push: no.",
+    "adHook": "Done numbing it? A different way to end the day.",
+    "usEvidence": "confirmed",
+    "sources": [
+      {
+        "postId": "1ve5kfa",
+        "url": "https://www.reddit.com/r/Anxietyhelp/comments/1ve5kfa/",
+        "subreddit": "r/Anxietyhelp",
+        "date": "2026-08-03",
+        "quote": "I was drinking heavily every single night just to turn my brain off"
+      }
+    ]
+  },
+  {
+    "id": 100,
+    "name": "Neil",
+    "age": 29,
+    "gender": "Man",
+    "location": "Missouri",
+    "occupation": "Accountant",
+    "household": "Lives alone",
+    "faith": "Skeptic",
+    "problem": "Loneliness",
+    "summary": "Has no friends at all and can't find a way back.",
+    "story": "Tried meetups, Discord servers and friend apps; everyone already has their people.",
+    "wants": "Real connection.",
+    "objections": "Platitudes.",
+    "funnelReaction": "Onboarding: no. Paywall: no. Push: no.",
+    "adHook": "Nobody would notice if you disappeared? Someone already does.",
+    "usEvidence": "likely",
+    "sources": [
+      {
+        "postId": "1t1h4e5",
+        "url": "https://www.reddit.com/r/loneliness/comments/1t1h4e5/",
+        "subreddit": "r/loneliness",
+        "date": "2026-05-02",
+        "quote": "If something happened to me tomorrow nobody would notice for a while."
+      }
+    ]
+  }
+]

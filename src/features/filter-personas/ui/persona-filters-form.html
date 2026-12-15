@@ -24,5 +24,12 @@
       @for (b of bands; track b) { <option [value]="b" [selected]="filters.ageBand() === b">{{ b }}</option> }
     </select>
   </label>
+  <label>
+    <span>US</span>
+    <select id="us" [value]="filters.us()" (change)="filters.us.set(val($event))">
+      <option value="">All</option>
+      @for (u of usOptions; track u.value) { <option [value]="u.value" [selected]="filters.us() === u.value">{{ u.label }}</option> }
+    </select>
+  </label>
   <button type="button" class="ghost" (click)="filters.reset()">Clear</button>
 </form>
