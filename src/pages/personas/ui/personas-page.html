@@ -32,7 +32,7 @@
         @for (p of rows(); track p.id) {
           <tr tabindex="0" (click)="show(p.id)" (keydown.enter)="show(p.id)">
             <td class="num">{{ p.id }}</td>
-            <td><b>{{ p.name }}</b><small [class.nm]="!p.occupation">{{ p.occupation ?? none }}</small></td>
+            <td><b>{{ p.name }}</b></td>
             <td class="num" [class.nm]="p.age === null">{{ p.age ?? none }}</td>
             <td [class.nm]="!p.location">{{ p.location ?? none }}</td>
             <td><app-faith-chip [faith]="p.faith" /></td>
