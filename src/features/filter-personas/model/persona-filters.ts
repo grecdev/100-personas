@@ -66,7 +66,8 @@ export class PersonaFilters {
 }
 
 function searchText(p: Persona) {
-  return [p.name, p.location, p.occupation, p.summary, p.story, p.problem, p.faith,
+  return [p.name, p.location ?? '', p.occupation ?? '', p.summary, p.story, p.problem, p.faith,
+    ...(p.fromPost ?? []),
     ...p.sources.map((s) => s.subreddit + ' ' + s.quote)]
     .join(' ')
     .toLowerCase();

@@ -1,5 +1,5 @@
 import { Component, computed, inject, signal } from '@angular/core';
-import { FaithChip, PersonaStore, US_EVIDENCE_LABEL } from '@/entities/persona';
+import { FaithChip, NOT_MENTIONED, PersonaStore, US_EVIDENCE_LABEL } from '@/entities/persona';
 import { PersonaFilters, PersonaFiltersForm } from '@/features/filter-personas';
 
 /** Only the number columns can be sorted. */
@@ -16,6 +16,7 @@ export class PersonasPage {
   protected readonly store = inject(PersonaStore);
   protected readonly filters = inject(PersonaFilters);
   protected readonly usLabel = US_EVIDENCE_LABEL;
+  protected readonly none = NOT_MENTIONED;
 
   /** The column the user sorted by, or null for the original order (by id). */
   protected readonly sortKey = signal<SortKey | null>(null);
@@ -30,7 +31,10 @@ export class PersonasPage {
     return this.store.personas()
       .filter(matches)
       .sort((a, b) => {
-        return (a[key] - b[key]) * dir;
+        const x = a[key], y = b[key];
+        // Personas whose age isn't mentioned stay at the end in both directions.
+        if (x === null || y === null) return x === y ? a.id - b.id : x === null ? 1 : -1;
+        return (x - y) * dir;
       });
   });
 

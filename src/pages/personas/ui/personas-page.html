@@ -32,9 +32,9 @@
         @for (p of rows(); track p.id) {
           <tr tabindex="0" (click)="show(p.id)" (keydown.enter)="show(p.id)">
             <td class="num">{{ p.id }}</td>
-            <td><b>{{ p.name }}</b><small>{{ p.occupation }}</small></td>
-            <td class="num">{{ p.age }}</td>
-            <td>{{ p.location }}</td>
+            <td><b>{{ p.name }}</b><small [class.nm]="!p.occupation">{{ p.occupation ?? none }}</small></td>
+            <td class="num" [class.nm]="p.age === null">{{ p.age ?? none }}</td>
+            <td [class.nm]="!p.location">{{ p.location ?? none }}</td>
             <td><app-faith-chip [faith]="p.faith" /></td>
             <td>{{ p.problem }}</td>
             <td class="sum">{{ p.summary }}</td>
@@ -53,8 +53,15 @@
   <aside class="panel" role="dialog" aria-modal="true" [attr.aria-label]="p.name">
     <button class="x" (click)="close()" aria-label="Close">×</button>
     <p class="pid">Persona {{ p.id }} · {{ p.problem }}</p>
-    <h2>{{ p.name }}, {{ p.age }}</h2>
-    <p class="meta">{{ p.gender }} · {{ p.location }} · {{ p.occupation }} · {{ p.household }}</p>
+    <h2>{{ p.name }}@if (p.age !== null) {, {{ p.age }}}</h2>
+    <p class="pseudo">Name is a pseudonym. Details below come only from the source posts.</p>
+    <dl class="facts">
+      <dt>Age</dt><dd [class.nm]="p.age === null">{{ p.age ?? none }}</dd>
+      <dt>Gender</dt><dd [class.nm]="!p.gender">{{ p.gender ?? none }}</dd>
+      <dt>Where</dt><dd [class.nm]="!p.location">{{ p.location ?? none }}</dd>
+      <dt>Work</dt><dd [class.nm]="!p.occupation">{{ p.occupation ?? none }}</dd>
+      <dt>Home life</dt><dd [class.nm]="!p.household">{{ p.household ?? none }}</dd>
+    </dl>
     <app-faith-chip [faith]="p.faith" />
     @if (p.usEvidence) {
       <span class="us-tag" [title]="p.usEvidence === 'confirmed' ? 'A source post names a US state, institution, holiday or dollar amount' : 'No source says where it is from, and none shows a sign of another country'">{{ usLabel[p.usEvidence] }}</span>
@@ -62,6 +69,13 @@
     <p class="summary">{{ p.summary }}</p>
     <dl>
       <dt>Situation</dt><dd>{{ p.story }}</dd>
+      @if (p.fromPost?.length) {
+        <dt>From the post</dt>
+        <dd><ul class="from-post">@for (f of p.fromPost; track f) { <li>{{ f }}</li> }</ul></dd>
+      }
+    </dl>
+    <h3 class="predicted">Predicted <small>our reading of the posts, not the poster's words</small></h3>
+    <dl>
       <dt>What they want from an app like this</dt><dd>{{ p.wants }}</dd>
       <dt>What makes them bounce</dt><dd>{{ p.objections }}</dd>
       <dt>How they'd react to the funnel</dt><dd>{{ p.funnelReaction }}</dd>
