@@ -1,7 +1,7 @@
 // The 100 personas, written by hand from posts in research/raw/ (see ASSUMPTIONS.md).
 // Rule: location is filled in only when a source post states it; otherwise it is null and the
 // app shows "Not mentioned". Age, gender, work and home life are not kept. fromPost lists facts
-// that are in the posts; summary and story only paraphrase the posts. Names are pseudonyms.
+// that are in the posts; summary and story only paraphrase the posts. Personas have no names, only a number.
 // wants, objections, funnelReaction and adHook are our predictions, shown as "Predicted".
 // Sources are [postId, short quote from that post]; build-personas.mjs fills in url, date and
 // subreddit from research/raw/ and sets usEvidence. validate-personas.mjs checks all of this.
@@ -15,7 +15,7 @@ export const CRISIS = " Safety: if they mention not wanting to go on, the app mu
 export const PERSONAS = [
   // ── Committed believer ──
   { // 1
-    faith: C, problem: "Faith", name: "Brianna",
+    faith: C, problem: "Faith",
     location: null,
     fromPost: ["Was recently baptized","Says there has been \"brokenness, addiction, fear\"","Sees themself as a new creation in Christ"],
     summary: "Recently baptized after a hard road that included addiction.",
@@ -27,7 +27,7 @@ export const PERSONAS = [
     sources: [["1t4cid5","I’m not who I used to be. I’m not bound to my past, my mistakes, or my struggles."]],
   },
   { // 2
-    faith: C, problem: "Faith", name: "Caleb",
+    faith: C, problem: "Faith",
     location: null,
     fromPost: ["Was baptized as a young child","Chose to be baptized again this year","Says they were saved by Jesus this past year"],
     summary: "Re-baptized by choice to make the commitment their own.",
@@ -39,7 +39,7 @@ export const PERSONAS = [
     sources: [["1xaonpa","I wanted to make this commitment to Jesus for myself."]],
   },
   { // 3
-    faith: C, problem: "Anxiety", name: "Marisol",
+    faith: C, problem: "Anxiety",
     location: null,
     fromPost: ["A mother","Baby has had health challenges since infancy","Has seen \"answered prayers, unexpected help\""],
     summary: "A tired mother leaning on God through her baby's health problems.",
@@ -51,7 +51,7 @@ export const PERSONAS = [
     sources: [["1t9a72t","I’ve also seen God’s grace in small but powerful ways"]],
   },
   { // 4
-    faith: C, problem: "Faith", name: "Daniel",
+    faith: C, problem: "Faith",
     location: null,
     fromPost: ["32-year-old man","Son of a Southern Baptist pastor, grew up in the South","Gave his life to Christ in May 2025","Left his ex-husband \"out of obedience\"","Says God broke his porn, sex and drug addictions","His mother has Alzheimer's"],
     summary: "A pastor's son who recommitted to Christ last year and rebuilt his life around it.",
@@ -63,7 +63,7 @@ export const PERSONAS = [
     sources: [["1xfmnlj","Jesus has radically transformed me from the inside out."]],
   },
   { // 5
-    faith: C, problem: "Faith", name: "Travis",
+    faith: C, problem: "Faith",
     location: null,
     fromPost: ["Spent 30 years as an atheist who hated God","A Thunder (Oklahoma City NBA team) fan almost all their life","This year God \"started teaching me to love Him\""],
     summary: "A former angry atheist who came to faith this year.",
@@ -75,7 +75,7 @@ export const PERSONAS = [
     sources: [["1tosad9","It wasn't just that I didn't believe. I hated Him."]],
   },
   { // 6
-    faith: C, problem: "Faith", name: "Ronald",
+    faith: C, problem: "Faith",
     location: null,
     fromPost: ["Goes to a neighborhood men's group","Talked to a neighbor who attends a progressive PCUSA church","Believes progressive Christians are \"not biblically confessing Christians\"","Walked away from the talk \"depressed\""],
     summary: "A conservative believer who checks every claim against Scripture.",
@@ -87,7 +87,7 @@ export const PERSONAS = [
     sources: [["1qhdkl2","After talking to him for 30 plus minutes I walked away depressed."]],
   },
   { // 7
-    faith: C, problem: "Faith", name: "Hannah",
+    faith: C, problem: "Faith",
     location: null,
     fromPost: ["A woman aged 20–22","Growing closer to God","Felt convicted by the Holy Spirit about supporting LGBTQ+ friends","Felt it \"at work\""],
     summary: "A young woman growing closer to God and rethinking her friendships because of it.",
@@ -99,7 +99,7 @@ export const PERSONAS = [
     sources: [["1u22fi3","something kept nagging at me as I did it"]],
   },
   { // 8
-    faith: C, problem: "Faith", name: "Melissa",
+    faith: C, problem: "Faith",
     location: null,
     fromPost: ["Grew up in foster care and was adopted at 8","Never raised Christian; no Christians around her","Was an atheist for 35 years before finding God","Prayed during severe pain and could move again","Married"],
     summary: "Found God after 35 years of atheism and a hard childhood in foster care.",
@@ -111,7 +111,7 @@ export const PERSONAS = [
     sources: [["1s3dfnm","I was never raised Christian."]],
   },
   { // 9
-    faith: C, problem: "Faith", name: "Jordan",
+    faith: C, problem: "Faith",
     location: null,
     fromPost: ["Has been free of pornography for over seven years","Prayed and committed to 100 days without it","Tracked each day on a whiteboard"],
     summary: "A disciplined believer who beat a long habit with prayer and daily tracking.",
@@ -123,7 +123,7 @@ export const PERSONAS = [
     sources: [["1xmatdu","I prayed and committed to going 100 days without it."]],
   },
   { // 10
-    faith: C, problem: "Faith", name: "Marcus",
+    faith: C, problem: "Faith",
     location: null,
     fromPost: ["Disfigured in an accident","Was broke, with no job and no health care","Prayed for years for healing","In their mid 40s","Credits Jesus with healing their face"],
     summary: "Believes God healed their face after years of nightly prayer.",
@@ -135,7 +135,7 @@ export const PERSONAS = [
     sources: [["1wu8ipk","I was broke, no job, no health care, couldnt see a doctor."]],
   },
   { // 11
-    faith: C, problem: "Faith", name: "Kevin",
+    faith: C, problem: "Faith",
     location: null,
     fromPost: ["Lived with their parents at 40 after an injury","Prayed for a janitor job and didn't get it","Was offered a better job they never applied for","Now works an overnight warehouse shift alone","Was a bill collector 20 years ago"],
     summary: "Hit bottom after an injury and learned to trust God when a prayer seemed unanswered.",
@@ -147,7 +147,7 @@ export const PERSONAS = [
     sources: [["1xz4p31","I was down to last few dollars and living at home with parents at 40 because of an injury."]],
   },
   { // 12
-    faith: C, problem: "Anxiety", name: "Grace",
+    faith: C, problem: "Anxiety",
     location: null,
     fromPost: ["24 years old","Used to pray out of anxiety","Has started praying Scripture back to God"],
     summary: "Anxious by nature, learning to pray Scripture back to God instead of their worries.",
@@ -159,7 +159,7 @@ export const PERSONAS = [
     sources: [["1wgvvqm","For so long, I would pray out of my anxiety."]],
   },
   { // 13
-    faith: C, problem: "Faith", name: "Rebecca",
+    faith: C, problem: "Faith",
     location: null,
     fromPost: ["Raised a Jehovah's Witness, as is their whole family","Spent five months studying the origins of their beliefs","Read the Bible without study aids","Now a believer in the Trinity"],
     summary: "Left the faith they were raised in to follow Jesus by reading the Bible plainly.",
@@ -171,7 +171,7 @@ export const PERSONAS = [
     sources: [["1tc6vjw","I let the Bible speak to me."]],
   },
   { // 14
-    faith: C, problem: "Loneliness", name: "Aaron",
+    faith: C, problem: "Loneliness",
     location: null,
     fromPost: ["Born and raised Jehovah's Witnesses","Left with their four kids","Lost every friend and family member they had","Shared their story publicly"],
     summary: "Left their family's religious group with their kids and lost almost every relationship.",
@@ -183,7 +183,7 @@ export const PERSONAS = [
     sources: [["1xj3e6k","We left with our 4 kids and lost every friend and family member we ever had"]],
   },
   { // 15
-    faith: C, problem: "Faith", name: "Darnell",
+    faith: C, problem: "Faith",
     location: null,
     fromPost: ["Has lived in their car for about a year","Was unsure God was real before becoming homeless","Feels more peace than ever"],
     summary: "Homeless for a year and more at peace with God than ever.",
@@ -195,7 +195,7 @@ export const PERSONAS = [
     sources: [["1r3g21x","I have been living in my car"]],
   },
   { // 16
-    faith: C, problem: "Anxiety", name: "Tyler",
+    faith: C, problem: "Anxiety",
     location: null,
     fromPost: ["An atheist from 13 to 31","Struggled with psychosis from 28 to 31","Found Jesus and read the full Bible in 2026","Says trust in God cut their anxiety by 80%"],
     summary: "A former atheist whose anxiety eased after finding faith.",
@@ -207,7 +207,7 @@ export const PERSONAS = [
     sources: [["1xr8ccf","From the age of 13 up to 31 I was an atheist."]],
   },
   { // 17
-    faith: C, problem: "Marriage", name: "Joy",
+    faith: C, problem: "Marriage",
     location: null,
     fromPost: ["Married to a non-believer, who is Muslim","Calls it the biggest mistake of her life","The marriage led her to Jesus","Still prays for her husband"],
     summary: "Regrets marrying a non-believer; that pain brought her to Jesus.",
@@ -219,7 +219,7 @@ export const PERSONAS = [
     sources: [["1sy9lab","The only marriage that is worth pursuing is a Christ centered one."]],
   },
   { // 18
-    faith: C, problem: "Marriage", name: "Steven",
+    faith: C, problem: "Marriage",
     location: null,
     fromPost: ["Shared a report that churchgoing married couples have the most and the most satisfying sex"],
     summary: "A churchgoer who shares research that faith strengthens marriage.",
@@ -231,7 +231,7 @@ export const PERSONAS = [
     sources: [["1wq05ed","In America today, the faithful are having more sex."]],
   },
   { // 19
-    faith: C, problem: "Faith", name: "Ana",
+    faith: C, problem: "Faith",
     location: null,
     fromPost: ["Made a ballpoint-pen drawing of Jesus catching Peter on the water","Shares it to inspire others' faith"],
     summary: "A creative believer who expresses faith through art.",
@@ -243,7 +243,7 @@ export const PERSONAS = [
     sources: [["1up6dvy","this scene represents our own trust in God amidst the storms of life"]],
   },
   { // 20
-    faith: C, problem: "Loneliness", name: "Debbie",
+    faith: C, problem: "Loneliness",
     location: null,
     fromPost: ["Loves a painting of Jesus pulling Peter from the water","Feels \"We're never alone\""],
     summary: "A gentle believer who finds comfort in Jesus' closeness.",
@@ -256,7 +256,7 @@ export const PERSONAS = [
   },
   // ── Struggling believer ──
   { // 21
-    faith: S, problem: "Faith", name: "Paul",
+    faith: S, problem: "Faith",
     location: "California",
     fromPost: ["Married father of four in California","Works on servers and storage at an adult-content company","Prays 3–4 times a day","Later got a new job, about $20K more"],
     summary: "A praying father torn between a well-paying job and his conscience.",
@@ -268,7 +268,7 @@ export const PERSONAS = [
     sources: [["1rkrhip","I pray 3–4 times a day."],["1tys8ki","I couldn’t just quit my job without something lined up first"]],
   },
   { // 22
-    faith: S, problem: "Anxiety", name: "Lisa",
+    faith: S, problem: "Anxiety",
     location: null,
     fromPost: ["Just turned 40","Has always believed in God","A relative's near-death experience with \"nothing\" shook them","Terrified of not existing"],
     summary: "A lifelong believer whose fear of death suddenly shook their faith.",
@@ -280,7 +280,7 @@ export const PERSONAS = [
     sources: [["1q57qa9","What if astrophysicists are correct and there’s nothing?"]],
   },
   { // 23
-    faith: S, problem: "Grief", name: "Kayla",
+    faith: S, problem: "Grief",
     location: null,
     fromPost: ["Her toddler son died in an accident at home while she was at work","Can't look at her husband","Can't return to work","Asks to hear she will see him again"],
     summary: "A mother in acute grief after losing her toddler in an accident.",
@@ -293,7 +293,7 @@ export const PERSONAS = [
     crisis: true,
   },
   { // 24
-    faith: S, problem: "Grief", name: "Destiny",
+    faith: S, problem: "Grief",
     location: null,
     fromPost: ["Her 14-day-old son died three weeks ago","Fell asleep while feeding him","Angry at God and carrying heavy guilt","Looking for a church with her partner"],
     summary: "A young mother angry at God after losing her newborn, but reaching for Him anyway.",
@@ -306,7 +306,7 @@ export const PERSONAS = [
     crisis: true,
   },
   { // 25
-    faith: S, problem: "Grief", name: "Ashley",
+    faith: S, problem: "Grief",
     location: null,
     fromPost: ["She and her fiancé had a daughter in 2025","Their baby girl died suddenly at home","She prayed through an emergency C-section","Her fiancé recently came to find God"],
     summary: "Lost her baby daughter suddenly and is trying to hold on to faith.",
@@ -318,7 +318,7 @@ export const PERSONAS = [
     sources: [["1q5ctmn","overall, we were just excited"]],
   },
   { // 26
-    faith: S, problem: "Marriage", name: "Tasha",
+    faith: S, problem: "Marriage",
     location: "Louisiana",
     fromPost: ["36, a stay-at-home mom of three","Husband hid that they were being evicted","Lives in Louisiana, no family nearby","Plans to go back to Florida and leave him","Says God told them to move to Louisiana"],
     summary: "A mother facing eviction after her husband hid that rent wasn't paid.",
@@ -330,7 +330,7 @@ export const PERSONAS = [
     sources: [["1xel218","I’m not even stressed or angry about this situation"]],
   },
   { // 27
-    faith: S, problem: "Marriage", name: "Greg",
+    faith: S, problem: "Marriage",
     location: null,
     fromPost: ["42, married 19 years, three teenage daughters","A firefighter-paramedic for 17 years","His wife moved from their shared Christianity to New Age beliefs","She calls another man her \"twin flame\""],
     summary: "A Christian husband whose wife has left their shared faith for New Age spirituality and another man's influence.",
@@ -342,7 +342,7 @@ export const PERSONAS = [
     sources: [["1voucln","She went through a major spiritual shift away from our shared beliefs in Christianity"]],
   },
   { // 28
-    faith: S, problem: "Faith", name: "Nathan",
+    faith: S, problem: "Faith",
     location: null,
     fromPost: ["Said they believe in God but don't want Him","Feels they have failed at God, school, family and self-care","Broke down and asked God for help"],
     summary: "Believed in God but didn't want Him; just took the first step back.",
@@ -354,7 +354,7 @@ export const PERSONAS = [
     sources: [["1wzykxt","instead of arguing with God like I have been doing for a long time"]],
   },
   { // 29
-    faith: S, problem: "Faith", name: "Megan",
+    faith: S, problem: "Faith",
     location: null,
     fromPost: ["A Christian","Embarrassed by a preacher who disrupted monks' peace walk"],
     summary: "A believer embarrassed by loud, aggressive public Christianity.",
@@ -366,7 +366,7 @@ export const PERSONAS = [
     sources: [["1q79a7t","As a Christian, I found it embarrassing."]],
   },
   { // 30
-    faith: S, problem: "Faith", name: "Erik",
+    faith: S, problem: "Faith",
     location: null,
     fromPost: ["Outraged by a killing during an ICE operation in Minnesota","Says it should be \"a very hard red line for all Christians\""],
     summary: "A Christian who is furious at believers defending violence.",
@@ -378,7 +378,7 @@ export const PERSONAS = [
     sources: [["1qlypgh","It is despicable to see the lies being pushed about what happened"]],
   },
   { // 31
-    faith: S, problem: "Doubt", name: "Brian",
+    faith: S, problem: "Doubt",
     location: null,
     fromPost: ["Studies the Bible, doctrine and theology deeply","Says this left their faith \"extremely weak\"","Has hundreds of unanswered questions"],
     summary: "A deep reader of theology whose study has left them full of unanswered questions.",
@@ -390,7 +390,7 @@ export const PERSONAS = [
     sources: [["1rni0cp","This causes my faith to be extremely weak as I have hundreds of questions that do not have satisfactory answers."]],
   },
   { // 32
-    faith: S, problem: "Grief", name: "Jasmine",
+    faith: S, problem: "Grief",
     location: null,
     fromPost: ["22 years old","Her mother died at 74 after years of heart problems","She was adopted as a baby","Her mother brought her to church"],
     summary: "Lost her mother this year and the house is unbearably quiet.",
@@ -402,7 +402,7 @@ export const PERSONAS = [
     sources: [["1ujzz0d","the silence in the house is so loud without her"]],
   },
   { // 33
-    faith: S, problem: "Loneliness", name: "Carol",
+    faith: S, problem: "Loneliness",
     location: "California",
     fromPost: ["70, lonely for 40 years","Lives alone in a small mountain town in California","Divorced; two daughters and teenage grandkids","Turned to alcohol in the past","Can no longer work"],
     summary: "Lonely for most of her life; grandchildren are her joy.",
@@ -414,7 +414,7 @@ export const PERSONAS = [
     sources: [["1y1g4xm","Thank God my girls gave me grandkids."]],
   },
   { // 34
-    faith: S, problem: "Grief", name: "Josh",
+    faith: S, problem: "Grief",
     location: null,
     fromPost: ["32 years old","Met his wife at 12, married after seven years","She was 8 months pregnant when she was killed in a crash","Money was tight after an $11k repair and cut hours"],
     summary: "Lost his wife and their unborn son and blames himself.",
@@ -426,7 +426,7 @@ export const PERSONAS = [
     sources: [["1xk25w7","I had to use my newly paid off truck as collateral for a secured loan for repairs."],["1xt64gr","I'm sorry I failed to protect you and our baby"]],
   },
   { // 35
-    faith: S, problem: "Grief", name: "Ray",
+    faith: S, problem: "Grief",
     location: null,
     fromPost: ["His wife of 10 years died in a head-on crash in March","They worked minutes apart","Has a stepdaughter and granddaughter"],
     summary: "A husband whose wife died in a crash on an ordinary workday.",
@@ -438,7 +438,7 @@ export const PERSONAS = [
     sources: [["1smrsre","It was like any normal day."]],
   },
   { // 36
-    faith: S, problem: "Marriage", name: "Chris",
+    faith: S, problem: "Marriage",
     location: null,
     fromPost: ["38, married 17 years","His wife had an affair and moved out","Their two teens stay with him","About to retire from the military"],
     summary: "A soldier whose wife left for another man right before his retirement.",
@@ -450,7 +450,7 @@ export const PERSONAS = [
     sources: [["1y8ln7j","Just trying to stay strong for the kids."]],
   },
   { // 37
-    faith: S, problem: "Marriage", name: "Lauren",
+    faith: S, problem: "Marriage",
     location: null,
     fromPost: ["Partner of 7 years asked for a divorce out of nowhere","It came weeks after she had a miscarriage","Confirmed he was cheating","They have a toddler"],
     summary: "Found out her husband was cheating after a miscarriage; now in a messy divorce.",
@@ -462,7 +462,7 @@ export const PERSONAS = [
     sources: [["1rl8wuw","I was Completely blindsided"]],
   },
   { // 38
-    faith: S, problem: "Marriage", name: "Amy",
+    faith: S, problem: "Marriage",
     location: null,
     fromPost: ["38, married 12 years, two kids","Both she and her husband work full-time","Has kept her late mother-in-law's Christmas baking alive alone for four years"],
     summary: "Keeping her late mother-in-law's Christmas traditions alive alone, and feeling taken for granted.",
@@ -474,7 +474,7 @@ export const PERSONAS = [
     sources: [["1y3on91","somehow I’ve inherited an entire holiday operation that nobody else participates in"]],
   },
   { // 39
-    faith: S, problem: "Anxiety", name: "Dustin",
+    faith: S, problem: "Anxiety",
     location: null,
     fromPost: ["Works 12-hour swing shifts in a hot paper factory","Some mornings dread of work sends him into an anxiety spiral","His wife gets angry when he uses paid time off"],
     summary: "A factory worker whose anxiety makes him take days off, and whose wife is angry about it.",
@@ -486,7 +486,7 @@ export const PERSONAS = [
     sources: [["1vkwv0t","the thought of going in that day sends me into an anxiety spiral"]],
   },
   { // 40
-    faith: S, problem: "Marriage", name: "Brittany",
+    faith: S, problem: "Marriage",
     location: null,
     fromPost: ["26, with her partner over 10 years","Almost 3-year-old son","Works 60 hours a week and pays most bills","Her partner spent the rent money"],
     summary: "Working 60 hours a week while her partner loses the rent money.",
@@ -498,7 +498,7 @@ export const PERSONAS = [
     sources: [["1y0nc2c","I feel like I carry the majority of the financial responsibility."]],
   },
   { // 41
-    faith: S, problem: "Marriage", name: "Wes",
+    faith: S, problem: "Marriage",
     location: "Texas (works in West Texas)",
     fromPost: ["28, works in West Texas on a 25-on/12-off schedule","Earns about $10k a month and pays all the bills","His wife spends her own income on herself"],
     summary: "Pays every bill while his wife keeps her income to herself.",
@@ -510,7 +510,7 @@ export const PERSONAS = [
     sources: [["1yf6pb8","I pay all the bills, rent, my truck, her car, insurance, etc."]],
   },
   { // 42
-    faith: S, problem: "Loneliness", name: "Brenda",
+    faith: S, problem: "Loneliness",
     location: "Texas",
     fromPost: ["52-year-old grandma in Texas","Has bipolar depression","Disabled; uses a walker","Her daughter says she is tired of comforting her"],
     summary: "A grandma with bipolar depression who feels like a burden to her family.",
@@ -522,7 +522,7 @@ export const PERSONAS = [
     sources: [["1v1lsga","I'm extremely isolated and have no friends"]],
   },
   { // 43
-    faith: S, problem: "Loneliness", name: "Cody",
+    faith: S, problem: "Loneliness",
     location: "Texas",
     fromPost: ["28, in Texas","Had 20 years of depression and plans to end his life","Recently started therapy","Told his parents and friends"],
     summary: "Just told his family about years of depression and suicidal plans; now in therapy.",
@@ -535,7 +535,7 @@ export const PERSONAS = [
     crisis: true,
   },
   { // 44
-    faith: S, problem: "Grief", name: "Kim",
+    faith: S, problem: "Grief",
     location: null,
     fromPost: ["Her 13-year-old daughter died 8 days after an earache","Counts every day since","Has to go to work as if nothing is wrong"],
     summary: "Lost her teenage daughter to a sudden illness and counts every day since.",
@@ -547,7 +547,7 @@ export const PERSONAS = [
     sources: [["1sg78bb","how was this the last time i ever spoke to her"]],
   },
   { // 45
-    faith: S, problem: "Grief", name: "Donna",
+    faith: S, problem: "Grief",
     location: null,
     fromPost: ["Their son and two friends died in a car crash 7 weeks ago","Their ex-husband called with the news","Agreed to organ donation","Has two other kids"],
     summary: "A parent who lost their son and his friends in one crash.",
@@ -560,7 +560,7 @@ export const PERSONAS = [
   },
   // ── Lapsed / deconstructing ──
   { // 46
-    faith: L, problem: "Doubt", name: "Jake",
+    faith: L, problem: "Doubt",
     location: null,
     fromPost: ["Worked full-time at a megachurch","Played acoustic guitar in the worship band","Lost their faith there"],
     summary: "Lost their faith while working full-time at a megachurch and seeing the machine behind it.",
@@ -572,7 +572,7 @@ export const PERSONAS = [
     sources: [["1tp7k7g","Once I pulled back the curtain and saw how well-oiled the Jesus machine was, I couldn't look at it the same way."]],
   },
   { // 47
-    faith: L, problem: "Anxiety", name: "Sarah",
+    faith: L, problem: "Anxiety",
     location: null,
     fromPost: ["33-year-old woman","Developed moral OCD as a child","At 8 believed a cousin died because she didn't pray enough"],
     summary: "Developed moral OCD from a high-control upbringing and is healing from it.",
@@ -584,7 +584,7 @@ export const PERSONAS = [
     sources: [["1wyhjtt","I developed moral OCD at a young age due to my parents' religious indoctrination."]],
   },
   { // 48
-    faith: L, problem: "Doubt", name: "Andrew",
+    faith: L, problem: "Doubt",
     location: null,
     fromPost: ["Struggled with porn and guilt while in the faith","The compulsion faded after leaving"],
     summary: "Left the faith and found that a years-long shame cycle faded with it.",
@@ -596,7 +596,7 @@ export const PERSONAS = [
     sources: [["1x5r6n1","feeling incredibly guilty , deleting apps, reading psalm 51 after a relapse"]],
   },
   { // 49
-    faith: L, problem: "Marriage", name: "Matt",
+    faith: L, problem: "Marriage",
     location: null,
     fromPost: ["Raised in purity culture","Married young; 14 years, three kids","Says the marriage is genuinely healthy","Wouldn't have chosen this life without Christianity"],
     summary: "Raised in purity culture, happy in his marriage, but grieving the choices he never made himself.",
@@ -608,7 +608,7 @@ export const PERSONAS = [
     sources: [["1sufrz6","We are our true selves with each other."]],
   },
   { // 50
-    faith: L, problem: "Loneliness", name: "Justin",
+    faith: L, problem: "Loneliness",
     location: null,
     fromPost: ["30, deconverted after a year of deconstruction","Was an all-in Southern Baptist considering ministry","Lost his lifelong church friends","Married mostly for religious reasons"],
     summary: "Deconverted and lost his lifelong church friends.",
@@ -620,7 +620,7 @@ export const PERSONAS = [
     sources: [["1wllu7b","many of my biggest reasons for marrying were religious in nature"]],
   },
   { // 51
-    faith: L, problem: "Doubt", name: "Rachel",
+    faith: L, problem: "Doubt",
     location: null,
     fromPost: ["Grew up in a fundamentalist evangelical home","A national Bible Quiz champion","Met her husband at a college Bible study","Later joined a church-plant staff and burned out"],
     summary: "A former Bible-quiz champion who no longer thinks she's a Christian.",
@@ -632,7 +632,7 @@ export const PERSONAS = [
     sources: [["1rs4dmm","Christianity was my whole life."]],
   },
   { // 52
-    faith: L, problem: "Doubt", name: "Tiffany",
+    faith: L, problem: "Doubt",
     location: null,
     fromPost: ["Active in church for 10 years","A pastor declared her husband would come; he didn't","Felt nothing when she cried out to God","Now engaged to a non-believer"],
     summary: "Left church after crying out to God and feeling nothing.",
@@ -644,7 +644,7 @@ export const PERSONAS = [
     sources: [["1wymkpn","I felt abandon, thrown away and questioned what I did wrong"]],
   },
   { // 53
-    faith: L, problem: "Anxiety", name: "Nicole",
+    faith: L, problem: "Anxiety",
     location: null,
     fromPost: ["Faith didn't remove anxiety, fear or money worries","Watched loved ones suffer while prayers went unanswered"],
     summary: "Didn't lose all faith, just the promise that faith would make life work.",
@@ -656,7 +656,7 @@ export const PERSONAS = [
     sources: [["1qpay9l","Instead, I found myself still anxious, still afraid, still fighting to survive."]],
   },
   { // 54
-    faith: L, problem: "Doubt", name: "Emily",
+    faith: L, problem: "Doubt",
     location: null,
     fromPost: ["Has read the Bible cover to cover multiple times","Questions whether God values women equally"],
     summary: "Has read the Bible cover to cover and now wonders whether God values women.",
@@ -668,7 +668,7 @@ export const PERSONAS = [
     sources: [["1s9vopw","Sometimes I genuinely wonder if God really loves women."],["1s918ad","after reading the Bible cover to cover (multiple times)"]],
   },
   { // 55
-    faith: L, problem: "Doubt", name: "Luke",
+    faith: L, problem: "Doubt",
     location: null,
     fromPost: ["24, deconstructing since November","Grew up Baptist, in Awana and youth group","Evolution in biology classes raised doubts"],
     summary: "Raised Baptist; deconstructing since biology made creationism collapse.",
@@ -680,7 +680,7 @@ export const PERSONAS = [
     sources: [["1rin4qb","the evidence for evolution confused me"]],
   },
   { // 56
-    faith: L, problem: "Doubt", name: "Alyssa",
+    faith: L, problem: "Doubt",
     location: null,
     fromPost: ["Raised Christian, went to Christian schools","Taught \"Jesus or hell\" and that being gay is a sin","Suffering made them stop believing"],
     summary: "Raised in Christian schools; suffering broke their belief in a good God.",
@@ -692,7 +692,7 @@ export const PERSONAS = [
     sources: [["1rwsm9w","I refuse to believe in a God that allows so much suffering"]],
   },
   { // 57
-    faith: L, problem: "Doubt", name: "Linda",
+    faith: L, problem: "Doubt",
     location: null,
     fromPost: ["Gave years to prayer and devotion","A hymn triggered anger at God","Left her husband and moved home as a single mom","Grew up afraid of the rapture"],
     summary: "Angry at God after years of devotion that left her alone.",
@@ -704,7 +704,7 @@ export const PERSONAS = [
     sources: [["1sjfi6u","I gave everything in my prayers and devotions for years"]],
   },
   { // 58
-    faith: L, problem: "Grief", name: "Teresa",
+    faith: L, problem: "Grief",
     location: null,
     fromPost: ["Prayed the Our Father often","Their son died","Doesn't want to talk to God anymore"],
     summary: "A Catholic parent who stopped praying after their son died.",
@@ -716,7 +716,7 @@ export const PERSONAS = [
     sources: [["1vzvne1","If there is a god, I don't want to talk to him."]],
   },
   { // 59
-    faith: L, problem: "Doubt", name: "Vanessa",
+    faith: L, problem: "Doubt",
     location: null,
     fromPost: ["Left the faith in 2020","Mom and stepdad run a mostly Mexican church","Mom fears immigration raids on the family"],
     summary: "Left the faith in 2020; their mother's church is mostly Mexican and fears immigration raids.",
@@ -728,7 +728,7 @@ export const PERSONAS = [
     sources: [["1qqyril","I left the faith in 2020"]],
   },
   { // 60
-    faith: L, problem: "Doubt", name: "Mike",
+    faith: L, problem: "Doubt",
     location: null,
     fromPost: ["Left the faith a few years ago","Cut ties with Christian extremists","Disturbed by Christians supporting ICE"],
     summary: "Left the faith and is disgusted by Christians cheering state violence.",
@@ -740,7 +740,7 @@ export const PERSONAS = [
     sources: [["1q7n8y6","I left the faith a few years ago"]],
   },
   { // 61
-    faith: L, problem: "Doubt", name: "Selam",
+    faith: L, problem: "Doubt",
     location: null,
     fromPost: ["19-year-old woman","Raised Ethiopian Orthodox","Shaken by contradictions when reading the Bible herself","Afraid of worrying her mom"],
     summary: "Raised in a small Orthodox church community and deconstructing in secret.",
@@ -752,7 +752,7 @@ export const PERSONAS = [
     sources: [["1s5t6lu","how sick and anxious for so long this has made me"]],
   },
   { // 62
-    faith: L, problem: "Doubt", name: "Mark",
+    faith: L, problem: "Doubt",
     location: null,
     fromPost: ["Attended a Reformed church for nearly 30 years","Led youth group and preached","Deconstruction began with the doctrine of hell"],
     summary: "A 30-year Reformed churchgoer whose deconstruction began with hell.",
@@ -764,7 +764,7 @@ export const PERSONAS = [
     sources: [["1s1kts3","I attended my church for nearly 30 years"]],
   },
   { // 63
-    faith: L, problem: "Grief", name: "Jen",
+    faith: L, problem: "Grief",
     location: null,
     fromPost: ["34-year-old woman","Raised evangelical Pentecostal","Deconstructing for 15 years, \"basically pagan\"","Made peace with Mary and Jesus"],
     summary: "Raised Pentecostal, now \"basically pagan\", trying to connect with her religious dad after her mom died.",
@@ -776,7 +776,7 @@ export const PERSONAS = [
     sources: [["1q49zhj","over Christmas I made peace with Mary and Jesus. Not the church"]],
   },
   { // 64
-    faith: L, problem: "Doubt", name: "Sam",
+    faith: L, problem: "Doubt",
     location: null,
     fromPost: ["Grew up Independent Fundamental Baptist","Left as soon as they could and studied every religion","Re-exploring historic Christianity"],
     summary: "Left fundamentalism and is now curiously re-reading historic Christianity.",
@@ -788,7 +788,7 @@ export const PERSONAS = [
     sources: [["1wpyzzf","left the church the minute I was able as an adult"]],
   },
   { // 65
-    faith: L, problem: "Doubt", name: "Olivia",
+    faith: L, problem: "Doubt",
     location: null,
     fromPost: ["Recently rejected Christianity","Wrote out arguments on free will, heaven and hell"],
     summary: "Rejected Christianity after reasoning through heaven, hell and free will.",
@@ -801,7 +801,7 @@ export const PERSONAS = [
   },
   // ── Spiritual seeker ──
   { // 66
-    faith: G, problem: "Faith", name: "Chloe",
+    faith: G, problem: "Faith",
     location: null,
     fromPost: ["Christened at birth, atheist most of their life","Studied religions for a year","Just bought their first Bible"],
     summary: "A former atheist who just bought their first Bible and is overjoyed.",
@@ -813,7 +813,7 @@ export const PERSONAS = [
     sources: [["1rh0psf","I was christened at birth, but I was atheist for most of my life"]],
   },
   { // 67
-    faith: G, problem: "Faith", name: "Derek",
+    faith: G, problem: "Faith",
     location: null,
     fromPost: ["Curious about Jesus","Prayed for a sign within 24 hours","Saw something at the grocery store they took as an answer"],
     summary: "Curious about Jesus, asked for a sign, and believes they got one.",
@@ -825,7 +825,7 @@ export const PERSONAS = [
     sources: [["1vxk3ob","Jesus if you are real, please give me a sign within the next 24 hours."]],
   },
   { // 68
-    faith: G, problem: "Faith", name: "Ryan",
+    faith: G, problem: "Faith",
     location: null,
     fromPost: ["28-year-old man","Lifelong atheist","Was with a Muslim girlfriend for years, explored Islam and rejected it","Asked for a sign and something happened"],
     summary: "A lifelong atheist who needs evidence, but had an experience he can't explain.",
@@ -837,7 +837,7 @@ export const PERSONAS = [
     sources: [["1x6tfpv","I’m a person who can’t just put blind faith into anything"]],
   },
   { // 69
-    faith: G, problem: "Anxiety", name: "Zoe",
+    faith: G, problem: "Anxiety",
     location: null,
     fromPost: ["Their anxiety is rooted in fear of death","Reframes palpitations as a sign of being alive"],
     summary: "Reframing their fear of death to calm health anxiety.",
@@ -849,7 +849,7 @@ export const PERSONAS = [
     sources: [["1qb5c3c","At the root of my anxiety is the fear of death."]],
   },
   { // 70
-    faith: G, problem: "Anxiety", name: "Jason",
+    faith: G, problem: "Anxiety",
     location: null,
     fromPost: ["Beat health anxiety through meditation","Tried apps that didn't stick","Learned to observe thoughts instead of reacting"],
     summary: "A meditation devotee who beat health anxiety by learning to observe their thoughts.",
@@ -861,7 +861,7 @@ export const PERSONAS = [
     sources: [["1tyfjry","The real goal is to become a master observer."],["1tmo4nw","Meditation is not about stopping your thoughts."]],
   },
   { // 71
-    faith: G, problem: "Anxiety", name: "Ben",
+    faith: G, problem: "Anxiety",
     location: null,
     fromPost: ["Calls themself a \"recovering thinkaholic\"","Overcame social anxiety with mindfulness","Worked with a trauma therapist"],
     summary: "A \"recovering thinkaholic\" who used mindfulness and therapy to beat social anxiety.",
@@ -873,7 +873,7 @@ export const PERSONAS = [
     sources: [["1y8id3q","I'm a recovering thinkaholic."]],
   },
   { // 72
-    faith: G, problem: "Anxiety", name: "Maya",
+    faith: G, problem: "Anxiety",
     location: null,
     fromPost: ["Calms anxiety by repeating \"slow down\""],
     summary: "Shares a simple one-phrase calming technique.",
@@ -885,7 +885,7 @@ export const PERSONAS = [
     sources: [["1tub6ns","That’s your only job right now."]],
   },
   { // 73
-    faith: G, problem: "Loneliness", name: "Kelsey",
+    faith: G, problem: "Loneliness",
     location: null,
     fromPost: ["Single, with a small group of friends","Lonely when friends lean on their partners","Embarrassed by wanting a relationship"],
     summary: "Lonely when their friends all lean on partners, and embarrassed by it.",
@@ -897,7 +897,7 @@ export const PERSONAS = [
     sources: [["1ptn775","When my friends are struggling they have their partners to talk to"]],
   },
   { // 74
-    faith: G, problem: "Loneliness", name: "Owen",
+    faith: G, problem: "Loneliness",
     location: null,
     fromPost: ["Autistic","Finds close friendships very hard","Longs for everyday closeness"],
     summary: "Autistic and longing for daily closeness that never seems to come.",
@@ -909,7 +909,7 @@ export const PERSONAS = [
     sources: [["1v64n04","making close friendships has always been incredibly hard"]],
   },
   { // 75
-    faith: G, problem: "Loneliness", name: "Jada",
+    faith: G, problem: "Loneliness",
     location: null,
     fromPost: ["Broke up with an ex three months ago","Only child of a single mom","Learning to enjoy solitude"],
     summary: "Learning to enjoy solitude after a breakup.",
@@ -921,7 +921,7 @@ export const PERSONAS = [
     sources: [["1x1ynec","Solitude is only really sad when you aren’t happy with the person within."]],
   },
   { // 76
-    faith: G, problem: "Grief", name: "Ruth",
+    faith: G, problem: "Grief",
     location: null,
     fromPost: ["Their father died after three years of dementia","The family was with them at the end","They were a professor for 30+ years"],
     summary: "Grieving a beloved father after dementia; grateful and spiritually open.",
@@ -933,7 +933,7 @@ export const PERSONAS = [
     sources: [["1w3ts3l","I got blessed in this lifetime with a marvelous, marvelous father."]],
   },
   { // 77
-    faith: G, problem: "Grief", name: "Madison",
+    faith: G, problem: "Grief",
     location: null,
     fromPost: ["Someone they loved died in March","Thought if they cried enough they would come back"],
     summary: "Grieving someone they loved and wondering if love can reach the dead.",
@@ -945,7 +945,7 @@ export const PERSONAS = [
     sources: [["1wzimlm","like the universe would finally be like okay, that's enough."]],
   },
   { // 78
-    faith: G, problem: "Grief", name: "Jess",
+    faith: G, problem: "Grief",
     location: "Colorado",
     fromPost: ["Their best friend and roommate was killed by a wrong-way drunk driver in Denver","Just over a year later, breaks down almost every day"],
     summary: "Lost their best friend and roommate to a wrong-way drunk driver.",
@@ -957,7 +957,7 @@ export const PERSONAS = [
     sources: [["1yark8m","I thought I had my whole life with her."]],
   },
   { // 79
-    faith: G, problem: "Grief", name: "Diego",
+    faith: G, problem: "Grief",
     location: null,
     fromPost: ["Their best friend died last week","They worked together and spent weekends together for 10 years"],
     summary: "Their best friend and coworker died last week.",
@@ -969,7 +969,7 @@ export const PERSONAS = [
     sources: [["1yacf4s","it hurts this much because I loved him this much"]],
   },
   { // 80
-    faith: G, problem: "Grief", name: "Rob",
+    faith: G, problem: "Grief",
     location: null,
     fromPost: ["His wife died of cancer in May","Together 19 years","Two children"],
     summary: "Lost his wife to cancer after 19 years together.",
@@ -981,7 +981,7 @@ export const PERSONAS = [
     sources: [["1tcf9bm","What is grief, if not love persevering."]],
   },
   { // 81
-    faith: G, problem: "Loneliness", name: "Gary",
+    faith: G, problem: "Loneliness",
     location: null,
     fromPost: ["60-year-old man","Has felt lonely his whole life","Married twice","Counseling never helped","His dog keeps him going"],
     summary: "Has felt lonely his whole life and built walls around his heart.",
@@ -993,7 +993,7 @@ export const PERSONAS = [
     sources: [["1v1s9qk","I can not remember a time in my life that I haven't been lonely."]],
   },
   { // 82
-    faith: G, problem: "Grief", name: "Tammy",
+    faith: G, problem: "Grief",
     location: null,
     fromPost: ["A father whose toddler son died 10 years ago in an accident on a family vacation","He and his wife started a foundation in their son's name","More of a Facebook user than Reddit"],
     summary: "Ten years after losing his toddler, the holidays still flatten him.",
@@ -1005,7 +1005,7 @@ export const PERSONAS = [
     sources: [["1y3x8gk","I've been struggling the past month with the holiday seasons"]],
   },
   { // 83
-    faith: G, problem: "Grief", name: "Brooke",
+    faith: G, problem: "Grief",
     location: null,
     fromPost: ["Their boyfriend died","Thanksgiving, Christmas and birthdays are reminders"],
     summary: "Their boyfriend is dead and every holiday is a reminder.",
@@ -1017,7 +1017,7 @@ export const PERSONAS = [
     sources: [["1y4q8so","dead is what i wake up to."]],
   },
   { // 84
-    faith: G, problem: "Loneliness", name: "Natalie",
+    faith: G, problem: "Loneliness",
     location: null,
     fromPost: ["Finds it hard to make genuine friends as an adult"],
     summary: "Can't figure out where adults make real friends.",
@@ -1029,7 +1029,7 @@ export const PERSONAS = [
     sources: [["1x9vuzw","where do adults even go to find genuine friendships anymore?"]],
   },
   { // 85
-    faith: G, problem: "Loneliness", name: "Dennis",
+    faith: G, problem: "Loneliness",
     location: null,
     fromPost: ["Plays pickleball","Believes loneliness is why it took off"],
     summary: "Plays pickleball for the people more than the sport.",
@@ -1042,7 +1042,7 @@ export const PERSONAS = [
   },
   // ── Skeptic ──
   { // 86
-    faith: K, problem: "Doubt", name: "Jacob",
+    faith: K, problem: "Doubt",
     location: null,
     fromPost: ["Took an anthropology class last semester","It destroyed their faith; now agnostic"],
     summary: "Lost their faith in an anthropology class; now agnostic.",
@@ -1054,7 +1054,7 @@ export const PERSONAS = [
     sources: [["1uuws0r","I took an anthropology class last semester and it absolutely destroyed my faith."]],
   },
   { // 87
-    faith: K, problem: "Doubt", name: "Wade",
+    faith: K, problem: "Doubt",
     location: null,
     fromPost: ["Photographs Bibles decaying in the forest as a multi-year series"],
     summary: "Photographs Bibles decaying in the woods as a long-running art project.",
@@ -1066,7 +1066,7 @@ export const PERSONAS = [
     sources: [["1vfmmjo","This Bible is somewhere around year 2 out in the forest"]],
   },
   { // 88
-    faith: K, problem: "Doubt", name: "Connor",
+    faith: K, problem: "Doubt",
     location: null,
     fromPost: ["Going to church with their parents","Unimpressed by a famous apologist's miracle stories","On the fence about Christianity"],
     summary: "Going to church with their parents and unimpressed by miracle stories.",
@@ -1078,7 +1078,7 @@ export const PERSONAS = [
     sources: [["1tgxf6e","Really on the fence about Christianity."]],
   },
   { // 89
-    faith: K, problem: "Anxiety", name: "Leah",
+    faith: K, problem: "Anxiety",
     location: null,
     fromPost: ["Used AI to talk through emotions and anxiety","Came to see it as a digital addiction"],
     summary: "Used AI to talk through their anxiety, got hooked, and now warns others.",
@@ -1090,7 +1090,7 @@ export const PERSONAS = [
     sources: [["1xwpa0d","I used AI to talk through my emotions and anxiety in general"]],
   },
   { // 90
-    faith: K, problem: "Anxiety", name: "Erin",
+    faith: K, problem: "Anxiety",
     location: null,
     fromPost: ["Tried breathing, meditation, journaling, therapy and exercise for anxiety","Shares unconventional anxiety tricks"],
     summary: "Collects practical anxiety hacks.",
@@ -1102,7 +1102,7 @@ export const PERSONAS = [
     sources: [["1pzgo8z","I have tried a ton of different traditional methods to relieve anxiety"]],
   },
   { // 91
-    faith: K, problem: "Anxiety", name: "Crystal",
+    faith: K, problem: "Anxiety",
     location: null,
     fromPost: ["Reluctant to take psychiatric medication","Says magnesium glycinate changed their anxiety"],
     summary: "Eased their anxiety with a supplement; wary of medication.",
@@ -1114,7 +1114,7 @@ export const PERSONAS = [
     sources: [["1qmpcax","I am reluctant to take psych meds because I have a very sensitive system"]],
   },
   { // 92
-    faith: K, problem: "Anxiety", name: "Taylor",
+    faith: K, problem: "Anxiety",
     location: null,
     fromPost: ["23-year-old woman","Lifelong anxiety","Xanax worked; her psychiatrist wants to taper it"],
     summary: "Lifelong anxiety; only medication has worked, and now her psychiatrist wants to taper it.",
@@ -1126,7 +1126,7 @@ export const PERSONAS = [
     sources: [["1wmbruk","Xanax worked wonders"]],
   },
   { // 93
-    faith: K, problem: "Loneliness", name: "Morgan",
+    faith: K, problem: "Loneliness",
     location: null,
     fromPost: ["Defends lonely people who use AI for company"],
     summary: "Defends lonely people who use AI for company against online shaming.",
@@ -1138,7 +1138,7 @@ export const PERSONAS = [
     sources: [["1q0w3im","the average person living paycheck to paycheck doesn't have the privilege"]],
   },
   { // 94
-    faith: K, problem: "Loneliness", name: "Austin",
+    faith: K, problem: "Loneliness",
     location: null,
     fromPost: ["28-year-old man","Has never had a girlfriend","At the lowest point of his life"],
     summary: "A young man who feels society has written him off.",
@@ -1150,7 +1150,7 @@ export const PERSONAS = [
     sources: [["1qz99tj","the future for young, average men looks grim"]],
   },
   { // 95
-    faith: K, problem: "Loneliness", name: "Cole",
+    faith: K, problem: "Loneliness",
     location: null,
     fromPost: ["Hikes and does photography alone","Hates the advice to be your own best friend"],
     summary: "Does everything alone and hates being told to be their own best friend.",
@@ -1162,7 +1162,7 @@ export const PERSONAS = [
     sources: [["1vzc0sl","I do EVERYTHING alone"]],
   },
   { // 96
-    faith: K, problem: "Marriage", name: "Brandon",
+    faith: K, problem: "Marriage",
     location: "Virginia",
     fromPost: ["32, married 9 years, two daughters, in Virginia","Wife spends late nights with a male friend","She texts him first about her day"],
     summary: "Suspects his wife is cheating with an old college friend.",
@@ -1174,7 +1174,7 @@ export const PERSONAS = [
     sources: [["1ye843p","she will text him first before sharing with me"]],
   },
   { // 97
-    faith: K, problem: "Anxiety", name: "Gina",
+    faith: K, problem: "Anxiety",
     location: "New Jersey",
     fromPost: ["Lives in a townhome in New Jersey","Used tap water for a nasal rinse","Afraid of a rare brain infection"],
     summary: "In a health-anxiety spiral over a small mistake.",
@@ -1186,7 +1186,7 @@ export const PERSONAS = [
     sources: [["1qsk0xg","I haven’t been able to have a clear thought in days because I think i’m about to die."]],
   },
   { // 98
-    faith: K, problem: "Anxiety", name: "Riley",
+    faith: K, problem: "Anxiety",
     location: "Michigan",
     fromPost: ["Lives about 40 minutes from Detroit","Scared of ICE at a concert trip with their girlfriend"],
     summary: "Anxious about immigration enforcement disrupting a concert trip.",
@@ -1198,7 +1198,7 @@ export const PERSONAS = [
     sources: [["1qmjsru","I'm so scared something bad will happen."]],
   },
   { // 99
-    faith: K, problem: "Anxiety", name: "Scott",
+    faith: K, problem: "Anxiety",
     location: null,
     fromPost: ["Spent years \"self-improving\" to fix anxiety","Drank heavily every night","Went to an outpatient program","87 days sober"],
     summary: "Spent years \"optimizing\" their life while drinking every night to switch off anxiety.",
@@ -1210,7 +1210,7 @@ export const PERSONAS = [
     sources: [["1ve5kfa","I was drinking heavily every single night just to turn my brain off"]],
   },
   { // 100
-    faith: K, problem: "Loneliness", name: "Neil",
+    faith: K, problem: "Loneliness",
     location: null,
     fromPost: ["Has no friends","Tried meetups, Discord and apps","Fears nobody would notice if something happened"],
     summary: "Has no friends at all and can't find a way back.",

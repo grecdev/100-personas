@@ -4,8 +4,8 @@ import { PersonaFilters } from './persona-filters';
 
 const persona = (over: Partial<Persona>): Persona =>
   ({
-    id: 1, name: 'Ana', location: 'Ohio',
-    faith: 'Skeptic', problem: 'Grief', summary: '', story: '', wants: '', objections: '',
+    id: 1, location: 'Ohio', summary: 'Ana',
+    faith: 'Skeptic', problem: 'Grief', story: '', wants: '', objections: '',
     funnelReaction: '', adHook: '', sources: [], ...over,
   }) as Persona;
 
@@ -15,7 +15,7 @@ describe('PersonaFilters', () => {
   it('matches on faith, problem and search text', () => {
     const filters = TestBed.inject(PersonaFilters);
     const ana = persona({});
-    const ben = persona({ id: 2, name: 'Ben', faith: 'Spiritual seeker', problem: 'Anxiety' });
+    const ben = persona({ id: 2, summary: 'Ben', faith: 'Spiritual seeker', problem: 'Anxiety' });
 
     expect([ana, ben].filter(filters.matches())).toEqual([ana, ben]);
     filters.faith.set('Skeptic');

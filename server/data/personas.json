@@ -1,7 +1,6 @@
 [
   {
     "id": 1,
-    "name": "Brianna",
     "location": null,
     "faith": "Committed believer",
     "problem": "Faith",
@@ -29,7 +28,6 @@
   },
   {
     "id": 2,
-    "name": "Caleb",
     "location": null,
     "faith": "Committed believer",
     "problem": "Faith",
@@ -57,7 +55,6 @@
   },
   {
     "id": 3,
-    "name": "Marisol",
     "location": null,
     "faith": "Committed believer",
     "problem": "Anxiety",
@@ -85,7 +82,6 @@
   },
   {
     "id": 4,
-    "name": "Daniel",
     "location": null,
     "faith": "Committed believer",
     "problem": "Faith",
@@ -116,7 +112,6 @@
   },
   {
     "id": 5,
-    "name": "Travis",
     "location": null,
     "faith": "Committed believer",
     "problem": "Faith",
@@ -144,7 +139,6 @@
   },
   {
     "id": 6,
-    "name": "Ronald",
     "location": null,
     "faith": "Committed believer",
     "problem": "Faith",
@@ -173,7 +167,6 @@
   },
   {
     "id": 7,
-    "name": "Hannah",
     "location": null,
     "faith": "Committed believer",
     "problem": "Faith",
@@ -202,7 +195,6 @@
   },
   {
     "id": 8,
-    "name": "Melissa",
     "location": null,
     "faith": "Committed believer",
     "problem": "Faith",
@@ -232,7 +224,6 @@
   },
   {
     "id": 9,
-    "name": "Jordan",
     "location": null,
     "faith": "Committed believer",
     "problem": "Faith",
@@ -260,7 +251,6 @@
   },
   {
     "id": 10,
-    "name": "Marcus",
     "location": null,
     "faith": "Committed believer",
     "problem": "Faith",
@@ -290,7 +280,6 @@
   },
   {
     "id": 11,
-    "name": "Kevin",
     "location": null,
     "faith": "Committed believer",
     "problem": "Faith",
@@ -320,7 +309,6 @@
   },
   {
     "id": 12,
-    "name": "Grace",
     "location": null,
     "faith": "Committed believer",
     "problem": "Anxiety",
@@ -348,7 +336,6 @@
   },
   {
     "id": 13,
-    "name": "Rebecca",
     "location": null,
     "faith": "Committed believer",
     "problem": "Faith",
@@ -377,7 +364,6 @@
   },
   {
     "id": 14,
-    "name": "Aaron",
     "location": null,
     "faith": "Committed believer",
     "problem": "Loneliness",
@@ -406,7 +392,6 @@
   },
   {
     "id": 15,
-    "name": "Darnell",
     "location": null,
     "faith": "Committed believer",
     "problem": "Faith",
@@ -434,7 +419,6 @@
   },
   {
     "id": 16,
-    "name": "Tyler",
     "location": null,
     "faith": "Committed believer",
     "problem": "Anxiety",
@@ -463,7 +447,6 @@
   },
   {
     "id": 17,
-    "name": "Joy",
     "location": null,
     "faith": "Committed believer",
     "problem": "Marriage",
@@ -492,7 +475,6 @@
   },
   {
     "id": 18,
-    "name": "Steven",
     "location": null,
     "faith": "Committed believer",
     "problem": "Marriage",
@@ -518,7 +500,6 @@
   },
   {
     "id": 19,
-    "name": "Ana",
     "location": null,
     "faith": "Committed believer",
     "problem": "Faith",
@@ -545,7 +526,6 @@
   },
   {
     "id": 20,
-    "name": "Debbie",
     "location": null,
     "faith": "Committed believer",
     "problem": "Loneliness",
@@ -572,7 +552,6 @@
   },
   {
     "id": 21,
-    "name": "Paul",
     "location": "California",
     "faith": "Struggling believer",
     "problem": "Faith",
@@ -608,7 +587,6 @@
   },
   {
     "id": 22,
-    "name": "Lisa",
     "location": null,
     "faith": "Struggling believer",
     "problem": "Anxiety",
@@ -637,7 +615,6 @@
   },
   {
     "id": 23,
-    "name": "Kayla",
     "location": null,
     "faith": "Struggling believer",
     "problem": "Grief",
@@ -666,7 +643,6 @@
   },
   {
     "id": 24,
-    "name": "Destiny",
     "location": null,
     "faith": "Struggling believer",
     "problem": "Grief",
@@ -695,7 +671,6 @@
   },
   {
     "id": 25,
-    "name": "Ashley",
     "location": null,
     "faith": "Struggling believer",
     "problem": "Grief",
@@ -724,7 +699,6 @@
   },
   {
     "id": 26,
-    "name": "Tasha",
     "location": "Louisiana",
     "faith": "Struggling believer",
     "problem": "Marriage",
@@ -754,7 +728,6 @@
   },
   {
     "id": 27,
-    "name": "Greg",
     "location": null,
     "faith": "Struggling believer",
     "problem": "Marriage",
@@ -783,7 +756,6 @@
   },
   {
     "id": 28,
-    "name": "Nathan",
     "location": null,
     "faith": "Struggling believer",
     "problem": "Faith",
@@ -811,7 +783,6 @@
   },
   {
     "id": 29,
-    "name": "Megan",
     "location": null,
     "faith": "Struggling believer",
     "problem": "Faith",
@@ -838,7 +809,6 @@
   },
   {
     "id": 30,
-    "name": "Erik",
     "location": null,
     "faith": "Struggling believer",
     "problem": "Faith",
@@ -865,7 +835,6 @@
   },
   {
     "id": 31,
-    "name": "Brian",
     "location": null,
     "faith": "Struggling believer",
     "problem": "Doubt",
@@ -893,7 +862,6 @@
   },
   {
     "id": 32,
-    "name": "Jasmine",
     "location": null,
     "faith": "Struggling believer",
     "problem": "Grief",
@@ -922,7 +890,6 @@
   },
   {
     "id": 33,
-    "name": "Carol",
     "location": "California",
     "faith": "Struggling believer",
     "problem": "Loneliness",
@@ -952,7 +919,6 @@
   },
   {
     "id": 34,
-    "name": "Josh",
     "location": null,
     "faith": "Struggling believer",
     "problem": "Grief",
@@ -988,7 +954,6 @@
   },
   {
     "id": 35,
-    "name": "Ray",
     "location": null,
     "faith": "Struggling believer",
     "problem": "Grief",
@@ -1016,7 +981,6 @@
   },
   {
     "id": 36,
-    "name": "Chris",
     "location": null,
     "faith": "Struggling believer",
     "problem": "Marriage",
@@ -1045,7 +1009,6 @@
   },
   {
     "id": 37,
-    "name": "Lauren",
     "location": null,
     "faith": "Struggling believer",
     "problem": "Marriage",
@@ -1074,7 +1037,6 @@
   },
   {
     "id": 38,
-    "name": "Amy",
     "location": null,
     "faith": "Struggling believer",
     "problem": "Marriage",
@@ -1102,7 +1064,6 @@
   },
   {
     "id": 39,
-    "name": "Dustin",
     "location": null,
     "faith": "Struggling believer",
     "problem": "Anxiety",
@@ -1130,7 +1091,6 @@
   },
   {
     "id": 40,
-    "name": "Brittany",
     "location": null,
     "faith": "Struggling believer",
     "problem": "Marriage",
@@ -1159,7 +1119,6 @@
   },
   {
     "id": 41,
-    "name": "Wes",
     "location": "Texas (works in West Texas)",
     "faith": "Struggling believer",
     "problem": "Marriage",
@@ -1187,7 +1146,6 @@
   },
   {
     "id": 42,
-    "name": "Brenda",
     "location": "Texas",
     "faith": "Struggling believer",
     "problem": "Loneliness",
@@ -1216,7 +1174,6 @@
   },
   {
     "id": 43,
-    "name": "Cody",
     "location": "Texas",
     "faith": "Struggling believer",
     "problem": "Loneliness",
@@ -1245,7 +1202,6 @@
   },
   {
     "id": 44,
-    "name": "Kim",
     "location": null,
     "faith": "Struggling believer",
     "problem": "Grief",
@@ -1273,7 +1229,6 @@
   },
   {
     "id": 45,
-    "name": "Donna",
     "location": null,
     "faith": "Struggling believer",
     "problem": "Grief",
@@ -1302,7 +1257,6 @@
   },
   {
     "id": 46,
-    "name": "Jake",
     "location": null,
     "faith": "Lapsed / deconstructing",
     "problem": "Doubt",
@@ -1330,7 +1284,6 @@
   },
   {
     "id": 47,
-    "name": "Sarah",
     "location": null,
     "faith": "Lapsed / deconstructing",
     "problem": "Anxiety",
@@ -1358,7 +1311,6 @@
   },
   {
     "id": 48,
-    "name": "Andrew",
     "location": null,
     "faith": "Lapsed / deconstructing",
     "problem": "Doubt",
@@ -1385,7 +1337,6 @@
   },
   {
     "id": 49,
-    "name": "Matt",
     "location": null,
     "faith": "Lapsed / deconstructing",
     "problem": "Marriage",
@@ -1414,7 +1365,6 @@
   },
   {
     "id": 50,
-    "name": "Justin",
     "location": null,
     "faith": "Lapsed / deconstructing",
     "problem": "Loneliness",
@@ -1443,7 +1393,6 @@
   },
   {
     "id": 51,
-    "name": "Rachel",
     "location": null,
     "faith": "Lapsed / deconstructing",
     "problem": "Doubt",
@@ -1472,7 +1421,6 @@
   },
   {
     "id": 52,
-    "name": "Tiffany",
     "location": null,
     "faith": "Lapsed / deconstructing",
     "problem": "Doubt",
@@ -1501,7 +1449,6 @@
   },
   {
     "id": 53,
-    "name": "Nicole",
     "location": null,
     "faith": "Lapsed / deconstructing",
     "problem": "Anxiety",
@@ -1528,7 +1475,6 @@
   },
   {
     "id": 54,
-    "name": "Emily",
     "location": null,
     "faith": "Lapsed / deconstructing",
     "problem": "Doubt",
@@ -1562,7 +1508,6 @@
   },
   {
     "id": 55,
-    "name": "Luke",
     "location": null,
     "faith": "Lapsed / deconstructing",
     "problem": "Doubt",
@@ -1590,7 +1535,6 @@
   },
   {
     "id": 56,
-    "name": "Alyssa",
     "location": null,
     "faith": "Lapsed / deconstructing",
     "problem": "Doubt",
@@ -1618,7 +1562,6 @@
   },
   {
     "id": 57,
-    "name": "Linda",
     "location": null,
     "faith": "Lapsed / deconstructing",
     "problem": "Doubt",
@@ -1647,7 +1590,6 @@
   },
   {
     "id": 58,
-    "name": "Teresa",
     "location": null,
     "faith": "Lapsed / deconstructing",
     "problem": "Grief",
@@ -1675,7 +1617,6 @@
   },
   {
     "id": 59,
-    "name": "Vanessa",
     "location": null,
     "faith": "Lapsed / deconstructing",
     "problem": "Doubt",
@@ -1703,7 +1644,6 @@
   },
   {
     "id": 60,
-    "name": "Mike",
     "location": null,
     "faith": "Lapsed / deconstructing",
     "problem": "Doubt",
@@ -1731,7 +1671,6 @@
   },
   {
     "id": 61,
-    "name": "Selam",
     "location": null,
     "faith": "Lapsed / deconstructing",
     "problem": "Doubt",
@@ -1760,7 +1699,6 @@
   },
   {
     "id": 62,
-    "name": "Mark",
     "location": null,
     "faith": "Lapsed / deconstructing",
     "problem": "Doubt",
@@ -1788,7 +1726,6 @@
   },
   {
     "id": 63,
-    "name": "Jen",
     "location": null,
     "faith": "Lapsed / deconstructing",
     "problem": "Grief",
@@ -1817,7 +1754,6 @@
   },
   {
     "id": 64,
-    "name": "Sam",
     "location": null,
     "faith": "Lapsed / deconstructing",
     "problem": "Doubt",
@@ -1845,7 +1781,6 @@
   },
   {
     "id": 65,
-    "name": "Olivia",
     "location": null,
     "faith": "Lapsed / deconstructing",
     "problem": "Doubt",
@@ -1872,7 +1807,6 @@
   },
   {
     "id": 66,
-    "name": "Chloe",
     "location": null,
     "faith": "Spiritual seeker",
     "problem": "Faith",
@@ -1900,7 +1834,6 @@
   },
   {
     "id": 67,
-    "name": "Derek",
     "location": null,
     "faith": "Spiritual seeker",
     "problem": "Faith",
@@ -1928,7 +1861,6 @@
   },
   {
     "id": 68,
-    "name": "Ryan",
     "location": null,
     "faith": "Spiritual seeker",
     "problem": "Faith",
@@ -1957,7 +1889,6 @@
   },
   {
     "id": 69,
-    "name": "Zoe",
     "location": null,
     "faith": "Spiritual seeker",
     "problem": "Anxiety",
@@ -1984,7 +1915,6 @@
   },
   {
     "id": 70,
-    "name": "Jason",
     "location": null,
     "faith": "Spiritual seeker",
     "problem": "Anxiety",
@@ -2019,7 +1949,6 @@
   },
   {
     "id": 71,
-    "name": "Ben",
     "location": null,
     "faith": "Spiritual seeker",
     "problem": "Anxiety",
@@ -2047,7 +1976,6 @@
   },
   {
     "id": 72,
-    "name": "Maya",
     "location": null,
     "faith": "Spiritual seeker",
     "problem": "Anxiety",
@@ -2073,7 +2001,6 @@
   },
   {
     "id": 73,
-    "name": "Kelsey",
     "location": null,
     "faith": "Spiritual seeker",
     "problem": "Loneliness",
@@ -2101,7 +2028,6 @@
   },
   {
     "id": 74,
-    "name": "Owen",
     "location": null,
     "faith": "Spiritual seeker",
     "problem": "Loneliness",
@@ -2129,7 +2055,6 @@
   },
   {
     "id": 75,
-    "name": "Jada",
     "location": null,
     "faith": "Spiritual seeker",
     "problem": "Loneliness",
@@ -2157,7 +2082,6 @@
   },
   {
     "id": 76,
-    "name": "Ruth",
     "location": null,
     "faith": "Spiritual seeker",
     "problem": "Grief",
@@ -2185,7 +2109,6 @@
   },
   {
     "id": 77,
-    "name": "Madison",
     "location": null,
     "faith": "Spiritual seeker",
     "problem": "Grief",
@@ -2212,7 +2135,6 @@
   },
   {
     "id": 78,
-    "name": "Jess",
     "location": "Colorado",
     "faith": "Spiritual seeker",
     "problem": "Grief",
@@ -2239,7 +2161,6 @@
   },
   {
     "id": 79,
-    "name": "Diego",
     "location": null,
     "faith": "Spiritual seeker",
     "problem": "Grief",
@@ -2266,7 +2187,6 @@
   },
   {
     "id": 80,
-    "name": "Rob",
     "location": null,
     "faith": "Spiritual seeker",
     "problem": "Grief",
@@ -2294,7 +2214,6 @@
   },
   {
     "id": 81,
-    "name": "Gary",
     "location": null,
     "faith": "Spiritual seeker",
     "problem": "Loneliness",
@@ -2324,7 +2243,6 @@
   },
   {
     "id": 82,
-    "name": "Tammy",
     "location": null,
     "faith": "Spiritual seeker",
     "problem": "Grief",
@@ -2352,7 +2270,6 @@
   },
   {
     "id": 83,
-    "name": "Brooke",
     "location": null,
     "faith": "Spiritual seeker",
     "problem": "Grief",
@@ -2379,7 +2296,6 @@
   },
   {
     "id": 84,
-    "name": "Natalie",
     "location": null,
     "faith": "Spiritual seeker",
     "problem": "Loneliness",
@@ -2405,7 +2321,6 @@
   },
   {
     "id": 85,
-    "name": "Dennis",
     "location": null,
     "faith": "Spiritual seeker",
     "problem": "Loneliness",
@@ -2432,7 +2347,6 @@
   },
   {
     "id": 86,
-    "name": "Jacob",
     "location": null,
     "faith": "Skeptic",
     "problem": "Doubt",
@@ -2459,7 +2373,6 @@
   },
   {
     "id": 87,
-    "name": "Wade",
     "location": null,
     "faith": "Skeptic",
     "problem": "Doubt",
@@ -2485,7 +2398,6 @@
   },
   {
     "id": 88,
-    "name": "Connor",
     "location": null,
     "faith": "Skeptic",
     "problem": "Doubt",
@@ -2513,7 +2425,6 @@
   },
   {
     "id": 89,
-    "name": "Leah",
     "location": null,
     "faith": "Skeptic",
     "problem": "Anxiety",
@@ -2540,7 +2451,6 @@
   },
   {
     "id": 90,
-    "name": "Erin",
     "location": null,
     "faith": "Skeptic",
     "problem": "Anxiety",
@@ -2567,7 +2477,6 @@
   },
   {
     "id": 91,
-    "name": "Crystal",
     "location": null,
     "faith": "Skeptic",
     "problem": "Anxiety",
@@ -2594,7 +2503,6 @@
   },
   {
     "id": 92,
-    "name": "Taylor",
     "location": null,
     "faith": "Skeptic",
     "problem": "Anxiety",
@@ -2622,7 +2530,6 @@
   },
   {
     "id": 93,
-    "name": "Morgan",
     "location": null,
     "faith": "Skeptic",
     "problem": "Loneliness",
@@ -2648,7 +2555,6 @@
   },
   {
     "id": 94,
-    "name": "Austin",
     "location": null,
     "faith": "Skeptic",
     "problem": "Loneliness",
@@ -2676,7 +2582,6 @@
   },
   {
     "id": 95,
-    "name": "Cole",
     "location": null,
     "faith": "Skeptic",
     "problem": "Loneliness",
@@ -2703,7 +2608,6 @@
   },
   {
     "id": 96,
-    "name": "Brandon",
     "location": "Virginia",
     "faith": "Skeptic",
     "problem": "Marriage",
@@ -2731,7 +2635,6 @@
   },
   {
     "id": 97,
-    "name": "Gina",
     "location": "New Jersey",
     "faith": "Skeptic",
     "problem": "Anxiety",
@@ -2759,7 +2662,6 @@
   },
   {
     "id": 98,
-    "name": "Riley",
     "location": "Michigan",
     "faith": "Skeptic",
     "problem": "Anxiety",
@@ -2786,7 +2688,6 @@
   },
   {
     "id": 99,
-    "name": "Scott",
     "location": null,
     "faith": "Skeptic",
     "problem": "Anxiety",
@@ -2815,7 +2716,6 @@
   },
   {
     "id": 100,
-    "name": "Neil",
     "location": null,
     "faith": "Skeptic",
     "problem": "Loneliness",
