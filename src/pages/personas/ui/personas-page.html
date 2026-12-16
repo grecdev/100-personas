@@ -11,48 +11,25 @@
     @if (store.loading()) { Loading… }
     @else if (store.error()) { {{ store.error() }} }
     @else if (!store.personas().length) { No personas yet. They'll appear here once posts have been collected from Reddit and the personas are written. }
-    @else { Showing {{ rows().length }} of {{ store.personas().length }}. Click a row for the full persona. }
+    @else { Showing {{ rows().length }} of {{ store.personas().length }}. {{ mobile() ? 'Tap a card' : 'Click a row' }} for the full persona. }
   </p>
 
   @if (store.personas().length) {
-    <table class="stack">
-      <thead>
-        <tr>
-          <th [attr.aria-sort]="aria('id')"><button (click)="sort('id')">#</button></th>
-          <th>Person</th>
-          <th>Where</th>
-          <th>Faith</th>
-          <th>Problem</th>
-          <th>Right now</th>
-          <th>Sources</th>
-        </tr>
-      </thead>
-      <tbody>
-        @for (p of rows(); track p.id) {
-          <tr tabindex="0" (click)="show(p.id)" (keydown.enter)="show(p.id)">
-            <td class="num">{{ p.id }}</td>
-            <td><b>{{ p.name }}</b></td>
-            <td [class.nm]="!p.location">{{ p.location ?? none }}</td>
-            <td><app-faith-chip [faith]="p.faith" /></td>
-            <td>{{ p.problem }}</td>
-            <td class="sum">{{ p.summary }}</td>
-            <td class="num">{{ p.sources.length }}</td>
-          </tr>
-        } @empty {
-          <tr><td colspan="7" class="none">No one matches these filters. <button class="ghost" (click)="filters.reset()">Clear filters</button></td></tr>
-        }
-      </tbody>
-    </table>
+    @if (!rows().length) {
+      <p class="none">No one matches these filters. <button class="ghost" (click)="filters.reset()">Clear filters</button></p>
+    } @else if (mobile()) {
+      <app-persona-cards [personas]="rows()" (select)="show($event)" />
+    } @else {
+      <app-persona-table [personas]="rows()" [sortKey]="sortKey()" [sortDir]="sortDir()" (sortBy)="sort($event)" (select)="show($event)" />
+    }
   }
 </main>
 
 @if (open(); as p) {
-  <div class="scrim" (click)="close()"></div>
-  <aside class="panel" role="dialog" aria-modal="true" [attr.aria-label]="p.name">
-    <button class="x" (click)="close()" aria-label="Close">×</button>
-    <p class="pid">Persona {{ p.id }} · {{ p.problem }}</p>
-    <h2>{{ p.name }}</h2>
-    <p class="pseudo">Name is a pseudonym. Facts below come only from the source posts.</p>
+  <app-dialog [label]="'Persona ' + p.id" (closed)="close()">
+    <p class="pid">{{ p.problem }}</p>
+    <h2>Persona {{ p.id }}</h2>
+    <p class="pseudo">Facts below come only from the source posts.</p>
     <dl class="facts">
       <dt>Where</dt><dd [class.nm]="!p.location">{{ p.location ?? none }}</dd>
     </dl>
@@ -86,5 +63,5 @@
         </small>
       </blockquote>
     }
-  </aside>
+  </app-dialog>
 }

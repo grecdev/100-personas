@@ -1,0 +1,6 @@
+<dialog #dialog class="dialog" [attr.aria-label]="label()" (cancel)="onCancel($event)" (click)="onClick($event)">
+  <div class="body">
+    <button type="button" class="x" (click)="closed.emit()" aria-label="Close">×</button>
+    <ng-content />
+  </div>
+</dialog>

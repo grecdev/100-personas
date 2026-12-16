@@ -1,27 +1,34 @@
 import { Component, computed, inject, signal } from '@angular/core';
 import { FaithChip, NOT_MENTIONED, PersonaStore, US_EVIDENCE_LABEL } from '@/entities/persona';
 import { PersonaFilters, PersonaFiltersForm } from '@/features/filter-personas';
+import { mediaQuery } from '@/shared/lib';
+import { Dialog } from '@/shared/ui';
+import { PersonaCards } from '@/widgets/persona-cards';
+import { PersonaSortKey, PersonaTable } from '@/widgets/persona-table';
 
-/** Only the # column can be sorted. */
-type SortKey = 'id';
+type SortKey = PersonaSortKey;
 
-/** /personas: the filterable, sortable table and the persona detail panel. */
+/** Below this width the list shows cards instead of a table. */
+const MOBILE_QUERY = '(max-width: 700px)';
+
+/** /personas: the filters, the persona list (a table, or cards on phones) and the detail dialog. */
 @Component({
   selector: 'app-personas-page',
   templateUrl: './personas-page.html',
-  imports: [PersonaFiltersForm, FaithChip],
-  host: { '(document:keydown.escape)': 'close()' },
+  imports: [PersonaFiltersForm, FaithChip, Dialog, PersonaTable, PersonaCards],
 })
 export class PersonasPage {
   protected readonly store = inject(PersonaStore);
   protected readonly filters = inject(PersonaFilters);
   protected readonly usLabel = US_EVIDENCE_LABEL;
   protected readonly none = NOT_MENTIONED;
+  /** Phones get cards instead of the table. */
+  protected readonly mobile = mediaQuery(MOBILE_QUERY);
 
   /** The column the user sorted by, or null for the original order (by id). */
   protected readonly sortKey = signal<SortKey | null>(null);
   protected readonly sortDir = signal<1 | -1>(1);
-  /** The persona open in the side panel; kept in the URL as #persona-<id>. */
+  /** The persona open in the dialog; kept in the URL as #persona-<id>. */
   protected readonly openId = signal<number | null>(idFromHash());
 
   protected readonly rows = computed(() => {
@@ -52,9 +59,6 @@ export class PersonasPage {
     }
   }
 
-  protected aria(k: SortKey) {
-    return this.sortKey() === k ? (this.sortDir() === 1 ? 'ascending' : 'descending') : 'none';
-  }
 
   protected show(id: number) {
     this.openId.set(id);

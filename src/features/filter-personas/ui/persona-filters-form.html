@@ -1,7 +1,7 @@
 <form class="filters" (submit)="$event.preventDefault()">
   <label class="grow">
     <span>Search</span>
-    <input id="q" type="search" placeholder="Name, situation, quote, subreddit…" [value]="filters.query()" (input)="filters.query.set(val($event))" />
+    <input id="q" type="search" placeholder="Situation, quote, place, subreddit…" [value]="filters.query()" (input)="filters.query.set(val($event))" />
   </label>
   <label>
     <span>Faith</span>

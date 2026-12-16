@@ -25,7 +25,7 @@
 - **Predicted, not reported**: wants, objections, funnel reaction and ad line are our predictions
   from the posts; the app shows them under "Predicted". The faith stance is a segment we assign
   from the subreddit and the post's tone, to hit the 20/25/20/20/15 mix.
-- **No real identities**: names are pseudonyms (the app says so), locations are at most a state,
+- **No real identities**: personas have no names, only a number; locations are at most a state,
   and no usernames are stored anywhere. Names of people in the posts, exact accident details,
   employers and towns are left out. Raw downloads (`research/json/`, `research/raw/`) are git-ignored.
   Each persona keeps only the post link and a short quote (at most 25 words) from the post.

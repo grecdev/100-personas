@@ -37,7 +37,6 @@ export const NOT_MENTIONED = 'Not mentioned';
 
 export interface Persona {
   id: number;
-  name: string;           // pseudonym: never the poster's name
   // Set only when a source post states it; null means the posts don't say.
   location: string | null;   // US state at most, never a town small enough to identify anyone
   fromPost?: string[];    // short facts that are in the source posts

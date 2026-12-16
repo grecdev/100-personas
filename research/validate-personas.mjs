@@ -9,11 +9,11 @@ const FAITH_TARGET = {
   'Committed believer': 20, 'Struggling believer': 25, 'Lapsed / deconstructing': 20,
   'Spiritual seeker': 20, Skeptic: 15,
 };
-const FIELDS = ['name', 'faith', 'problem', 'summary', 'story', 'wants', 'objections', 'funnelReaction', 'adHook'];
+const FIELDS = ['faith', 'problem', 'summary', 'story', 'wants', 'objections', 'funnelReaction', 'adHook'];
 /** Filled in only when a source post states it; otherwise null ("Not mentioned" in the app). */
 const DETAILS = ['location'];
 /** Not kept at all (removed 2026-12-15). */
-const REMOVED = ['age', 'gender', 'occupation', 'household'];
+const REMOVED = ['name', 'age', 'gender', 'occupation', 'household'];
 const STATE_ABBR = { Virginia: 'VA', 'New Jersey': 'NJ', California: 'CA', Texas: 'TX', 'New York': 'NY' };
 
 /** Why a stated location can't be traced to the source text, or null if it can. text is normalized. */
@@ -34,7 +34,7 @@ const norm = (s) => s.toLowerCase().replace(/[‘’]/g, "'").replace(/[“”]/
 
 export function validate(personas, posts, { now = Date.now() } = {}) {
   const errors = [];
-  const err = (p, msg) => errors.push(`#${p?.id ?? '?'} ${p?.name ?? ''}: ${msg}`);
+  const err = (p, msg) => errors.push(`#${p?.id ?? '?'}: ${msg}`);
 
   if (personas.length !== 100) errors.push(`expected 100 personas, found ${personas.length}`);
   const ids = new Set();

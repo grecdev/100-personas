@@ -1,0 +1,24 @@
+<table>
+  <thead>
+    <tr>
+      <th [attr.aria-sort]="aria('id')"><button (click)="sortBy.emit('id')">#</button></th>
+      <th>Where</th>
+      <th>Faith</th>
+      <th>Problem</th>
+      <th>Right now</th>
+      <th>Sources</th>
+    </tr>
+  </thead>
+  <tbody>
+    @for (p of personas(); track p.id) {
+      <tr tabindex="0" (click)="select.emit(p.id)" (keydown.enter)="select.emit(p.id)">
+        <td class="num">{{ p.id }}</td>
+        <td [class.nm]="!p.location">{{ p.location ?? none }}</td>
+        <td><app-faith-chip [faith]="p.faith" /></td>
+        <td>{{ p.problem }}</td>
+        <td class="sum">{{ p.summary }}</td>
+        <td class="num">{{ p.sources.length }}</td>
+      </tr>
+    }
+  </tbody>
+</table>

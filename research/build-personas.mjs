@@ -20,16 +20,16 @@ export function loadPosts(dir = rawDir) {
 
 export function build(posts) {
   return PERSONAS.map((p, i) => {
-    const { faith, problem, name, location, fromPost,
+    const { faith, problem, location, fromPost,
       summary, story, wants, objections, funnelReaction, adHook, sources, crisis } = p;
     const src = sources.map(([postId, quote]) => {
       const post = posts.get(postId);
-      if (!post) throw new Error(`Persona ${i + 1} (${name}): post ${postId} is not in research/raw/`);
+      if (!post) throw new Error(`Persona ${i + 1}: post ${postId} is not in research/raw/`);
       return { postId, url: post.url, subreddit: post.subreddit, date: post.date, quote };
     });
     const confirmed = sources.some(([postId]) => usSignal(posts.get(postId)));
     return {
-      id: i + 1, name, location, faith, problem,
+      id: i + 1, location, faith, problem,
       fromPost, summary, story, wants, objections,
       funnelReaction: crisis ? funnelReaction + CRISIS : funnelReaction,
       adHook,
