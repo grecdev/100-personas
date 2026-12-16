@@ -1,4 +1,8 @@
-# 100 personas for Bible Chat
+<h1 align="center">100 personas for Bible Chat</h1>
+
+<p align="center">
+  <img src="thumbnail.png" width="1150" alt="The Overview page: the faith-stance mix and the problems that bring people to the app" />
+</p>
 
 A small web app that shows 100 realistic US personas of the people who might open
 [Bible Chat](https://thebiblechat.com), a Bible, prayer and Bible study app, and how each of them
