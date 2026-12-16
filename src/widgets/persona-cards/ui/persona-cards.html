@@ -1,0 +1,22 @@
+<ul class="cards">
+  @for (p of personas(); track p.id) {
+    <li>
+      <button type="button" class="card" (click)="select.emit(p.id)" [attr.aria-label]="'Persona ' + p.id + ': ' + p.summary">
+        <span class="top">
+          <span class="id">#{{ p.id }}</span>
+          <span class="problem">{{ p.problem }}</span>
+          @if (p.usEvidence) { <span class="us">{{ usLabel[p.usEvidence] }}</span> }
+        </span>
+        <span class="summary">{{ p.summary }}</span>
+        <span class="meta">
+          <app-faith-chip [faith]="p.faith" />
+          <span class="where" [class.nm]="!p.location">{{ p.location ?? none }}</span>
+        </span>
+        <span class="foot">
+          <span>{{ p.sources.length }} {{ p.sources.length === 1 ? 'source' : 'sources' }}</span>
+          <span class="more" aria-hidden="true">View →</span>
+        </span>
+      </button>
+    </li>
+  }
+</ul>

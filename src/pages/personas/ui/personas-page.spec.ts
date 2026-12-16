@@ -52,12 +52,13 @@ describe('PersonasPage', () => {
     expect(where).toEqual(['Texas', 'Not mentioned']);
   });
 
-  it('the detail panel is titled by number and marks the predictions as predicted', async () => {
+  it('the detail dialog is titled by number and marks the predictions as predicted', async () => {
     const { fixture, el } = await setup([{ ...persona(1), fromPost: ['Was baptized this spring'] }]);
     (el.querySelector('tbody tr') as HTMLElement).click();
     await fixture.whenStable();
 
-    const panel = el.querySelector('.panel')!;
+    const panel = el.querySelector('dialog')!;
+    expect(panel.getAttribute('aria-label')).toBe('Persona 1');
     expect(panel.querySelector('h2')?.textContent?.trim()).toBe('Persona 1');
     expect(panel.querySelector('.pseudo')?.textContent).toContain('only from the source posts');
     expect([...panel.querySelectorAll('dl.facts dt')].map((d) => d.textContent)).toEqual(['Where']);
